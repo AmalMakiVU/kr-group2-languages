@@ -1,0 +1,1516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:geography="http://www.semanticweb.org/group2/languages/geography#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#RepublicOfTheCongo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Republic of the Congo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q971"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#AntiguaAndBarbuda"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Australia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Barbados"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belize"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Botswana"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Burundi"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Cameroon"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Canada"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Dominica"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Eritrea"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Eswatini"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#FederatedStatesOfMicronesia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Fiji"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ghana"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Grenada"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Guyana"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#India"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ireland"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Jamaica"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kenya"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kiribati"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Lesotho"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Liberia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Malawi"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Malta"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#MarshallIslands"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritius"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Namibia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Nauru"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#NewZealand"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Nigeria"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Pakistan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Palau"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#PapuaNewGuinea"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Philippines"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Rwanda"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintKittsAndNevis"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintLucia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintVincentAndTheGrenadines"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Samoa"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Seychelles"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SierraLeone"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Singapore"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SolomonIslands"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SouthAfrica"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SouthSudan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Sudan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tanzania"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#TheBahamas"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#TheGambia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tonga"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#TrinidadAndTobago"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tuvalu"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Uganda"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#UnitedKingdom"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Vanuatu"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Zambia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Zimbabwe"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kiribati">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kiribati</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q710"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Egypt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Egypt</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q79"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N07ef8447c94746ba9b28c5064d6d3875">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Switzerland"/>
+    <rdf:rest rdf:nodeID="N5e0b9d454a034cff97c977aa1f1dd36a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Sudan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Sudan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1049"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SaintVincentAndTheGrenadines">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Saint Vincent and the Grenadines</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q757"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Fiji">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Fiji</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q712"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Somalia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Somalia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1045"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9e5047f740294eee9383f3d7845f7047">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Rwanda"/>
+    <rdf:rest rdf:nodeID="N6aad324eb7ca493694102338cd3f441b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#EquatorialGuinea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Equatorial Guinea</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q983"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e3e2afa82d74993bdad2defb6486c7b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Libya"/>
+    <rdf:rest rdf:nodeID="N3d0a8e81cd45484cb54f59463ce66cd2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne4db18be52a8415c9d0622224188ac57">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ghana"/>
+    <rdf:rest rdf:nodeID="Nb70c98176e2d4611a05063958b8fc18a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#DemocraticRepublicOfTheCongo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Democratic Republic of the Congo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q974"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24d75f8767d54f0a8415d32923686986">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Jamaica"/>
+    <rdf:rest rdf:nodeID="N40966db0e342454bb4746e9d98bd7300"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#AntiguaAndBarbuda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Antigua and Barbuda</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q781"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2aa7c5cf2fdc4705bcd6ee1e72c8e39f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Algeria"/>
+    <rdf:rest rdf:nodeID="N841f292b01274f428d36497f819cbddd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belgium"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Benin"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Burundi"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Cameroon"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Canada"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#CentralAfricanRepublic"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Chad"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Comoros"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#DemocraticRepublicOfTheCongo"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Djibouti"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#EquatorialGuinea"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#France"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Gabon"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Guinea"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Haiti"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#IvoryCoast"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Luxembourg"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Madagascar"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritania"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritius"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Monaco"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#RepublicOfTheCongo"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Rwanda"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Senegal"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Seychelles"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Switzerland"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Togo"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Vanuatu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Cameroon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Cameroon</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1009"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belgium"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#KingdomOfTheNetherlands"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Suriname"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Qatar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Qatar</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q846"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19b9f3ccdbff4d04a1b26d3e4cc46c96">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Zambia"/>
+    <rdf:rest rdf:nodeID="N6a189b8f1d374c668669095e05da6489"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Ghana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Ghana</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q117"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Montenegro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Montenegro</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q236"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#TrinidadAndTobago">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Trinidad and Tobago</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q754"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Bahrain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Bahrain</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q398"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Mauritius">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Mauritius</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1027"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Seychelles">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Seychelles</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1042"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Vietnam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#BosniaAndHerzegovina"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Croatia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kosovo"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Montenegro"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Serbia"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N37e3f36294344e53a21b60204993fc86">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Palau"/>
+    <rdf:rest rdf:nodeID="Nd68f2b7741964aa081d758de16ae8d45"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bcb5e3154cc4bacaeb63500f7738990">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#PapuaNewGuinea"/>
+    <rdf:rest rdf:nodeID="N57c42ef4d829495aad164250afb040aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8bcecd4230384961a8368d5a7b2bfb01">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Oman"/>
+    <rdf:rest rdf:nodeID="N1572b0a49e214b18841453c1f04a8a2d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Eswatini">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Eswatini</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1050"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Hungary"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Slovenia"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#MarshallIslands">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Marshall Islands</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q709"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Afghanistan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Algeria"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Bahrain"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Chad"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Comoros"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Djibouti"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Egypt"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Eritrea"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Iraq"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Jordan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kuwait"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Lebanon"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Libya"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritania"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Morocco"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Oman"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Palestine"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Qatar"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaudiArabia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Somalia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Sudan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Syria"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tunisia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#UnitedArabEmirates"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Yemen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Haiti">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Haiti</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q790"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kosovo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kosovo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1246"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hindi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#India"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nffa08660cf864d069999d145b83e7e61">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Hungary"/>
+    <rdf:rest rdf:nodeID="Ne319c562d9544a1894577a14c9578647"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Algeria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Algeria</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q262"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Dominica">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Dominica</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q784"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N69736635237544039d4893b6bd9db075">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Poland"/>
+    <rdf:rest rdf:nodeID="Ndf7a6fe323d14cb7a80575277a82e6f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Mauritania">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Mauritania</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1025"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9bf801921c8447286ebed80350cda3b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Iran"/>
+    <rdf:rest rdf:nodeID="N6bbf77aa39234b8185078bc1e744ea8a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N160eeaedd0184763949a8102c479dfa4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Liberia"/>
+    <rdf:rest rdf:nodeID="N5e3e2afa82d74993bdad2defb6486c7b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Zambia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Zambia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q953"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N59ac1f99913e41a38f5b46e53c97cf20">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Botswana"/>
+    <rdf:rest rdf:nodeID="N9d9fd24479fe46d2bac24f2351ac42ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belarus"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kazakhstan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kyrgyzstan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Russia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tajikistan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Italy"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SanMarino"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Slovenia"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Switzerland"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#VaticanCity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a189b8f1d374c668669095e05da6489">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Zimbabwe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Grenada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Grenada</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q769"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#India">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">India</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q668"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Austria"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belgium"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Germany"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Liechtenstein"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Luxembourg"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Switzerland"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Singapore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Singapore</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q334"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Iraq">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Iraq</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q796"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Serbia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Serbia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q403"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1ef872d10f14463b79440ba7d1ecc40">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belgium"/>
+    <rdf:rest rdf:nodeID="Ndb1b08f43d3c4d379c9e417b50b753d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Suriname">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Suriname</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q730"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d706e53e2eb4f4483642206926e4171">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Benin"/>
+    <rdf:rest rdf:nodeID="N178da92748884a8b8f58399a541e277b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec25a804418f4216b3ae07522f2cbf1b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#UnitedKingdom"/>
+    <rdf:rest rdf:nodeID="N19b080f3795a4e22994d52c2b5a16f48"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1707c4447c8342e09b36309ce917e31b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Finland"/>
+    <rdf:rest rdf:nodeID="N97ddd5eef4634c9a99ea5d4d593d9aef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kyrgyzstan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kyrgyzstan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q813"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Finland"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Sweden"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Turkey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Turkey</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q43"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Belize">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Belize</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q242"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Italy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Italy</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Palau">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Palau</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q695"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N431f13ec7fd64b97a13b488e315fde1f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SolomonIslands"/>
+    <rdf:rest rdf:nodeID="N89281291b5494f3f92c78fa129716b6c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a9545f828564baebd907a53ea115a0e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Singapore"/>
+    <rdf:rest rdf:nodeID="N7cb24cf997d540a48b26c3b4199ca0ad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SolomonIslands">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Solomon Islands</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q685"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kazakhstan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kazakhstan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q232"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d1f56c45dba4e799a0c39e2b99a85ce">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Samoa"/>
+    <rdf:rest rdf:nodeID="N0cdb8df770e945b4abc84fc5868e154d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Palestine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Palestine</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q219060"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#NewZealand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">New Zealand</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q664"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#UnitedKingdom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">United Kingdom</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q145"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Yemen">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Yemen</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q805"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Japan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Japan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q17"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Namibia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Namibia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1030"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N57c42ef4d829495aad164250afb040aa">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#PeoplesRepublicOfChina"/>
+    <rdf:rest rdf:nodeID="N6e8c88d7ad494afbb7978e71610f41ba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19b080f3795a4e22994d52c2b5a16f48">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Vanuatu"/>
+    <rdf:rest rdf:nodeID="N39929b6ec4354b539743d42d43cbb222"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Cyprus"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Turkey"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SouthSudan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">South Sudan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q958"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Barbados">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Barbados</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q244"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7876fb69525e4a269e402c45842978aa">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Sudan"/>
+    <rdf:rest rdf:nodeID="N5eaed00ad3f54ce1b7a4757db15c84e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Malta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Malta</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q233"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Liechtenstein">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Liechtenstein</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q347"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#KingdomOfTheNetherlands">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kingdom of the Netherlands</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q29999"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Burundi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Burundi</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q967"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#PapuaNewGuinea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Papua New Guinea</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q691"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncc88215b14114586ac3a9a6fc9b848de">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Togo"/>
+    <rdf:rest rdf:nodeID="N48eae20ea6474ee8962d8723b520acbf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e0eb6c9fe5f4d6e9ad8122328bab07c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kyrgyzstan"/>
+    <rdf:rest rdf:nodeID="N75fc38afcbd448bd960d14c0f33aebba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf641968cdf124b81b0db9d5405989e8c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Gabon"/>
+    <rdf:rest rdf:nodeID="N5b9da0e5902742fa834b30848d54ef85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#France">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">France</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q142"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e0b9d454a034cff97c977aa1f1dd36a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Syria"/>
+    <rdf:rest rdf:nodeID="Neaca816c369f4ef7aba123c5b28f1c22"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0d6ca68c2874ff69a93e7afeb8dbe02">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belarus"/>
+    <rdf:rest rdf:nodeID="Ne1ef872d10f14463b79440ba7d1ecc40"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2331eb8ff18c44538e7ff9cb09390992">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#DemocraticRepublicOfTheCongo"/>
+    <rdf:rest rdf:nodeID="Nee7493f3d12745ceaef5085073978274"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Botswana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Botswana</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q963"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e3e22aa89074d39b670c9c7a92d20da">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Senegal"/>
+    <rdf:rest rdf:nodeID="N92f22b0033124e86a449464671817c0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N493f647c161e4940a534efa82ef161b5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintVincentAndTheGrenadines"/>
+    <rdf:rest rdf:nodeID="N3d1f56c45dba4e799a0c39e2b99a85ce"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Ethiopia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Ethiopia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q115"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b7af1fed2494f31a880238e28f53ae8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Namibia"/>
+    <rdf:rest rdf:nodeID="N9df99a2342504ddf86a47c88b66f24de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43fcdc08a60443fabf2de8c24b5d32d4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Yemen"/>
+    <rdf:rest rdf:nodeID="N19b9f3ccdbff4d04a1b26d3e4cc46c96"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Belarus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Belarus</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q184"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Guinea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Guinea</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Russia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Russia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q159"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Tuvalu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Tuvalu</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q672"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Oman">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Oman</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q842"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Syria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Syria</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q858"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8abe2d32003242a094c189182beb2b46">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Vietnam"/>
+    <rdf:rest rdf:nodeID="N43fcdc08a60443fabf2de8c24b5d32d4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SierraLeone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Sierra Leone</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1044"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Lebanon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Lebanon</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q822"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Poland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Poland</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Cyprus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Cyprus</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q229"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Philippines">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Philippines</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q928"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9df99a2342504ddf86a47c88b66f24de">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Nauru"/>
+    <rdf:rest rdf:nodeID="N2e2e3d6827d2424fb72126d4ed5651d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Tunisia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Tunisia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q948"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb1b08f43d3c4d379c9e417b50b753d2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Belize"/>
+    <rdf:rest rdf:nodeID="N4d706e53e2eb4f4483642206926e4171"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce96ad22a1c844f59e52c6a47202b0d2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Madagascar"/>
+    <rdf:rest rdf:nodeID="N53c5c1bd2781408e8a38ada75369ed08"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N048794653c0f4e1e9d353775b2f79c6c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SouthAfrica"/>
+    <rdf:rest rdf:nodeID="Nb424a2ba50f54426918b4838edf335f7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9c0b646c763d4ecd9747e144cbf1fc99">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Sweden"/>
+    <rdf:rest rdf:nodeID="N07ef8447c94746ba9b28c5064d6d3875"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Morocco">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Morocco</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1028"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Pakistan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Pakistan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q843"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Comoros">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Comoros</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q970"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#CentralAfricanRepublic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Central African Republic</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q929"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kenya"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Rwanda"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tanzania"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Uganda"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Tonga">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Tonga</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q678"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a73f24ce4004d77ab2dc813cfde3517">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Croatia"/>
+    <rdf:rest rdf:nodeID="N55dabaa565d448b1b6c80feb34f07465"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Libya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Libya</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1016"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb747fc61a98a4ff0a9bba60c8ac41699">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tunisia"/>
+    <rdf:rest rdf:nodeID="N432c9015b1b447b5bed8a548393f7691"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Samoa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Samoa</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q683"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Jordan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Jordan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q810"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53c5c1bd2781408e8a38ada75369ed08">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Malawi"/>
+    <rdf:rest rdf:nodeID="N255e86bd74134dfdae5c93ac90725331"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SaudiArabia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Saudi Arabia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q851"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5940b5d9a0564cfd99a0599c62e1b1c1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#TrinidadAndTobago"/>
+    <rdf:rest rdf:nodeID="Nb747fc61a98a4ff0a9bba60c8ac41699"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Lesotho">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Lesotho</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1013"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N10ea022b14f54cd6948ad957c8b0042d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Uganda"/>
+    <rdf:rest rdf:nodeID="N1998e7118b5e425da065443a94e726c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Slovenia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Slovenia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q215"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Austria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Austria</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Zimbabwe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Zimbabwe</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q954"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Iran">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Iran</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q794"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Tanzania">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Tanzania</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q924"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1d8628389fe14e6ab50b46ccad5b46bc">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#CentralAfricanRepublic"/>
+    <rdf:rest rdf:nodeID="Na2b2d989c7b242ef8dbcbcffc7054e23"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d0a8e81cd45484cb54f59463ce66cd2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Liechtenstein"/>
+    <rdf:rest rdf:nodeID="Nf14c7d32dc0f4f25b4c2eef1e347a3ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c6f8eca75c7408bb7a1d5b923885b51">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Italy"/>
+    <rdf:rest rdf:nodeID="Na188998e600c41488239b9ec42d9f51e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1572b0a49e214b18841453c1f04a8a2d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Pakistan"/>
+    <rdf:rest rdf:nodeID="N37e3f36294344e53a21b60204993fc86"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Madagascar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Madagascar</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1019"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6816e640d1b44b9eb2f9b7e6b6abc32f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ireland"/>
+    <rdf:rest rdf:nodeID="N8c6f8eca75c7408bb7a1d5b923885b51"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Monaco">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Monaco</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q235"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6bbf77aa39234b8185078bc1e744ea8a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Iraq"/>
+    <rdf:rest rdf:nodeID="N6816e640d1b44b9eb2f9b7e6b6abc32f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Nauru">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Nauru</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q697"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Poland"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N35b05261a4764648a5cbdb76982595f8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Bahrain"/>
+    <rdf:rest rdf:nodeID="Nfa04936a7fcc485b8dfbb87ad23cbd7a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Vanuatu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Vanuatu</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q686"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Eritrea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Eritrea</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q986"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b9da0e5902742fa834b30848d54ef85">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Germany"/>
+    <rdf:rest rdf:nodeID="Ne4db18be52a8415c9d0622224188ac57"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d9fd24479fe46d2bac24f2351ac42ff">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Burundi"/>
+    <rdf:rest rdf:nodeID="Ne25a5becb3f44277ab8490e466f83c92"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Djibouti">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Djibouti</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q977"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40966db0e342454bb4746e9d98bd7300">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Japan"/>
+    <rdf:rest rdf:nodeID="N70b39783958b4e0e81445994a2b518d7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Jamaica">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Jamaica</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q766"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Senegal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Senegal</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1041"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e8c88d7ad494afbb7978e71610f41ba">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Philippines"/>
+    <rdf:rest rdf:nodeID="N69736635237544039d4893b6bd9db075"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3e259c437e440a98d2133e4e39d6d87">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tuvalu"/>
+    <rdf:rest rdf:nodeID="N10ea022b14f54cd6948ad957c8b0042d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc80a3b55d0c04b51a3ea51eb12b08768">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Guinea"/>
+    <rdf:rest rdf:nodeID="N97f6e2a8323444e9a7feabd3df02c166"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ea43c873a2b4a33bbf25d57abda286f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Australia"/>
+    <rdf:rest rdf:nodeID="N7d5a94baa39542fea477e6d94f5aaf54"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#SouthAfrica"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N255e86bd74134dfdae5c93ac90725331">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Malta"/>
+    <rdf:rest rdf:nodeID="Nc75c9e1e705543dfab2d73014af25fea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2b2d989c7b242ef8dbcbcffc7054e23">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Chad"/>
+    <rdf:rest rdf:nodeID="Nccfc1070aca6447e9878e39fcd698d35"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Benin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Benin</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q962"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97f6e2a8323444e9a7feabd3df02c166">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Guyana"/>
+    <rdf:rest rdf:nodeID="Nb20bb2ba17434e86917f0c7c877d6708"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Tajikistan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Tajikistan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q863"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8ce122942c84784b77a5a3d5d7d786a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Lesotho"/>
+    <rdf:rest rdf:nodeID="N160eeaedd0184763949a8102c479dfa4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd68f2b7741964aa081d758de16ae8d45">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Palestine"/>
+    <rdf:rest rdf:nodeID="N2bcb5e3154cc4bacaeb63500f7738990"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SaintKittsAndNevis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Saint Kitts and Nevis</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q763"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N729cb09f7a15418d9fb43f9d1940d6b8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Nigeria"/>
+    <rdf:rest rdf:nodeID="N8bcecd4230384961a8368d5a7b2bfb01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39929b6ec4354b539743d42d43cbb222">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#VaticanCity"/>
+    <rdf:rest rdf:nodeID="N8abe2d32003242a094c189182beb2b46"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Switzerland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Switzerland</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q39"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b913bedb43b4b64938021a7aa258303">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Eritrea"/>
+    <rdf:rest rdf:nodeID="Nc8b8fa293f674e90bf118b3521feef5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Canada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Canada</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q16"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Belgium">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Belgium</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q31"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92f22b0033124e86a449464671817c0c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Serbia"/>
+    <rdf:rest rdf:nodeID="N7261848ac8f849e496bfa008f94618bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ffc76ba524840279fcdf04596c4f801">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Afghanistan"/>
+    <rdf:rest rdf:nodeID="N2aa7c5cf2fdc4705bcd6ee1e72c8e39f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7261848ac8f849e496bfa008f94618bd">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Seychelles"/>
+    <rdf:rest rdf:nodeID="N5570a0582ee94905a2e888045ea117c7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Hungary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Hungary</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q28"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N178da92748884a8b8f58399a541e277b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#BosniaAndHerzegovina"/>
+    <rdf:rest rdf:nodeID="N59ac1f99913e41a38f5b46e53c97cf20"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SanMarino">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">San Marino</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q238"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d5a94baa39542fea477e6d94f5aaf54">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Austria"/>
+    <rdf:rest rdf:nodeID="N35b05261a4764648a5cbdb76982595f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#FederatedStatesOfMicronesia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Federated States of Micronesia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q702"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#TheBahamas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">The Bahamas</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q778"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3169acc109e44318ba74c83c24cc0387">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#TheBahamas"/>
+    <rdf:rest rdf:nodeID="N0bcc07a13a024f4886865c253d9a7c08"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Nigeria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Nigeria</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1033"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Uganda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Uganda</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1036"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N841f292b01274f428d36497f819cbddd">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#AntiguaAndBarbuda"/>
+    <rdf:rest rdf:nodeID="N8ea43c873a2b4a33bbf25d57abda286f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4007b2e0b6404dd3b0be6d8cc78bccb2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Montenegro"/>
+    <rdf:rest rdf:nodeID="Nc5ceff55bab04d1c9fa29e5823be06cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N432c9015b1b447b5bed8a548393f7691">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Turkey"/>
+    <rdf:rest rdf:nodeID="Nc3e259c437e440a98d2133e4e39d6d87"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#IvoryCoast">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Ivory Coast</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#PeoplesRepublicOfChina"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Singapore"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Malawi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Malawi</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Togo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Togo</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q945"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Rwanda">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Rwanda</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1037"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Finland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Finland</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q33"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Chad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Chad</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q657"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N45bf3c4d839c43d1ba251d0fc5ff253b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tanzania"/>
+    <rdf:rest rdf:nodeID="N3169acc109e44318ba74c83c24cc0387"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#BosniaAndHerzegovina">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Bosnia and Herzegovina</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q225"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Sweden">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Sweden</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q34"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#UnitedArabEmirates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">United Arab Emirates</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q878"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na188998e600c41488239b9ec42d9f51e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#IvoryCoast"/>
+    <rdf:rest rdf:nodeID="N24d75f8767d54f0a8415d32923686986"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb424a2ba50f54426918b4838edf335f7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SouthSudan"/>
+    <rdf:rest rdf:nodeID="N7876fb69525e4a269e402c45842978aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Afghanistan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Afghanistan</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q889"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97ddd5eef4634c9a99ea5d4d593d9aef">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#France"/>
+    <rdf:rest rdf:nodeID="Nf641968cdf124b81b0db9d5405989e8c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ef59999891648db8b7bcec7d4bea399">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Canada"/>
+    <rdf:rest rdf:nodeID="N1d8628389fe14e6ab50b46ccad5b46bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Vietnam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Vietnam</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q881"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75fc38afcbd448bd960d14c0f33aebba">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Lebanon"/>
+    <rdf:rest rdf:nodeID="Nd8ce122942c84784b77a5a3d5d7d786a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf4c268e3afc45ff837e8e5db9e0c1a0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#FederatedStatesOfMicronesia"/>
+    <rdf:rest rdf:nodeID="N1162f416c30846f380300cdb7925f316"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55dabaa565d448b1b6c80feb34f07465">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Cyprus"/>
+    <rdf:rest rdf:nodeID="N2331eb8ff18c44538e7ff9cb09390992"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1162f416c30846f380300cdb7925f316">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Fiji"/>
+    <rdf:rest rdf:nodeID="N1707c4447c8342e09b36309ce917e31b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne319c562d9544a1894577a14c9578647">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#India"/>
+    <rdf:rest rdf:nodeID="Nd9bf801921c8447286ebed80350cda3b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf14c7d32dc0f4f25b4c2eef1e347a3ef">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Luxembourg"/>
+    <rdf:rest rdf:nodeID="Nce96ad22a1c844f59e52c6a47202b0d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na35a975e0f424624a9c43a10f58f5f33">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Monaco"/>
+    <rdf:rest rdf:nodeID="N4007b2e0b6404dd3b0be6d8cc78bccb2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N142ad4a30e7a4be8b918269ec0dd04d1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintLucia"/>
+    <rdf:rest rdf:nodeID="N493f647c161e4940a534efa82ef161b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1998e7118b5e425da065443a94e726c9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#UnitedArabEmirates"/>
+    <rdf:rest rdf:nodeID="Nec25a804418f4216b3ae07522f2cbf1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0cdb8df770e945b4abc84fc5868e154d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SanMarino"/>
+    <rdf:rest rdf:nodeID="N0d2c962b753c4afd8cc2855c8ed98b75"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7ae5d17f88594d94afc4c10acc7230ed">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kenya"/>
+    <rdf:rest rdf:nodeID="N8b39ffa0decf454dae6c21e928db0450"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e2e3d6827d2424fb72126d4ed5651d1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#NewZealand"/>
+    <rdf:rest rdf:nodeID="N729cb09f7a15418d9fb43f9d1940d6b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Luxembourg">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Luxembourg</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q32"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0cf856b1057642ae8c26967a7f15f006">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritius"/>
+    <rdf:rest rdf:nodeID="Na35a975e0f424624a9c43a10f58f5f33"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography-data">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/geography"/>
+    <rdfs:comment>GENERATED by scripts/build_geography.py on 2026-11-28 from Wikidata (P37). Do not edit by hand.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Iran"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N626bf1191eaf4635a67d505eb38319a6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kuwait"/>
+    <rdf:rest rdf:nodeID="N8e0eb6c9fe5f4d6e9ad8122328bab07c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne25a5becb3f44277ab8490e466f83c92">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Cameroon"/>
+    <rdf:rest rdf:nodeID="N6ef59999891648db8b7bcec7d4bea399"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7f6af465b684f889dbcf58e88328d0b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kazakhstan"/>
+    <rdf:rest rdf:nodeID="N7ae5d17f88594d94afc4c10acc7230ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Germany">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Germany</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q183"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SouthAfrica">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">South Africa</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q258"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#PeoplesRepublicOfChina">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">People's Republic of China</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q148"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb20bb2ba17434e86917f0c7c877d6708">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Haiti"/>
+    <rdf:rest rdf:nodeID="Nffa08660cf864d069999d145b83e7e61"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Gabon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Gabon</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1000"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Liberia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Liberia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1014"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70b39783958b4e0e81445994a2b518d7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Jordan"/>
+    <rdf:rest rdf:nodeID="Nc7f6af465b684f889dbcf58e88328d0b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#VaticanCity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Vatican City</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q237"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b39ffa0decf454dae6c21e928db0450">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#KingdomOfTheNetherlands"/>
+    <rdf:rest rdf:nodeID="Nb0401dd93b804c9ca628d48b1a0bb3fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ethiopia"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N48eae20ea6474ee8962d8723b520acbf">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tonga"/>
+    <rdf:rest rdf:nodeID="N5940b5d9a0564cfd99a0599c62e1b1c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nccfc1070aca6447e9878e39fcd698d35">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Comoros"/>
+    <rdf:rest rdf:nodeID="N5a73f24ce4004d77ab2dc813cfde3517"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Australia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Australia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q408"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kenya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kenya</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q114"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ffd64b7c389438cba7421bf42b1a34e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#RepublicOfTheCongo"/>
+    <rdf:rest rdf:nodeID="N9ed2f60fefbe4c71a087819b0ae798c4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Guyana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Guyana</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q734"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0401dd93b804c9ca628d48b1a0bb3fb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kiribati"/>
+    <rdf:rest rdf:nodeID="N3b309bfbf87f4c01bcd73916844a7f53"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Japan"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#Palau"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d2c962b753c4afd8cc2855c8ed98b75">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaudiArabia"/>
+    <rdf:rest rdf:nodeID="N0e3e22aa89074d39b670c9c7a92d20da"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neaca816c369f4ef7aba123c5b28f1c22">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Tajikistan"/>
+    <rdf:rest rdf:nodeID="N45bf3c4d839c43d1ba251d0fc5ff253b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06956f388b674327a89f73027ff11c88">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Ethiopia"/>
+    <rdf:rest rdf:nodeID="Ncf4c268e3afc45ff837e8e5db9e0c1a0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Kuwait">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Kuwait</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q817"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb70c98176e2d4611a05063958b8fc18a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Grenada"/>
+    <rdf:rest rdf:nodeID="Nc80a3b55d0c04b51a3ea51eb12b08768"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Croatia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Croatia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q224"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfa04936a7fcc485b8dfbb87ad23cbd7a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Barbados"/>
+    <rdf:rest rdf:nodeID="Nd0d6ca68c2874ff69a93e7afeb8dbe02"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc8b8fa293f674e90bf118b3521feef5f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Eswatini"/>
+    <rdf:rest rdf:nodeID="N06956f388b674327a89f73027ff11c88"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N628dd146bbc44859b1d11d6f7dc9fa05">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N5ffc76ba524840279fcdf04596c4f801"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#SaintLucia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Saint Lucia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q760"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee7493f3d12745ceaef5085073978274">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Djibouti"/>
+    <rdf:rest rdf:nodeID="N51307716cede4491abed212c285e70d8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cb24cf997d540a48b26c3b4199ca0ad">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Slovenia"/>
+    <rdf:rest rdf:nodeID="N431f13ec7fd64b97a13b488e315fde1f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6aad324eb7ca493694102338cd3f441b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SaintKittsAndNevis"/>
+    <rdf:rest rdf:nodeID="N142ad4a30e7a4be8b918269ec0dd04d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3b309bfbf87f4c01bcd73916844a7f53">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Kosovo"/>
+    <rdf:rest rdf:nodeID="N626bf1191eaf4635a67d505eb38319a6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5eaed00ad3f54ce1b7a4757db15c84e9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Suriname"/>
+    <rdf:rest rdf:nodeID="N9c0b646c763d4ecd9747e144cbf1fc99"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N82b37b9f14554444859a8a8ea5eec1f8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Mauritania"/>
+    <rdf:rest rdf:nodeID="N0cf856b1057642ae8c26967a7f15f006"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ed2f60fefbe4c71a087819b0ae798c4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Russia"/>
+    <rdf:rest rdf:nodeID="N9e5047f740294eee9383f3d7845f7047"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#TheGambia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">The Gambia</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q1005"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#Ireland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+    <rdfs:label xml:lang="en">Ireland</rdfs:label>
+    <rdfs:seeAlso rdf:resource="http://www.wikidata.org/entity/Q27"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Latin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <geography:officialLanguageIn rdf:resource="http://www.semanticweb.org/group2/languages/geography#VaticanCity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf7a6fe323d14cb7a80575277a82e6f1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Qatar"/>
+    <rdf:rest rdf:nodeID="N6ffd64b7c389438cba7421bf42b1a34e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89281291b5494f3f92c78fa129716b6c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Somalia"/>
+    <rdf:rest rdf:nodeID="N048794653c0f4e1e9d353775b2f79c6c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5570a0582ee94905a2e888045ea117c7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#SierraLeone"/>
+    <rdf:rest rdf:nodeID="N6a9545f828564baebd907a53ea115a0e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bcc07a13a024f4886865c253d9a7c08">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#TheGambia"/>
+    <rdf:rest rdf:nodeID="Ncc88215b14114586ac3a9a6fc9b848de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc75c9e1e705543dfab2d73014af25fea">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#MarshallIslands"/>
+    <rdf:rest rdf:nodeID="N82b37b9f14554444859a8a8ea5eec1f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5ceff55bab04d1c9fa29e5823be06cd">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Morocco"/>
+    <rdf:rest rdf:nodeID="N9b7af1fed2494f31a880238e28f53ae8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17a1b90266b9490fb00e923235285968">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Egypt"/>
+    <rdf:rest rdf:nodeID="N0cf36e30cb5c4abb925b4c7a972045f3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0cf36e30cb5c4abb925b4c7a972045f3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#EquatorialGuinea"/>
+    <rdf:rest rdf:nodeID="N5b913bedb43b4b64938021a7aa258303"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N51307716cede4491abed212c285e70d8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/geography#Dominica"/>
+    <rdf:rest rdf:nodeID="N17a1b90266b9490fb00e923235285968"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/group2/languages/geography#"
+     xml:base="http://www.semanticweb.org/group2/languages/geography"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:core="http://www.semanticweb.org/group2/languages/core#"
+     xmlns:features="http://www.semanticweb.org/group2/languages/features#"
+     xmlns:geography="http://www.semanticweb.org/group2/languages/geography#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/group2/languages/geography">
+        <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/core"/>
+        <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/features"/>
+        <rdfs:comment>Geography module (owner: Bengisu). Terminology only: the country individuals and the
+officialLanguageIn facts are generated from Wikidata into geography-data.owl by scripts/build_geography.py.
+Answers the country half of Q5 and Q10. Imports features for VOLanguage / OVLanguage.</rdfs:comment>
+    </owl:Ontology>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- http://www.semanticweb.org/group2/languages/geography#officialLanguageIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/geography#officialLanguageIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+        <rdfs:comment>L officialLanguageIn C: L is a current official language of sovereign state C (Wikidata P37). Replaces core:spokenIn, which said less than the data supports.</rdfs:comment>
+    </owl:ObjectProperty>
+
+
+
+    <!-- http://www.semanticweb.org/group2/languages/geography#hasOfficialLanguage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/geography#hasOfficialLanguage">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/group2/languages/geography#officialLanguageIn"/>
+        <rdfs:comment>Inverse of officialLanguageIn (country to language); used by MixedOrderCountry (Q10).</rdfs:comment>
+    </owl:ObjectProperty>
+
+
+
+    <!--
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+
+
+    <!-- http://www.semanticweb.org/group2/languages/geography#MultiCountryLanguage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/geography#MultiCountryLanguage">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/geography#officialLanguageIn"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Q5 (country half): a language that is official in at least two countries. Only inferred when the countries are declared different (owl:AllDifferent), because OWL has no unique name assumption.</rdfs:comment>
+    </owl:Class>
+
+
+
+    <!-- http://www.semanticweb.org/group2/languages/geography#MixedOrderCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/geography#MixedOrderCountry">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/geography#hasOfficialLanguage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/group2/languages/features#VOLanguage"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/geography#hasOfficialLanguage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/group2/languages/features#OVLanguage"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Q10: a country with an official VO language and an official OV language (reuses the defined classes of Q1). The two may be the same language: a NoDominantOrderLanguage is both VO and OV in features.owl.</rdfs:comment>
+    </owl:Class>
+</rdf:RDF>
