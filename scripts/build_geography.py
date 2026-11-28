@@ -1,0 +1,204 @@
+"""Turn the Wikidata export into the geography data for the OWL knowledge base.
+
+Usage (from any folder):
+    python scripts/build_geography.py                       # reads data/wikidata_geography.csv
+    python scripts/build_geography.py path/to/export.csv    # reads another export
+
+Input
+    data/wikidata_geography.csv       CSV download of data/wikidata_geography.rq
+    data/geography_language_map.csv   Wikidata language item -> KB language (merges live here)
+
+Output (all generated: re-run this script instead of editing them)
+    ontology/geography-data.owl       country individuals + officialLanguageIn facts + AllDifferent
+    data/geography_quality_report.md  what was merged, dropped or suspicious (for the report)
+
+IRIs follow the group convention: languages are .../languages/languages#<Name>
+(the same IRI Isabela and Ella use), countries are .../languages/geography#<Name>.
+"""
+
+import csv
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+EXPORT = REPO / "data" / "wikidata_geography.csv"
+LANG_MAP = REPO / "data" / "geography_language_map.csv"
+OUT_OWL = REPO / "ontology" / "geography-data.owl"
+OUT_REPORT = REPO / "data" / "geography_quality_report.md"
+
+BASE = "http://www.semanticweb.org/group2/languages"
+CORE, LANGS, GEO = f"{BASE}/core#", f"{BASE}/languages#", f"{BASE}/geography#"
+WD = "http://www.wikidata.org/entity/"
+
+
+# ---------- names ----------
+
+def camel(label: str) -> str:
+    """'People's Republic of China' -> 'PeoplesRepublicOfChina', 'São Tomé' -> 'SaoTome'."""
+    ascii_text = unicodedata.normalize("NFKD", label).encode("ascii", "ignore").decode()
+    ascii_text = ascii_text.replace("'", "").replace("’", "")
+    words = re.findall(r"[A-Za-z0-9]+", ascii_text)
+    return "".join(w[0].upper() + w[1:] for w in words)
+
+
+def qid(uri: str) -> str:
+    return uri.strip().rsplit("/", 1)[-1]
+
+
+# ---------- read ----------
+
+def read_language_map(path: Path):
+    with path.open(newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f) if r["wikidata_qid"].strip()]
+    return {r["wikidata_qid"].strip(): r for r in rows}
+
+
+def read_export(path: Path):
+    if not path.exists():
+        sys.exit(f"Not found: {path}\nRun data/wikidata_geography.rq at https://query.wikidata.org, "
+                 "download the result as CSV and save it under that name.")
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+    need = {"country", "countryLabel", "lang", "langLabel"}
+    if not rows or not need <= set(rows[0]):
+        sys.exit(f"{path.name} does not look like the query's CSV export (need columns {sorted(need)}).")
+    return rows
+
+
+# ---------- clean ----------
+
+def clean(rows, lang_map):
+    """Map Wikidata rows to (kb_language, country) facts and log every data-quality decision."""
+    log = defaultdict(list)
+    countries = {}                     # country QID -> dict(name, label, iso2)
+    facts = defaultdict(set)           # (kb_language, country QID) -> Wikidata language labels behind it
+    seen_lang_qids = set()
+
+    for r in rows:
+        lq, cq = qid(r["lang"]), qid(r["country"])
+        seen_lang_qids.add(lq)
+        entry = lang_map.get(lq)
+        if entry is None:
+            log["dropped: language not in the map"].append(f"{r['langLabel']} ({lq}) in {r['countryLabel']}")
+            continue
+        if r["langLabel"].strip() != entry["wikidata_label"].strip():
+            log["check: Wikidata label differs from the map (wrong QID?)"].append(
+                f"{lq}: map says '{entry['wikidata_label']}', Wikidata says '{r['langLabel']}'")
+        if re.fullmatch(r"Q\d+", r["countryLabel"].strip()):
+            log["check: country has no English label"].append(cq)
+        countries.setdefault(cq, {"label": r["countryLabel"].strip(), "iso2": r.get("iso2", "").strip()})
+        facts[(entry["kb_language"].strip(), cq)].add(r["langLabel"].strip())
+
+    # several Wikidata items for one KB language in one country -> one fact (e.g. Serbian + Bosnian in Bosnia)
+    for (lang, cq), labels in sorted(facts.items()):
+        if len(labels) > 1:
+            log["merged: several Wikidata items became one fact"].append(
+                f"{lang} in {countries[cq]['label']}: {', '.join(sorted(labels))}")
+
+    # one name per country, unique (two QIDs with the same label would silently become one individual)
+    names = {}
+    for cq, c in countries.items():
+        name = camel(c["label"]) or cq
+        if name in names.values():
+            log["check: two countries share a name, QID appended"].append(f"{c['label']} ({cq})")
+            name = f"{name}_{cq}"
+        names[cq] = name
+        c["name"] = name
+
+    unused = sorted(set(lang_map) - seen_lang_qids)
+    if unused:
+        log["info: map entries with no official-language statement"].extend(
+            f"{lang_map[q]['wikidata_label']} ({q})" for q in unused)
+
+    kb_languages = sorted({r["kb_language"].strip() for r in lang_map.values()})
+    official = sorted((lang, countries[cq]["name"]) for (lang, cq) in facts)
+    return kb_languages, countries, official, log
+
+
+# ---------- write ----------
+
+def write_owl(countries, official, path: Path):
+    from rdflib import Graph, Literal, Namespace, URIRef
+    from rdflib.collection import Collection
+    from rdflib.namespace import OWL, RDF, RDFS
+
+    core, langs, geo = Namespace(CORE), Namespace(LANGS), Namespace(GEO)
+    g = Graph()
+    for prefix, ns in (("core", core), ("languages", langs), ("geography", geo), ("owl", OWL)):
+        g.bind(prefix, ns)
+
+    onto = URIRef(f"{BASE}/geography-data")
+    g.add((onto, RDF.type, OWL.Ontology))
+    g.add((onto, OWL.imports, URIRef(f"{BASE}/geography")))
+    g.add((onto, RDFS.comment, Literal(
+        f"GENERATED by scripts/build_geography.py on {date.today()} from Wikidata (P37). Do not edit by hand.")))
+
+    country_nodes = []
+    for cq, c in sorted(countries.items(), key=lambda kv: kv[1]["name"]):
+        node = geo[c["name"]]
+        country_nodes.append(node)
+        g.add((node, RDF.type, OWL.NamedIndividual))
+        g.add((node, RDF.type, core.Country))
+        g.add((node, RDFS.label, Literal(c["label"], lang="en")))
+        g.add((node, RDFS.seeAlso, URIRef(WD + cq)))
+
+    for lang, country in official:
+        g.add((langs[lang], RDF.type, OWL.NamedIndividual))
+        g.add((langs[lang], geo.officialLanguageIn, geo[country]))
+
+    # OWL has no unique name assumption: without this, ">= 2 countries" (Q5) is never inferred
+    if len(country_nodes) > 1:
+        from rdflib import BNode
+        all_diff, members = BNode(), BNode()
+        g.add((all_diff, RDF.type, OWL.AllDifferent))
+        g.add((all_diff, OWL.distinctMembers, members))
+        Collection(g, members, country_nodes)
+
+    g.serialize(path, format="xml")
+
+
+def write_report(export: Path, rows, kb_languages, countries, official, log, path: Path):
+    per_lang = defaultdict(list)
+    for lang, country in official:
+        per_lang[lang].append(country)
+    out = [
+        "# Geography data: quality report",
+        "",
+        f"Generated by `scripts/build_geography.py` on {date.today()} from `{export.name}`.",
+        "",
+        f"- Wikidata rows read: {len(rows)}",
+        f"- Countries kept: {len(countries)}",
+        f"- officialLanguageIn facts: {len(official)}",
+        "",
+        "## Countries per KB language",
+        "",
+        "| Language | # | Countries |",
+        "|---|---|---|",
+    ]
+    for lang in kb_languages:
+        cs = per_lang.get(lang, [])
+        out.append(f"| {lang} | {len(cs)} | {', '.join(cs) or '(none in Wikidata)'} |")
+    for section, items in sorted(log.items()):
+        out += ["", f"## {section[0].upper()}{section[1:]}", ""] + [f"- {i}" for i in items]
+    path.write_text("\n".join(out) + "\n", encoding="utf-8")
+
+
+def main(argv):
+    export = Path(argv[0]).resolve() if argv else EXPORT
+    rows = read_export(export)
+    kb_languages, countries, official, log = clean(rows, read_language_map(LANG_MAP))
+    write_owl(countries, official, OUT_OWL)
+    write_report(export, rows, kb_languages, countries, official, log, OUT_REPORT)
+    print(f"{len(rows)} rows -> {len(countries)} countries, {len(official)} officialLanguageIn facts")
+    for section, items in sorted(log.items()):
+        print(f"  {section}: {len(items)}")
+    print(f"Wrote {OUT_OWL.relative_to(REPO)}, {OUT_REPORT.relative_to(REPO)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
