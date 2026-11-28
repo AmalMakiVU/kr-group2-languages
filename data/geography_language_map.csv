@@ -1,0 +1,29 @@
+wikidata_qid,wikidata_label,kb_language,note
+Q1860,English,English,
+Q188,German,German,
+Q150,French,French,
+Q652,Italian,Italian,
+Q7411,Dutch,Dutch,
+Q397,Latin,Latin,
+Q1568,Hindi,Hindi,
+Q9168,Persian,Persian,Dari and Tajik are not merged (separate languages in Glottolog)
+Q7737,Russian,Russian,
+Q809,Polish,Polish,
+Q9301,Serbo-Croatian,SerbianCroatianBosnian,one KB entry following Glottolog (report 2.1)
+Q9299,Serbian,SerbianCroatianBosnian,merged: Glottolog lists Serbian Standard as a dialect
+Q6654,Croatian,SerbianCroatianBosnian,merged
+Q9303,Bosnian,SerbianCroatianBosnian,merged
+Q8821,Montenegrin,SerbianCroatianBosnian,merged
+Q256,Turkish,Turkish,
+Q1412,Finnish,Finnish,
+Q9067,Hungarian,Hungarian,
+Q5287,Japanese,Japanese,
+Q9192,Mandarin,Mandarin,
+Q727694,Standard Chinese,Mandarin,the standard variety of Mandarin
+Q7850,Chinese,Mandarin,DECISION: macrolanguage read as Mandarin; delete this row to drop it
+Q9199,Vietnamese,Vietnamese,
+Q13955,Arabic,StandardArabic,DECISION: macrolanguage read as Modern Standard Arabic (report 2.1)
+Q28244,Amharic,Amharic,
+Q7838,Swahili,Swahili,
+Q10179,Zulu,Zulu,
+Q34311,Yoruba,Yoruba,

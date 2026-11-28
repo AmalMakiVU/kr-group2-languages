@@ -1,0 +1,74 @@
+# Geography module: which countries have one of our sample languages as an OFFICIAL language.
+# Run at https://query.wikidata.org , then "Download" -> "CSV file",
+# and save the result as data/wikidata_geography.csv.
+# Then run: python scripts/build_geography.py
+#
+# P37 = official language, P31 = instance of, Q3624078 = sovereign state,
+# P576 = dissolved/abolished, P582 = end time (qualifier), P297 = ISO 3166-1 alpha-2 code.
+#
+# Data-quality filters (report section 2.2: "special attention to data quality"):
+#   - only current sovereign states (no historical states, no dissolved states)
+#   - only statements that have not ended (no pq:P582 end time) and are not deprecated
+#   - ALL Wikidata items that we merge into one KB language are listed below
+#     (e.g. Serbian, Croatian, Bosnian, Montenegrin, Serbo-Croatian -> SerbianCroatianBosnian).
+#     The mapping itself lives in data/geography_language_map.csv; keep the two lists in sync.
+
+SELECT DISTINCT ?country ?countryLabel ?iso2 ?lang ?langLabel WHERE {
+  VALUES ?lang {
+    wd:Q1860    # English
+    wd:Q188     # German
+    wd:Q150     # French
+    wd:Q652     # Italian
+    wd:Q7411    # Dutch
+    wd:Q397     # Latin
+    wd:Q1568    # Hindi
+    wd:Q9168    # Persian
+    wd:Q7737    # Russian
+    wd:Q809     # Polish
+    wd:Q9301    # Serbo-Croatian
+    wd:Q9299    # Serbian
+    wd:Q6654    # Croatian
+    wd:Q9303    # Bosnian
+    wd:Q8821    # Montenegrin
+    wd:Q256     # Turkish
+    wd:Q1412    # Finnish
+    wd:Q9067    # Hungarian
+    wd:Q5287    # Japanese
+    wd:Q9192    # Mandarin
+    wd:Q727694  # Standard Chinese
+    wd:Q7850    # Chinese (macrolanguage)
+    wd:Q9199    # Vietnamese
+    wd:Q13955   # Arabic (macrolanguage)
+    wd:Q28244   # Amharic
+    wd:Q7838    # Swahili
+    wd:Q10179   # Zulu
+    wd:Q34311   # Yoruba
+  }
+  ?country p:P37 ?statement .
+  ?statement ps:P37 ?lang ;
+             wikibase:rank ?rank .
+  FILTER(?rank != wikibase:DeprecatedRank)
+  FILTER NOT EXISTS { ?statement pq:P582 ?ended . }
+
+  ?country wdt:P31 wd:Q3624078 .
+  FILTER NOT EXISTS { ?country wdt:P576 ?dissolved . }
+
+  OPTIONAL { ?country wdt:P297 ?iso2 . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+ORDER BY ?langLabel ?countryLabel
+
+
+# ---------------------------------------------------------------------------
+# Optional second query: verify the language QIDs above before trusting them.
+# Paste it alone into the query service; every row should show the label you expect.
+#
+# SELECT ?lang ?langLabel (GROUP_CONCAT(DISTINCT ?iso; separator=", ") AS ?iso639_3) WHERE {
+#   VALUES ?lang { wd:Q1860 wd:Q188 wd:Q150 wd:Q652 wd:Q7411 wd:Q397 wd:Q1568 wd:Q9168
+#                  wd:Q7737 wd:Q809 wd:Q9301 wd:Q9299 wd:Q6654 wd:Q9303 wd:Q8821 wd:Q256
+#                  wd:Q1412 wd:Q9067 wd:Q5287 wd:Q9192 wd:Q727694 wd:Q7850 wd:Q9199
+#                  wd:Q13955 wd:Q28244 wd:Q7838 wd:Q10179 wd:Q34311 }
+#   OPTIONAL { ?lang wdt:P220 ?iso . }
+#   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+# }
+# GROUP BY ?lang ?langLabel

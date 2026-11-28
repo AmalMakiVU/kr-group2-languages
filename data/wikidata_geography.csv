@@ -1,0 +1,163 @@
+country,countryLabel,iso2,lang,langLabel
+http://www.wikidata.org/entity/Q115,Ethiopia,ET,http://www.wikidata.org/entity/Q28244,Amharic
+http://www.wikidata.org/entity/Q889,Afghanistan,AF,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q262,Algeria,DZ,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q398,Bahrain,BH,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q657,Chad,TD,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q970,Comoros,KM,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q977,Djibouti,DJ,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q79,Egypt,EG,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q986,Eritrea,ER,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q796,Iraq,IQ,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q810,Jordan,JO,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q817,Kuwait,KW,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q822,Lebanon,LB,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q1016,Libya,LY,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q1025,Mauritania,MR,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q1028,Morocco,MA,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q842,Oman,OM,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q219060,Palestine,PS,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q846,Qatar,QA,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q851,Saudi Arabia,SA,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q1045,Somalia,SO,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q1049,Sudan,SD,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q858,Syria,SY,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q948,Tunisia,TN,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q878,United Arab Emirates,AE,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q805,Yemen,YE,http://www.wikidata.org/entity/Q13955,Arabic
+http://www.wikidata.org/entity/Q225,Bosnia and Herzegovina,BA,http://www.wikidata.org/entity/Q9303,Bosnian
+http://www.wikidata.org/entity/Q236,Montenegro,ME,http://www.wikidata.org/entity/Q9303,Bosnian
+http://www.wikidata.org/entity/Q148,People's Republic of China,CN,http://www.wikidata.org/entity/Q7850,Chinese
+http://www.wikidata.org/entity/Q225,Bosnia and Herzegovina,BA,http://www.wikidata.org/entity/Q6654,Croatian
+http://www.wikidata.org/entity/Q224,Croatia,HR,http://www.wikidata.org/entity/Q6654,Croatian
+http://www.wikidata.org/entity/Q236,Montenegro,ME,http://www.wikidata.org/entity/Q6654,Croatian
+http://www.wikidata.org/entity/Q31,Belgium,BE,http://www.wikidata.org/entity/Q7411,Dutch
+http://www.wikidata.org/entity/Q29999,Kingdom of the Netherlands,NL,http://www.wikidata.org/entity/Q7411,Dutch
+http://www.wikidata.org/entity/Q730,Suriname,SR,http://www.wikidata.org/entity/Q7411,Dutch
+http://www.wikidata.org/entity/Q781,Antigua and Barbuda,AG,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q408,Australia,AU,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q244,Barbados,BB,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q242,Belize,BZ,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q963,Botswana,BW,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q967,Burundi,BI,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1009,Cameroon,CM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q16,Canada,CA,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q784,Dominica,DM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q986,Eritrea,ER,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1050,Eswatini,SZ,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q702,Federated States of Micronesia,FM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q712,Fiji,FJ,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q117,Ghana,GH,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q769,Grenada,GD,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q734,Guyana,GY,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q668,India,IN,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q27,Ireland,IE,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q766,Jamaica,JM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q114,Kenya,KE,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q710,Kiribati,KI,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1013,Lesotho,LS,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1014,Liberia,LR,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1020,Malawi,MW,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q233,Malta,MT,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q709,Marshall Islands,MH,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1027,Mauritius,MU,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1030,Namibia,NA,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q697,Nauru,NR,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q664,New Zealand,NZ,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1033,Nigeria,NG,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q843,Pakistan,PK,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q695,Palau,PW,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q691,Papua New Guinea,PG,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q928,Philippines,PH,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1037,Rwanda,RW,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q763,Saint Kitts and Nevis,KN,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q760,Saint Lucia,LC,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q757,Saint Vincent and the Grenadines,VC,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q683,Samoa,WS,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1042,Seychelles,SC,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1044,Sierra Leone,SL,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q334,Singapore,SG,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q685,Solomon Islands,SB,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q258,South Africa,ZA,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q958,South Sudan,SS,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1049,Sudan,SD,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q924,Tanzania,TZ,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q778,The Bahamas,BS,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1005,The Gambia,GM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q678,Tonga,TO,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q754,Trinidad and Tobago,TT,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q672,Tuvalu,TV,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q1036,Uganda,UG,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q145,United Kingdom,GB,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q686,Vanuatu,VU,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q953,Zambia,ZM,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q954,Zimbabwe,ZW,http://www.wikidata.org/entity/Q1860,English
+http://www.wikidata.org/entity/Q33,Finland,FI,http://www.wikidata.org/entity/Q1412,Finnish
+http://www.wikidata.org/entity/Q34,Sweden,SE,http://www.wikidata.org/entity/Q1412,Finnish
+http://www.wikidata.org/entity/Q31,Belgium,BE,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q962,Benin,BJ,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q967,Burundi,BI,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1009,Cameroon,CM,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q16,Canada,CA,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q929,Central African Republic,CF,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q657,Chad,TD,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q970,Comoros,KM,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q974,Democratic Republic of the Congo,CD,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q977,Djibouti,DJ,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q983,Equatorial Guinea,GQ,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q142,France,FR,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1000,Gabon,GA,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1006,Guinea,GN,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q790,Haiti,HT,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1008,Ivory Coast,CI,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q32,Luxembourg,LU,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1019,Madagascar,MG,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1025,Mauritania,MR,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1027,Mauritius,MU,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q235,Monaco,MC,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q971,Republic of the Congo,CG,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1037,Rwanda,RW,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1041,Senegal,SN,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q1042,Seychelles,SC,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q39,Switzerland,CH,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q945,Togo,TG,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q686,Vanuatu,VU,http://www.wikidata.org/entity/Q150,French
+http://www.wikidata.org/entity/Q40,Austria,AT,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q31,Belgium,BE,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q183,Germany,DE,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q347,Liechtenstein,LI,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q32,Luxembourg,LU,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q39,Switzerland,CH,http://www.wikidata.org/entity/Q188,German
+http://www.wikidata.org/entity/Q668,India,IN,http://www.wikidata.org/entity/Q1568,Hindi
+http://www.wikidata.org/entity/Q28,Hungary,HU,http://www.wikidata.org/entity/Q9067,Hungarian
+http://www.wikidata.org/entity/Q215,Slovenia,SI,http://www.wikidata.org/entity/Q9067,Hungarian
+http://www.wikidata.org/entity/Q38,Italy,IT,http://www.wikidata.org/entity/Q652,Italian
+http://www.wikidata.org/entity/Q238,San Marino,SM,http://www.wikidata.org/entity/Q652,Italian
+http://www.wikidata.org/entity/Q215,Slovenia,SI,http://www.wikidata.org/entity/Q652,Italian
+http://www.wikidata.org/entity/Q39,Switzerland,CH,http://www.wikidata.org/entity/Q652,Italian
+http://www.wikidata.org/entity/Q237,Vatican City,VA,http://www.wikidata.org/entity/Q652,Italian
+http://www.wikidata.org/entity/Q17,Japan,JP,http://www.wikidata.org/entity/Q5287,Japanese
+http://www.wikidata.org/entity/Q695,Palau,PW,http://www.wikidata.org/entity/Q5287,Japanese
+http://www.wikidata.org/entity/Q237,Vatican City,VA,http://www.wikidata.org/entity/Q397,Latin
+http://www.wikidata.org/entity/Q236,Montenegro,ME,http://www.wikidata.org/entity/Q8821,Montenegrin
+http://www.wikidata.org/entity/Q794,Iran,IR,http://www.wikidata.org/entity/Q9168,Persian
+http://www.wikidata.org/entity/Q36,Poland,PL,http://www.wikidata.org/entity/Q809,Polish
+http://www.wikidata.org/entity/Q184,Belarus,BY,http://www.wikidata.org/entity/Q7737,Russian
+http://www.wikidata.org/entity/Q232,Kazakhstan,KZ,http://www.wikidata.org/entity/Q7737,Russian
+http://www.wikidata.org/entity/Q813,Kyrgyzstan,KG,http://www.wikidata.org/entity/Q7737,Russian
+http://www.wikidata.org/entity/Q159,Russia,RU,http://www.wikidata.org/entity/Q7737,Russian
+http://www.wikidata.org/entity/Q863,Tajikistan,TJ,http://www.wikidata.org/entity/Q7737,Russian
+http://www.wikidata.org/entity/Q225,Bosnia and Herzegovina,BA,http://www.wikidata.org/entity/Q9299,Serbian
+http://www.wikidata.org/entity/Q1246,Kosovo,XK,http://www.wikidata.org/entity/Q9299,Serbian
+http://www.wikidata.org/entity/Q236,Montenegro,ME,http://www.wikidata.org/entity/Q9299,Serbian
+http://www.wikidata.org/entity/Q403,Serbia,RS,http://www.wikidata.org/entity/Q9299,Serbian
+http://www.wikidata.org/entity/Q148,People's Republic of China,CN,http://www.wikidata.org/entity/Q727694,Standard Chinese
+http://www.wikidata.org/entity/Q334,Singapore,SG,http://www.wikidata.org/entity/Q727694,Standard Chinese
+http://www.wikidata.org/entity/Q114,Kenya,KE,http://www.wikidata.org/entity/Q7838,Swahili
+http://www.wikidata.org/entity/Q1037,Rwanda,RW,http://www.wikidata.org/entity/Q7838,Swahili
+http://www.wikidata.org/entity/Q924,Tanzania,TZ,http://www.wikidata.org/entity/Q7838,Swahili
+http://www.wikidata.org/entity/Q1036,Uganda,UG,http://www.wikidata.org/entity/Q7838,Swahili
+http://www.wikidata.org/entity/Q229,Cyprus,CY,http://www.wikidata.org/entity/Q256,Turkish
+http://www.wikidata.org/entity/Q43,Turkey,TR,http://www.wikidata.org/entity/Q256,Turkish
+http://www.wikidata.org/entity/Q881,Vietnam,VN,http://www.wikidata.org/entity/Q9199,Vietnamese
+http://www.wikidata.org/entity/Q258,South Africa,ZA,http://www.wikidata.org/entity/Q10179,Zulu
