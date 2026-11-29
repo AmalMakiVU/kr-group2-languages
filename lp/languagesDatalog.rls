@@ -1,0 +1,115 @@
+%% languages.rls : languages module (Datalog, Nemo)
+%% Same facts and names as languages.owl
+%% DRAFT: check families and parent links against Glottolog
+
+%% ---------- Languages ----------
+attestedLanguage(English) .
+attestedLanguage(German) .
+attestedLanguage(Dutch) .
+attestedLanguage(French) .
+attestedLanguage(Italian) .
+attestedLanguage(Latin) .
+attestedLanguage(Hindi) .
+attestedLanguage(Persian) .
+attestedLanguage(Russian) .
+attestedLanguage(Polish) .
+attestedLanguage(SerbianCroatianBosnian) .
+attestedLanguage(Turkish) .
+attestedLanguage(Finnish) .
+attestedLanguage(Hungarian) .
+attestedLanguage(Japanese) .
+attestedLanguage(Mandarin) .
+attestedLanguage(Vietnamese) .
+attestedLanguage(StandardArabic) .
+attestedLanguage(Amharic) .
+attestedLanguage(Swahili) .
+attestedLanguage(Zulu) .
+attestedLanguage(Yoruba) .
+
+%% ---------- Proto-languages ----------
+protoLanguage(ProtoIndoEuropean) .
+protoLanguage(ProtoItalic) .
+protoLanguage(ProtoGermanic) .
+protoLanguage(ProtoSlavic) .
+protoLanguage(ProtoIndoIranian) .
+
+%% ---------- Families ----------
+languageFamily(AfroAsiatic) .
+languageFamily(AtlanticCongo) .
+languageFamily(Austroasiatic) .
+languageFamily(Bantu) .
+languageFamily(Germanic) .
+languageFamily(IndoEuropean) .
+languageFamily(IndoIranian) .
+languageFamily(Italic) .
+languageFamily(Japonic) .
+languageFamily(Romance) .
+languageFamily(Semitic) .
+languageFamily(SinoTibetan) .
+languageFamily(Slavic) .
+languageFamily(Turkic) .
+languageFamily(Uralic) .
+
+subgroupOf(Germanic, IndoEuropean) .
+subgroupOf(Italic, IndoEuropean) .
+subgroupOf(Romance, Italic) .
+subgroupOf(IndoIranian, IndoEuropean) .
+subgroupOf(Slavic, IndoEuropean) .
+subgroupOf(Semitic, AfroAsiatic) .
+subgroupOf(Bantu, AtlanticCongo) .
+
+%% ---------- Family membership (most specific group) ----------
+memberOfFamily(English, Germanic) .
+memberOfFamily(German, Germanic) .
+memberOfFamily(Dutch, Germanic) .
+memberOfFamily(French, Romance) .
+memberOfFamily(Italian, Romance) .
+memberOfFamily(Latin, Italic) .
+memberOfFamily(Hindi, IndoIranian) .
+memberOfFamily(Persian, IndoIranian) .
+memberOfFamily(Russian, Slavic) .
+memberOfFamily(Polish, Slavic) .
+memberOfFamily(SerbianCroatianBosnian, Slavic) .
+memberOfFamily(Turkish, Turkic) .
+memberOfFamily(Finnish, Uralic) .
+memberOfFamily(Hungarian, Uralic) .
+memberOfFamily(Japanese, Japonic) .
+memberOfFamily(Mandarin, SinoTibetan) .
+memberOfFamily(Vietnamese, Austroasiatic) .
+memberOfFamily(StandardArabic, Semitic) .
+memberOfFamily(Amharic, Semitic) .
+memberOfFamily(Swahili, Bantu) .
+memberOfFamily(Zulu, Bantu) .
+memberOfFamily(Yoruba, AtlanticCongo) .
+
+%% ---------- Parent languages (French and Italian from Latin: Romance literature) ----------
+hasParentLanguage(English, ProtoGermanic) .
+hasParentLanguage(German, ProtoGermanic) .
+hasParentLanguage(Dutch, ProtoGermanic) .
+hasParentLanguage(French, Latin) .
+hasParentLanguage(Italian, Latin) .
+hasParentLanguage(Latin, ProtoItalic) .
+hasParentLanguage(Russian, ProtoSlavic) .
+hasParentLanguage(Polish, ProtoSlavic) .
+hasParentLanguage(SerbianCroatianBosnian, ProtoSlavic) .
+hasParentLanguage(Hindi, ProtoIndoIranian) .
+hasParentLanguage(Persian, ProtoIndoIranian) .
+hasParentLanguage(ProtoGermanic, ProtoIndoEuropean) .
+hasParentLanguage(ProtoItalic, ProtoIndoEuropean) .
+hasParentLanguage(ProtoSlavic, ProtoIndoEuropean) .
+hasParentLanguage(ProtoIndoIranian, ProtoIndoEuropean) .
+
+%% ---------- Rules ----------
+language(?L) :- attestedLanguage(?L) .
+language(?L) :- protoLanguage(?L) .
+
+%% every parent is an ancestor, and ancestry is transitive
+hasAncestor(?L, ?A) :- hasParentLanguage(?L, ?A) .
+hasAncestor(?L, ?B) :- hasAncestor(?L, ?A), hasAncestor(?A, ?B) .
+
+%% groups are transitive, and membership carries up the tree
+subgroupOf(?F, ?H) :- subgroupOf(?F, ?G), subgroupOf(?G, ?H) .
+memberOfFamily(?L, ?G) :- memberOfFamily(?L, ?F), subgroupOf(?F, ?G) .
+hasMember(?F, ?L) :- memberOfFamily(?L, ?F) .
+
+indoEuropeanLanguage(?L) :- attestedLanguage(?L), hasAncestor(?L, ProtoIndoEuropean) .
