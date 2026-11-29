@@ -1,0 +1,48 @@
+%% writing.rls : writing systems module (Datalog, Nemo)
+
+%% ---------- Script types ----------
+scriptType(Alphabet) .
+scriptType(Abjad) .
+scriptType(Abugida) .
+scriptType(Syllabary) .
+scriptType(Logographic) .
+
+%% ---------- Which writing system is of which type ----------
+hasScriptType(LatinScript, Alphabet) .
+hasScriptType(Cyrillic, Alphabet) .
+hasScriptType(Devanagari, Abugida) .
+hasScriptType(ArabicScript, Abjad) .
+hasScriptType(Hanzi, Logographic) .
+hasScriptType(Kana, Syllabary) .
+hasScriptType(Geez, Abugida) .
+
+%% ---------- Which language uses which writing system ----------
+usesWritingSystem(English, LatinScript) .
+usesWritingSystem(German, LatinScript) .
+usesWritingSystem(French, LatinScript) .
+usesWritingSystem(Italian, LatinScript) .
+usesWritingSystem(Dutch, LatinScript) .
+usesWritingSystem(Latin, LatinScript) .
+usesWritingSystem(Polish, LatinScript) .
+usesWritingSystem(Turkish, LatinScript) .
+usesWritingSystem(Finnish, LatinScript) .
+usesWritingSystem(Hungarian, LatinScript) .
+usesWritingSystem(Vietnamese, LatinScript) .
+usesWritingSystem(Swahili, LatinScript) .
+usesWritingSystem(Zulu, LatinScript) .
+usesWritingSystem(Yoruba, LatinScript) .
+usesWritingSystem(Russian, Cyrillic) .
+usesWritingSystem(SerbianCroatianBosnian, LatinScript) .
+usesWritingSystem(SerbianCroatianBosnian, Cyrillic) .
+usesWritingSystem(Hindi, Devanagari) .
+usesWritingSystem(Persian, ArabicScript) .
+usesWritingSystem(StandardArabic, ArabicScript) .
+usesWritingSystem(Mandarin, Hanzi) .
+usesWritingSystem(Japanese, Hanzi) .
+usesWritingSystem(Japanese, Kana) .
+usesWritingSystem(Amharic, Geez) .
+
+%% ---------- Types of things (like domain and range) ---------
+language(?L) :- usesWritingSystem(?L, _) .
+writingSystem(?S) :- usesWritingSystem(_, ?S) .
+writingSystem(?S) :- hasScriptType(?S, _) .
