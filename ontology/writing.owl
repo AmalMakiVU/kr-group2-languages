@@ -1,0 +1,393 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:absolute:h/"
+     xml:base="urn:absolute:h/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:core="http://www.semanticweb.org/group2/languages/core#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:writing="http://www.semanticweb.org/group2/languages/writing#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/group2/languages/writing">
+        <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/core"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#hasScriptType -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/writing#hasScriptType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#ScriptType -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Amharic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Geez"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Dutch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#English -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Finnish -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#French -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#German -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Hindi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Hindi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Devanagari"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Hungarian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Italian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Italian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Japanese -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Hanzi"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Kana"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Latin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Latin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Mandarin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Hanzi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Persian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#ArabicScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Polish -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Russian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Cyrillic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#Cyrillic"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#StandardArabic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#ArabicScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Swahili -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Turkish -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Vietnamese -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Yoruba -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Yoruba">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/languages#Zulu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <core:usesWritingSystem rdf:resource="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Abjad -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Abjad">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Abugida -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Abugida">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Alphabet -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Alphabet">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#ArabicScript -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#ArabicScript">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Abjad"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Cyrillic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Cyrillic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Alphabet"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Devanagari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Devanagari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Abugida"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Geez -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Geez">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Abugida"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Hanzi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Hanzi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Logographic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Kana -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Kana">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Syllabary"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#LatinScript -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#LatinScript">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        <writing:hasScriptType rdf:resource="http://www.semanticweb.org/group2/languages/writing#Alphabet"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Logographic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Logographic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/group2/languages/writing#Syllabary -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/writing#Syllabary">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/writing#ScriptType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#ArabicScript"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#Cyrillic"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#Devanagari"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#Geez"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#Hanzi"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#Kana"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/writing#LatinScript"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
