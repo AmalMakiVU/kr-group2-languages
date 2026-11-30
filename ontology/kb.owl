@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/kb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/languages"/>
+    <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/geography-data"/>
+    <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/language-data"/>
+  </rdf:Description>
+</rdf:RDF>

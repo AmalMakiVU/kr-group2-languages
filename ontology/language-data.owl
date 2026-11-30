@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:core="http://www.semanticweb.org/group2/languages/core#"
+   xmlns:languages="http://www.semanticweb.org/group2/languages/languages#"
+   xmlns:ns1="http://www.semanticweb.org/group2/languages/features#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoEuropean">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Romance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfda415c514274b32a0c27961ef8e6065">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <rdf:rest rdf:nodeID="N815f3fecf5eb47c49ec68e85416ca5d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N815f3fecf5eb47c49ec68e85416ca5d6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
+    <rdf:rest rdf:nodeID="N5c332c0618d346f3810f565e3bea96a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hindi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6235e1c6256468cab9a3396c0e83158">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <rdf:rest rdf:nodeID="Nef9a62e0158342c386ea4d48615b7f2e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Bantu"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Uralic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Bantu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc2f3fc22ac7f4caabad11780944bcbc2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <rdf:rest rdf:nodeID="N4804b1b83dca4129a3290d519bd20df0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd12f7a7e83cd462b906a5729c1b25063">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Bantu"/>
+    <rdf:rest rdf:nodeID="Nb902b2c787ff4b469f46e237f4695c0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea87a0dfcca5429c84e0c005042c84eb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
+    <rdf:rest rdf:nodeID="Nc84fb5973c744621a0227b6432260ba3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc96543222a34a629e069e0beae11081">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
+    <rdf:rest rdf:nodeID="Nd12f7a7e83cd462b906a5729c1b25063"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90ac15dfabde431a9c6e94956b047ed0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na81d0f2f74794432b0ac6fd772f8ff3f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <rdf:rest rdf:nodeID="Ne6235e1c6256468cab9a3396c0e83158"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87752e0856494b15895e4f07d7f5f76b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <rdf:rest rdf:nodeID="Nc2f3fc22ac7f4caabad11780944bcbc2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#PharyngealConsonant"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Austroasiatic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N581bdbf5e8ca463f8395d2983dd7e747">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
+    <rdf:rest rdf:nodeID="Na5781b212e6340d487ff82ab88234447"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8630ae3af87f427db0ecce007f767133">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <rdf:rest rdf:nodeID="Nc3deba02e3864a838b7e34789ddc3bab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Yoruba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#TonalIsolating"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0eb4ffc0727451f942195ab30bd0b4f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
+    <rdf:rest rdf:nodeID="Nfc96543222a34a629e069e0beae11081"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Germanic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5781b212e6340d487ff82ab88234447">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+    <rdf:rest rdf:nodeID="N321e6fbf0bcb4426b6897a30057e60e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c76ef3ed41346e89611d2104742de48">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
+    <rdf:rest rdf:nodeID="Nfda415c514274b32a0c27961ef8e6065"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Slavic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1e6147ac0bd441a85a88db81bb7b8ae">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
+    <rdf:rest rdf:nodeID="Ne0eb4ffc0727451f942195ab30bd0b4f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e0d07cb6d5545219d3871de31449849">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <rdf:rest rdf:nodeID="N8630ae3af87f427db0ecce007f767133"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd914915d08594d749a59142b74905783">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
+    <rdf:rest rdf:nodeID="N7463a7b1554d41029d23c4537618caf9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/language-data">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/languages"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc84fb5973c744621a0227b6432260ba3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b54983aa4f44293ac72dea9de4e4ee1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <rdf:rest rdf:nodeID="N87752e0856494b15895e4f07d7f5f76b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb902b2c787ff4b469f46e237f4695c0c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+    <rdf:rest rdf:nodeID="N581bdbf5e8ca463f8395d2983dd7e747"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7463a7b1554d41029d23c4537618caf9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <rdf:rest rdf:nodeID="Nea87a0dfcca5429c84e0c005042c84eb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0651fc04a8c04cba9ae9543c04ed4b3a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
+    <rdf:rest rdf:nodeID="N63546c9e080e4152aca87ab7bfc2bcb9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoIranian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Latin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoItalic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbaa5d5af1f143cca0d433136646abea">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
+    <rdf:rest rdf:nodeID="Nc1e6147ac0bd441a85a88db81bb7b8ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N321e6fbf0bcb4426b6897a30057e60e7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
+    <rdf:rest rdf:nodeID="Nab44432d35ef4194bdf9dd9fbfd11da8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoItalic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb41ea09ade948c6b46f30958720b39a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <rdf:rest rdf:nodeID="N0651fc04a8c04cba9ae9543c04ed4b3a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japonic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Semitic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Bantu"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
+    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#ClickConsonant"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e9f5b2238694cd7b51b388a8664a7d3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
+    <rdf:rest rdf:nodeID="Nd914915d08594d749a59142b74905783"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4804b1b83dca4129a3290d519bd20df0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <rdf:rest rdf:nodeID="N6eb24c62cec844f0b8d3e012a15a498c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92b53db20c1b426f9adfae241a613ef2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <rdf:rest rdf:nodeID="Nfb41ea09ade948c6b46f30958720b39a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c332c0618d346f3810f565e3bea96a5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <rdf:rest rdf:nodeID="N8e0d07cb6d5545219d3871de31449849"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SinoTibetan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3deba02e3864a838b7e34789ddc3bab">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <rdf:rest rdf:nodeID="N90ac15dfabde431a9c6e94956b047ed0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbb562406b9bb4b0d80fadd98137d5fe5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
+    <rdf:rest rdf:nodeID="N92b53db20c1b426f9adfae241a613ef2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb4cf020e3d9472f9fe96d88e89d7be0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
+    <rdf:rest rdf:nodeID="N4b54983aa4f44293ac72dea9de4e4ee1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63546c9e080e4152aca87ab7bfc2bcb9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
+    <rdf:rest rdf:nodeID="Na81d0f2f74794432b0ac6fd772f8ff3f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef9a62e0158342c386ea4d48615b7f2e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
+    <rdf:rest rdf:nodeID="N6c76ef3ed41346e89611d2104742de48"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93eb79fa6cbb44b8ba0461c9e655953e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nfb4cf020e3d9472f9fe96d88e89d7be0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd584cfdf3e340818deb4d219ccbba88">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Ndbaa5d5af1f143cca0d433136646abea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6eb24c62cec844f0b8d3e012a15a498c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <rdf:rest rdf:nodeID="Nbb562406b9bb4b0d80fadd98137d5fe5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab44432d35ef4194bdf9dd9fbfd11da8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
+    <rdf:rest rdf:nodeID="N2e9f5b2238694cd7b51b388a8664a7d3"/>
+  </rdf:Description>
+</rdf:RDF>

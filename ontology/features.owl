@@ -759,6 +759,79 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#VSO"/>
         </owl:distinctMembers>
     </rdf:Description>
+
+    <!-- added 30 Nov: missing WALS 20A values, Isolating/Concatenative definitions, all-different for 20A and stress values -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/features#TonalIsolating">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#MorphologicalType"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/features#TonalConcatenative">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#MorphologicalType"/>
+    </owl:NamedIndividual>
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#IsolatingLanguage">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:oneOf rdf:parseType="Collection">
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#TonalIsolating"/>
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+                                </owl:oneOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ConcatenativeLanguage">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:oneOf rdf:parseType="Collection">
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#TonalConcatenative"/>
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#AblautConcatenative"/>
+                                <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+                                </owl:oneOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#ExclusivelyTonal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#TonalIsolating"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#TonalConcatenative"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#AblautConcatenative"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+        </owl:distinctMembers>
+    </rdf:Description>
 </rdf:RDF>
 
 
