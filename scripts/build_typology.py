@@ -10,7 +10,7 @@ Usage:
 Writes data/typology_values.csv with one row per language, property and value.
 Missing values are left out on purpose (open world): "no row" means "not recorded".
 """
-import argparse, csv, collections, pathlib
+import argparse, csv, collections, pathlib, unicodedata
 
 # language name in our KB -> (WALS code, Glottocode)
 LANGS = {
@@ -48,13 +48,24 @@ NOTES = {
     ('Amharic', '85A'): 'Greenberg: prepositions',
 }
 
-# Vowel harmony: literature, not WALS (citations to verify before the report)
+# Vowel harmony: literature, not WALS (pages checked against the books, see the Data research tab)
 HARMONY = {
-    'Turkish': 'Kornfilt 1997, Turkish (Routledge)',
-    'Finnish': 'Karlsson 1999, Finnish: An Essential Grammar (Routledge)',
-    'Hungarian': 'Siptar and Torkenczy 2000, The Phonology of Hungarian (OUP)',
-    'Yoruba': 'Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2)',
+    'Turkish': 'Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25',
+    'Finnish': 'Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18',
+    'Hungarian': 'Hayes and Londe 2006, Phonology 23(1), p. 62',
+    'Yoruba': 'Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217',
 }
+
+# PHOIBLE has Serbian-Croatian-Bosnian only under the dialect-level codes
+PHOIBLE_CODES = {'sout1528': ['croa1245', 'serb1264']}
+
+# Vowel qualities as in WALS 2A: length, nasality and other diacritics don't add, diphthongs don't count
+BASE_VOWELS = set('aeiouyæøœɐɑɒɔəɛɜɞɤɨɪɯɵɶʉʊʌʏɘ')
+
+def quality(segment):
+    letters = [ch for ch in unicodedata.normalize('NFD', segment) if ch in BASE_VOWELS]
+    return letters[0] if len(letters) == 1 else None
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -113,11 +124,34 @@ def main():
                 if ok and (lang, k) not in have:
                     add(lang, 'hasPhoneme', k, f'PHOIBLE 2.0 inventory {i} ({srcid[i]})')
                     have.add((lang, k))
+    # Vowel inventory from PHOIBLE where WALS 2A has no value (source order: WALS first, D18)
+    # The smallest inventory decides, so a language only counts as large if every source agrees
+    vowel = {r['Name'] for r in csv.DictReader(open(Ph / 'parameters.csv', encoding='utf-8')) if r['SegmentClass'] == 'vowel'}
+    have_v = {r['language'] for r in rows if r['property'] == 'hasVowelInventory'}
+    for lang, (w, g) in LANGS.items():
+        if lang in have_v:
+            continue
+        counts = {}
+        for (l, i), segs in inv.items():
+            if l == g or l in PHOIBLE_CODES.get(g, []):
+                counts[i] = len({quality(s) for s in segs if s in vowel} - {None})
+        if not counts:
+            continue
+        smallest = min(counts.values())
+        if smallest >= 7:
+            size = 'LargeVowelInventory'
+        elif smallest >= 5:
+            size = 'AverageVowelInventory'
+        else:
+            size = 'SmallVowelInventory'
+        ids = sorted(counts, key=int)
+        add(lang, 'hasVowelInventory', size, 'PHOIBLE 2.0 inventories ' + ' '.join(ids),
+            'no WALS 2A value; vowel qualities per inventory: ' + ' '.join(str(counts[i]) for i in ids))
     for lang, src in HARMONY.items():
-        add(lang, 'hasProcess', 'VowelHarmony', src, 'literature; citation to verify')
+        add(lang, 'hasProcess', 'VowelHarmony', src, 'literature')
     out = pathlib.Path(a.out); out.parent.mkdir(exist_ok=True)
     with open(out, 'w', newline='', encoding='utf-8') as f:
-        wr = csv.DictWriter(f, fieldnames=['language', 'glottocode', 'property', 'value', 'source', 'note'])
+        wr = csv.DictWriter(f, fieldnames=['language', 'glottocode', 'property', 'value', 'source', 'note'], lineterminator='\n')
         wr.writeheader(); wr.writerows(rows)
     print(f'{len(rows)} rows -> {out}')
 

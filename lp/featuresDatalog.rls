@@ -117,10 +117,14 @@ hasVowelInventory(Yoruba, LargeVowelInventory) .   %% WALS 2A (yor)
 hasTone(Yoruba, ComplexTone) .   %% WALS 13A (yor)
 hasMorphType(Yoruba, TonalIsolating) .   %% WALS 20A (yor)
 hasPhoneme(StandardArabic, PharyngealConsonant) .   %% PHOIBLE 2.0 inventory 2157 (UZ)
-hasProcess(Turkish, VowelHarmony) .   %% Kornfilt 1997, Turkish (Routledge)
-hasProcess(Finnish, VowelHarmony) .   %% Karlsson 1999, Finnish: An Essential Grammar (Routledge)
-hasProcess(Hungarian, VowelHarmony) .   %% Siptar and Torkenczy 2000, The Phonology of Hungarian (OUP)
-hasProcess(Yoruba, VowelHarmony) .   %% Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2)
+hasVowelInventory(Dutch, LargeVowelInventory) .   %% PHOIBLE 2.0 inventories 1050 2169 2170 2171 2172 2173 2174 2405
+hasVowelInventory(Italian, LargeVowelInventory) .   %% PHOIBLE 2.0 inventories 1145 2195 2427
+hasVowelInventory(SerbianCroatianBosnian, AverageVowelInventory) .   %% PHOIBLE 2.0 inventories 1139 2499
+hasVowelInventory(StandardArabic, SmallVowelInventory) .   %% PHOIBLE 2.0 inventories 2157
+hasProcess(Turkish, VowelHarmony) .   %% Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25
+hasProcess(Finnish, VowelHarmony) .   %% Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18
+hasProcess(Hungarian, VowelHarmony) .   %% Hayes and Londe 2006, Phonology 23(1), p. 62
+hasProcess(Yoruba, VowelHarmony) .   %% Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217
 
 %% ================= Rules (features module) =================
 

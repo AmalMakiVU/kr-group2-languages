@@ -113,7 +113,11 @@ Yoruba,yoru1245,hasVowelInventory,LargeVowelInventory,WALS 2A (yor),
 Yoruba,yoru1245,hasTone,ComplexTone,WALS 13A (yor),
 Yoruba,yoru1245,hasMorphType,TonalIsolating,WALS 20A (yor),
 StandardArabic,stan1318,hasPhoneme,PharyngealConsonant,PHOIBLE 2.0 inventory 2157 (UZ),
-Turkish,nucl1301,hasProcess,VowelHarmony,"Kornfilt 1997, Turkish (Routledge)",literature; citation to verify
-Finnish,finn1318,hasProcess,VowelHarmony,"Karlsson 1999, Finnish: An Essential Grammar (Routledge)",literature; citation to verify
-Hungarian,hung1274,hasProcess,VowelHarmony,"Siptar and Torkenczy 2000, The Phonology of Hungarian (OUP)",literature; citation to verify
-Yoruba,yoru1245,hasProcess,VowelHarmony,"Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2)",literature; citation to verify
+Dutch,dutc1256,hasVowelInventory,LargeVowelInventory,PHOIBLE 2.0 inventories 1050 2169 2170 2171 2172 2173 2174 2405,no WALS 2A value; vowel qualities per inventory: 12 12 14 17 13 15 15 14
+Italian,ital1282,hasVowelInventory,LargeVowelInventory,PHOIBLE 2.0 inventories 1145 2195 2427,no WALS 2A value; vowel qualities per inventory: 7 7 7
+SerbianCroatianBosnian,sout1528,hasVowelInventory,AverageVowelInventory,PHOIBLE 2.0 inventories 1139 2499,no WALS 2A value; vowel qualities per inventory: 5 5
+StandardArabic,stan1318,hasVowelInventory,SmallVowelInventory,PHOIBLE 2.0 inventories 2157,no WALS 2A value; vowel qualities per inventory: 3
+Turkish,nucl1301,hasProcess,VowelHarmony,"Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25",literature
+Finnish,finn1318,hasProcess,VowelHarmony,"Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18",literature
+Hungarian,hung1274,hasProcess,VowelHarmony,"Hayes and Londe 2006, Phonology 23(1), p. 62",literature
+Yoruba,yoru1245,hasProcess,VowelHarmony,"Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217",literature
