@@ -148,6 +148,11 @@ def check_genealogy(path: Path):
     with onto:
         thing = onto.world["http://www.w3.org/2002/07/owl#Thing"]
         french, latin = thing("TestFrench"), thing("TestLatin")
+        # Since D29 only attested languages count as IndoEuropeanLanguage
+        attested = world.search_one(iri="*#AttestedLanguage")
+        if attested is not None:
+            french.is_a.append(attested)
+            latin.is_a.append(attested)
         french.__setattr__(parent.python_name, [latin])
         latin.__setattr__(parent.python_name, [pie])
     reason(world)
