@@ -76,8 +76,22 @@ def main():
     # typology values (from data/typology_values.csv)
     rows = list(csv.DictReader(open(REPO / 'data' / 'typology_values.csv', encoding='utf-8')))
     orders = collections.defaultdict(list)
+    # Source of each value as an OWL 2 axiom annotation (D18): HermiT ignores annotations,
+    # so the provenance is kept without changing what the reasoner infers
+    DCT = rdflib.Namespace('http://purl.org/dc/terms/')
+    g.bind('dcterms', DCT)
+    g.add((DCT.source, RDF.type, OWL.AnnotationProperty))
     for r in rows:
-        g.add((iri(r['language']), prop(r['property']), N[r['value']]))
+        s, p, o = iri(r['language']), prop(r['property']), N[r['value']]
+        g.add((s, p, o))
+        ax = BNode()
+        g.add((ax, RDF.type, OWL.Axiom))
+        g.add((ax, OWL.annotatedSource, s))
+        g.add((ax, OWL.annotatedProperty, p))
+        g.add((ax, OWL.annotatedTarget, o))
+        g.add((ax, DCT.source, rdflib.Literal(r['source'])))
+        if r['note']:
+            g.add((ax, rdflib.RDFS.comment, rdflib.Literal(r['note'])))
         if r['property'] == 'hasWordOrder': orders[r['language']].append(r['value'])
 
     # every family/language individual declared different (no unique name assumption in OWL)
