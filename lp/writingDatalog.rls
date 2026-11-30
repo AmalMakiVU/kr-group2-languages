@@ -46,3 +46,21 @@ usesWritingSystem(Amharic, Geez) .
 language(?L) :- usesWritingSystem(?L, _) .
 writingSystem(?S) :- usesWritingSystem(_, ?S) .
 writingSystem(?S) :- hasScriptType(?S, _) .
+
+%% ================= Rules for Q5 and Q6 (added 30 Nov) =================
+
+%% ---------- Q5 (script half): at least two different writing systems ----------
+%% OWL: MultiScriptLanguage = Language and (usesWritingSystem min 2 WritingSystem), needs AllDifferent
+multiScriptLanguage(?L) :- usesWritingSystem(?L, ?W1), usesWritingSystem(?L, ?W2), ?W1 != ?W2 .
+%% Q5 combined: needs multiCountryLanguage from the geography rules (merged program)
+multiCountryMultiScriptLanguage(?L) :- multiCountryLanguage(?L), multiScriptLanguage(?L) .
+
+%% ---------- Q6: one writing system per family? (needs hasMember from languagesDatalog.rls) ----------
+%% Reading 1 (variety): the members of a family use more than one writing system
+familyWithSeveralWritingSystems(?F) :- hasMember(?F, ?L1), usesWritingSystem(?L1, ?W1),
+                                       hasMember(?F, ?L2), usesWritingSystem(?L2, ?W2), ?W1 != ?W2 .
+%% Reading 2 (shared): a writing system used by EVERY member of the family (closed world)
+memberNotUsing(?F, ?W) :- hasMember(?F, ?L), writingSystem(?W), ~usesWritingSystem(?L, ?W) .
+familySharesWritingSystem(?F, ?W) :- hasMember(?F, ?L), usesWritingSystem(?L, ?W), ~memberNotUsing(?F, ?W) .
+familyWithSharedWritingSystem(?F) :- familySharesWritingSystem(?F, ?W) .
+familyWithoutSharedWritingSystem(?F) :- hasMember(?F, ?L), ~familyWithSharedWritingSystem(?F) .
