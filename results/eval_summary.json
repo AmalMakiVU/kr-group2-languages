@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30 18:34",
- "runs": 5,
+ "date": "2026-12-01 15:20",
+ "runs": 3,
  "unsat": [],
  "rows": [
   {
@@ -415,13 +415,16 @@
    "question": "Which languages are official in at least two countries and written in at least two writing systems?",
    "system": "Datalog",
    "name": "multiCountryMultiScriptLanguage",
-   "answer": null,
-   "count": "",
+   "answer": [
+    "Japanese",
+    "SerbianCroatianBosnian"
+   ],
+   "count": 2,
    "expected": [
     "Japanese",
     "SerbianCroatianBosnian"
    ],
-   "match": "pending (rules not in lp/ yet)",
+   "match": "match",
    "note": "Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
   },
   {
@@ -569,8 +572,8 @@
   },
   {
    "cq": "Q10",
-   "part": "",
-   "question": "Which countries have official languages with both VO and OV order?",
+   "part": "broad",
+   "question": "Which countries have official languages with both VO and OV order? (a two-order language counts on its own)",
    "system": "OWL",
    "name": "MixedOrderCountry",
    "answer": [
@@ -590,19 +593,80 @@
    "count": 12,
    "expected": null,
    "match": "check",
-   "note": "no fixed expected list; check against the country data"
+   "note": "broad reading: German, Dutch, Hungarian make a country mixed by themselves"
   },
   {
    "cq": "Q10",
-   "part": "",
-   "question": "Which countries have official languages with both VO and OV order?",
+   "part": "broad",
+   "question": "Which countries have official languages with both VO and OV order? (a two-order language counts on its own)",
    "system": "Datalog",
    "name": "mixedOrderCountry",
-   "answer": null,
-   "count": "",
+   "answer": [
+    "Austria",
+    "Belgium",
+    "Germany",
+    "Hungary",
+    "India",
+    "KingdomOfTheNetherlands",
+    "Liechtenstein",
+    "Luxembourg",
+    "Palau",
+    "Slovenia",
+    "Suriname",
+    "Switzerland"
+   ],
+   "count": 12,
    "expected": null,
-   "match": "pending (rules not in lp/ yet)",
-   "note": "no fixed expected list; check against the country data"
+   "match": "check",
+   "note": "broad reading: German, Dutch, Hungarian make a country mixed by themselves"
+  },
+  {
+   "cq": "Q10",
+   "part": "strict",
+   "question": "Which countries have a VO-only and an OV-only official language?",
+   "system": "OWL",
+   "name": "MixedOrderCountryStrict",
+   "answer": [],
+   "count": 0,
+   "expected": [
+    "India"
+   ],
+   "match": "contrast (expected): needs closure axioms",
+   "note": "strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+  },
+  {
+   "cq": "Q10",
+   "part": "strict",
+   "question": "Which countries have a VO-only and an OV-only official language?",
+   "system": "Datalog",
+   "name": "mixedOrderCountryStrict",
+   "answer": [
+    "India",
+    "Palau"
+   ],
+   "count": 2,
+   "expected": [
+    "India"
+   ],
+   "match": "extra: Palau",
+   "note": "strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+  },
+  {
+   "cq": "Q10",
+   "part": "strict, with closure",
+   "question": "Q10 strict, OWL with closure axioms",
+   "system": "OWL",
+   "name": "MixedOrderCountryStrict (closure)",
+   "answer": [
+    "India",
+    "Palau"
+   ],
+   "count": 2,
+   "expected": [
+    "India"
+   ],
+   "match": "extra: Palau",
+   "note": "closure-data.owl"
   },
   {
    "cq": "Q11",
@@ -814,13 +878,14 @@
   }
  ],
  "timing_median": {
-  "hermit_kb": 2.4670845329999906,
-  "hermit_closure": 2.5694730919999813,
-  "nemo_wall": 0.09519042600001626,
-  "nemo_reasoning": 0.004
+  "hermit_kb": 6.746338006000002,
+  "hermit_closure": 10.722790336000003,
+  "nemo_wall": 0.16026322899999457,
+  "nemo_reasoning": 0.008
  },
  "lp_files": [
   "featuresDatalog.rls",
+  "geographyDatalog.rls",
   "languagesDatalog.rls",
   "writingDatalog.rls"
  ],
@@ -828,10 +893,10 @@
   "languages": 22
  },
  "counts": {
-  "match": 27,
-  "total": 32,
-  "contrast": 2,
-  "pending": 2,
-  "check": 1
+  "match": 28,
+  "total": 35,
+  "contrast": 3,
+  "pending": 0,
+  "check": 2
  }
 }

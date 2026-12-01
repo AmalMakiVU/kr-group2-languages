@@ -51,8 +51,10 @@ CQS = [
   ['Mandarin','Vietnamese','Yoruba'], ''),
  ('Q10', 'broad', 'Which countries have official languages with both VO and OV order? (a two-order language counts on its own)', 'geography#MixedOrderCountry', 'mixedOrderCountry',
   None, 'broad reading: German, Dutch, Hungarian make a country mixed by themselves'),
- ('Q10', 'strict', 'Which countries have a VO-only and an OV-only official language?', None, 'mixedOrderCountryStrict',
+ ('Q10', 'strict', 'Which countries have a VO-only and an OV-only official language?', 'languages#MixedOrderCountryStrict', 'mixedOrderCountryStrict',
   ['India'], 'strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses'),
+ ('Q10', 'strict, with closure', 'Q10 strict, OWL with closure axioms', 'languages#MixedOrderCountryStrict@closure', None,
+  ['India'], 'closure-data.owl'),
  ('Q11', 'fixed', 'Which languages have fixed stress?', 'features#FixedStressLanguage', 'fixedStressLanguage',
   ['Finnish','Hungarian','Persian','Polish','Swahili','Zulu'], ''),
  ('Q11', 'not fixed', 'Which languages have no fixed stress?', 'features#NoFixedStressLanguage', 'noFixedStressLanguage',
@@ -115,14 +117,15 @@ def main():
     open_classes = [c[3] for c in CQS if c[3] and '@' not in c[3]] + ['features#TonalLanguage', 'features#NonTonalLanguage',
                     'features#IsolatingLanguage', 'features#ConcatenativeLanguage']
     print('HermiT on kb.owl ...'); owl, t_owl, unsat = owl_run('kb.owl', open_classes, a.runs)
-    print('HermiT on closure-data.owl ...'); owlc, t_owlc, unsatc = owl_run('closure-data.owl', ['features#Universal4Violator'], a.runs)
+    print('HermiT on closure-data.owl ...'); owlc, t_owlc, unsatc = owl_run('closure-data.owl', ['features#Universal4Violator', 'languages#MixedOrderCountryStrict'], a.runs)
     print('Nemo on lp/*.rls ...'); dl, t_dl, t_dl_int = nemo_run(a.nemo, a.runs)
     one = lambda p: sorted({r[0] for r in dl.get(p, [])}) if p in dl else None
 
     rows = []
     # mismatches that are the point of the comparison (OWL open world), not errors
     CONTRAST = {('Q7', ''): 'contrast (expected): OWL cannot require two different members',
-                ('Q8', 'open world'): 'contrast (expected): needs closure axioms'}
+                ('Q8', 'open world'): 'contrast (expected): needs closure axioms',
+                ('Q10', 'strict'): 'contrast (expected): needs closure axioms'}
     geo_missing = not dl.get('officialLanguageIn')
     for q, part, text, oc, pred, exp, note in CQS:
         if oc:

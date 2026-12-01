@@ -1,7 +1,7 @@
 term,kind,module,class_group,definition,source,in_owl,in_lp,added_by,notes,definition_source,plan_group
 AdpositionType,class,core,Feature,,,yes,no,Amal,,,Classes
 Case,class,core,Feature,,,yes,no,Amal,,,Classes
-Country,class,core,,,,yes,no,Amal,,,Classes
+Country,class,core,,,,yes,yes,Amal,,,Classes
 EGIDSLevel,class,core,,,,yes,no,Amal,,,
 Feature,class,core,,,,yes,no,Amal,,,
 Language,class,core,,,,yes,yes,Amal,,,Classes
@@ -42,9 +42,10 @@ TonalLanguage,defined class,features,Language,,,yes,yes,generated 30 Nov,,,Defin
 Universal4Violator,defined class,features,,,,yes,yes,generated 30 Nov,formerly ViolatesUniversal4,,DefinedClasses
 VOLanguage,defined class,features,,,,yes,yes,Amal,,,DefinedClasses
 VowelHarmonyLanguage,defined class,features,,,,yes,yes,generated 30 Nov,,,DefinedClasses
-MixedOrderCountry,defined class,geography,,,own definition,yes,no,generated 30 Nov,Country with at least one official VO language and at least one official OV language,,defined class
+MixedOrderCountry,defined class,geography,,,own definition,yes,yes,generated 30 Nov,Country with at least one official VO language and at least one official OV language,,defined class
 MultiCountryLanguage,defined class,geography,,,,yes,yes,generated 30 Nov,,,
 IndoEuropeanLanguage,defined class,languages,Language,,,yes,yes,Amal,,,DefinedClasses
+MixedOrderCountryStrict,defined class,languages,,,,yes,yes,generated 30 Nov,,,
 MultiCountryMultiScriptLanguage,defined class,languages,,,,yes,yes,generated 30 Nov,,,
 MultiScriptLanguage,defined class,writing,,,,yes,yes,generated 30 Nov,,,
 concernsFeature,object property,core,Universal → Feature,,,yes,no,Amal,,,
@@ -67,8 +68,8 @@ usesWritingSystem,object property,core,Language → WritingSystem,,,yes,yes,Amal
 hasStress,object property,features,Language → StressType; ⊑ hasPhonemicFeature; functional,,,yes,yes,generated 30 Nov,,,
 hasTone,object property,features,Language → ToneSystem; ⊑ hasPhonemicFeature; functional,,,yes,yes,generated 30 Nov,,,
 hasVowelInventory,object property,features,Language → VowelInventorySize; ⊑ hasFeature; functional,,,yes,yes,generated 30 Nov,,,
-hasOfficialLanguage,object property,geography,? → ?; inverse of officialLanguageIn,,,yes,no,generated 30 Nov,,,
-officialLanguageIn,object property,geography,Language → Country,,,yes,no,generated 30 Nov,,,
+hasOfficialLanguage,object property,geography,? → ?; inverse of officialLanguageIn,,,yes,yes,generated 30 Nov,,,
+officialLanguageIn,object property,geography,Language → Country,,,yes,yes,generated 30 Nov,,,
 hasAncestor,object property,languages,Language → Language; transitive,,,yes,yes,Amal,,,Roles
 hasParentLanguage,object property,languages,Language → Language; ⊑ hasAncestor,,,yes,yes,Amal,,,Roles
 hasScriptType,object property,writing,WritingSystem → ScriptType,,,yes,yes,generated 30 Nov,,,Roles
@@ -89,6 +90,9 @@ toneNotRecorded,Datalog predicate,featuresDatalog,,,,no,yes,generated 30 Nov,,,
 toneValue,Datalog predicate,featuresDatalog,,,,no,yes,generated 30 Nov,,,
 voOrder,Datalog predicate,featuresDatalog,,,,no,yes,generated 30 Nov,formerly VOOrder,,Classes
 wordOrderNotRecorded,Datalog predicate,featuresDatalog,,,,no,yes,generated 30 Nov,,,
+hasOfficialCountry,Datalog predicate,geographyDatalog,,,,no,yes,generated 30 Nov,,,
+noOfficialCountry,Datalog predicate,geographyDatalog,,,,no,yes,generated 30 Nov,,,
+unknownOfficialLanguage,Datalog predicate,geographyDatalog,,,,no,yes,generated 30 Nov,,,
 familySharesWritingSystem,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
 familyWithoutSharedWritingSystem,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
 familyWithSeveralWritingSystems,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
@@ -117,7 +121,7 @@ PharyngealConsonant,individual,features,Pharyngeal,,,yes,yes,generated 30 Nov,,,
 Postpositions,individual,features,AdpositionType,,,yes,yes,generated 30 Nov,formerly Postposition,,Classes
 Prepositions,individual,features,AdpositionType,,,yes,yes,generated 30 Nov,formerly Preposition,,Classes
 SimpleTone,individual,features,ToneSystem,,,yes,yes,generated 30 Nov,,,
-SmallVowelInventory,individual,features,VowelInventorySize,,,yes,no,generated 30 Nov,,,
+SmallVowelInventory,individual,features,VowelInventorySize,,,yes,yes,generated 30 Nov,,,
 SOV,individual,features,WordOrderType,,,yes,yes,Amal,,,Classes
 SVO,individual,features,WordOrderType,,,yes,yes,Amal,,,Classes
 TonalConcatenative,individual,features,MorphologicalType,,,yes,yes,generated 30 Nov,,,
@@ -125,7 +129,7 @@ TonalIsolating,individual,features,MorphologicalType,,,yes,yes,generated 30 Nov,
 VOS,individual,features,WordOrderType,,,yes,yes,Amal,,,Classes
 VowelHarmony,individual,features,Process,,,yes,yes,generated 30 Nov,,,Classes
 VSO,individual,features,WordOrderType,,,yes,yes,Amal,,,Classes
-(128 countries),individual,geography (data),Country,Generated from Wikidata by scripts/build_geography.py,Wikidata,yes,no,Bengisu,listed in ontology/geography-data.owl,,Individuals
+(128 countries),individual,geography (data),Country,Generated from Wikidata by scripts/build_geography.py,Wikidata,yes,yes,Bengisu,listed in ontology/geography-data.owl,,Individuals
 Amharic,individual,languages,"AttestedLanguage, Language",,Glottolog,yes,yes,Isabela,,,individual
 Dutch,individual,languages,"AttestedLanguage, Language",,Glottolog,yes,yes,Isabela,,,individual
 English,individual,languages,"AttestedLanguage, Language",,,yes,yes,generated 30 Nov,,,Individuals
@@ -179,14 +183,14 @@ Kana,individual,writing,WritingSystem,,,yes,yes,generated 30 Nov,,,Individuals
 LatinScript,individual,writing,WritingSystem,,,yes,yes,generated 30 Nov,formerly LatinAlphabet,,Individuals
 Logographic,individual,writing,ScriptType,,,yes,yes,generated 30 Nov,,,Classes
 Syllabary,individual,writing,ScriptType,,,yes,yes,generated 30 Nov,,,Classes
-AllLatinFamily,,,,,,no,no,,"planned, not built",,DefinedClasses
-ComplexConsonantLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
-ContourTone,,,,,,no,no,,"planned, not built",,Classes
-FreeOrderLanguage,,,,,,no,no,Amal,"planned, not built",,DefinedClasses
-hasLanguage,,,,,own definition,no,no,,"planned, not built",,role
-LevelTone,,,,,,no,no,,"planned, not built",,Classes
-LowVowelLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
-PitchAccent,,,,,WALS 13A,no,no,,"planned, not built",,class
-ProtoUralic,,,,,,no,no,,"planned, not built; the exact intermediate nodes from Glottolog",,Individuals
-RichVowelLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
-SpreadMultiScriptLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
+AllLatinFamily,,,,,,no,no,,"planned, not built; planned, not built",,DefinedClasses
+ComplexConsonantLanguage,,,,,,no,no,,"planned, not built; planned, not built",,DefinedClasses
+ContourTone,,,,,,no,no,,"planned, not built; planned, not built",,Classes
+FreeOrderLanguage,,,,,,no,no,Amal,"planned, not built; planned, not built",,DefinedClasses
+hasLanguage,,,,,own definition,no,no,,"planned, not built; planned, not built",,role
+LevelTone,,,,,,no,no,,"planned, not built; planned, not built",,Classes
+LowVowelLanguage,,,,,,no,no,,"planned, not built; planned, not built",,DefinedClasses
+PitchAccent,,,,,WALS 13A,no,no,,"planned, not built; planned, not built",,class
+ProtoUralic,,,,,,no,no,,"planned, not built; planned, not built; the exact intermediate nodes from Glottolog",,Individuals
+RichVowelLanguage,,,,,,no,no,,"planned, not built; planned, not built",,DefinedClasses
+SpreadMultiScriptLanguage,,,,,,no,no,,"planned, not built; planned, not built",,DefinedClasses

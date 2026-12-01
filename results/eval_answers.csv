@@ -15,7 +15,7 @@ Q3,harmony languages,Datalog,vowelHarmonyLanguage,4,Finnish; Hungarian; Turkish;
 Q4,,OWL,MarkedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
 Q4,,Datalog,markedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
 Q5,,OWL,MultiCountryMultiScriptLanguage,2,Japanese; SerbianCroatianBosnian,Japanese; SerbianCroatianBosnian,match,"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
-Q5,,Datalog,multiCountryMultiScriptLanguage,,,Japanese; SerbianCroatianBosnian,pending (rules not in lp/ yet),"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+Q5,,Datalog,multiCountryMultiScriptLanguage,2,Japanese; SerbianCroatianBosnian,Japanese; SerbianCroatianBosnian,match,"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
 Q6,shared reading,Datalog,familyWithoutSharedWritingSystem,5,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,match,"closed world (""for all members""); parents of the three expected families included"
 Q7,,OWL,MixedMorphologyFamily,2,AtlanticCongo; SinoTibetan,AtlanticCongo,contrast (expected): OWL cannot require two different members,"two different languages (Q7 reading, to confirm)"
 Q7,,Datalog,mixedMorphologyFamily,1,AtlanticCongo,AtlanticCongo,match,"two different languages (Q7 reading, to confirm)"
@@ -24,8 +24,11 @@ Q8,open world,Datalog,universal4Violator,1,Persian,Persian,match,OWL without clo
 Q8,with closure,OWL,Universal4Violator (closure),1,Persian,Persian,match,closure-data.owl
 Q9,,OWL,TonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
 Q9,,Datalog,tonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
-Q10,,OWL,MixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,no fixed expected list; check against the country data
-Q10,,Datalog,mixedOrderCountry,,,,pending (rules not in lp/ yet),no fixed expected list; check against the country data
+Q10,broad,OWL,MixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
+Q10,broad,Datalog,mixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
+Q10,strict,OWL,MixedOrderCountryStrict,0,,India,contrast (expected): needs closure axioms,"strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+Q10,strict,Datalog,mixedOrderCountryStrict,2,India; Palau,India,extra: Palau,"strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+Q10,"strict, with closure",OWL,MixedOrderCountryStrict (closure),2,India; Palau,India,extra: Palau,closure-data.owl
 Q11,fixed,OWL,FixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
 Q11,fixed,Datalog,fixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
 Q11,not fixed,OWL,NoFixedStressLanguage,10,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,match,"French, Turkish: sources conflict"

@@ -120,7 +120,7 @@ def main():
                      in_lp='yes' if 'officialLanguageIn' in P else 'no', definition='Generated from Wikidata by scripts/build_geography.py',
                      source='Wikidata', added_by='Bengisu', notes='listed in ontology/geography-data.owl', definition_source='', plan_group='Individuals'))
     for name, h in old.items():
-        if name in seen or name in O: continue
+        if name in seen or name in O or name.startswith('('): continue
         rows.append(dict(term=name, kind='', module='', class_group='', in_owl='no', in_lp='no', **{k: h.get(k, '') for k in ['definition', 'source', 'definition_source', 'plan_group']},
                          added_by=h.get('added_by', ''), notes=('planned, not built' + ('; ' + h['notes'] if h.get('notes') else ''))))
     order = {'class': 0, 'defined class': 1, 'object property': 2, 'data property': 3, 'Datalog predicate': 4, 'individual': 5, '': 6}
