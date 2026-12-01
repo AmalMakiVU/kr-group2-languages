@@ -1,0 +1,33 @@
+cq,part,system,class_or_predicate,count,answer,expected,match,note
+Q1,VO,OWL,VOLanguage,16,Dutch; English; Finnish; French; German; Hungarian; Italian; Mandarin; Polish; Russian; SerbianCroatianBosnian; StandardArabic; Swahili; Vietnamese; Yoruba; Zulu,Dutch; English; Finnish; French; German; Hungarian; Italian; Mandarin; Polish; Russian; SerbianCroatianBosnian; StandardArabic; Swahili; Vietnamese; Yoruba; Zulu,match,includes the three two-order languages (WALS 81B)
+Q1,VO,Datalog,voLanguage,16,Dutch; English; Finnish; French; German; Hungarian; Italian; Mandarin; Polish; Russian; SerbianCroatianBosnian; StandardArabic; Swahili; Vietnamese; Yoruba; Zulu,Dutch; English; Finnish; French; German; Hungarian; Italian; Mandarin; Polish; Russian; SerbianCroatianBosnian; StandardArabic; Swahili; Vietnamese; Yoruba; Zulu,match,includes the three two-order languages (WALS 81B)
+Q1,OV,OWL,OVLanguage,8,Amharic; Dutch; German; Hindi; Hungarian; Japanese; Persian; Turkish,Amharic; Dutch; German; Hindi; Hungarian; Japanese; Persian; Turkish,match,
+Q1,OV,Datalog,ovLanguage,8,Amharic; Dutch; German; Hindi; Hungarian; Japanese; Persian; Turkish,Amharic; Dutch; German; Hindi; Hungarian; Japanese; Persian; Turkish,match,
+Q1,no dominant order,OWL,NoDominantOrderLanguage,3,Dutch; German; Hungarian,Dutch; German; Hungarian,match,derived: VO and OV
+Q1,no dominant order,Datalog,noDominantOrderLanguage,3,Dutch; German; Hungarian,Dutch; German; Hungarian,match,derived: VO and OV
+Q1,not recorded,Datalog,wordOrderNotRecorded,1,Latin,Latin,match,OWL cannot list missing facts (open world)
+Q2,,OWL,IndoEuropeanLanguage,11,Dutch; English; French; German; Hindi; Italian; Latin; Persian; Polish; Russian; SerbianCroatianBosnian,Dutch; English; French; German; Hindi; Italian; Latin; Persian; Polish; Russian; SerbianCroatianBosnian,match,proto-languages excluded (AttestedLanguage)
+Q2,,Datalog,indoEuropeanLanguage,11,Dutch; English; French; German; Hindi; Italian; Latin; Persian; Polish; Russian; SerbianCroatianBosnian,Dutch; English; French; German; Hindi; Italian; Latin; Persian; Polish; Russian; SerbianCroatianBosnian,match,proto-languages excluded (AttestedLanguage)
+Q3,counterexamples,OWL,Q3Counterexample,0,,,match,no counterexample
+Q3,counterexamples,Datalog,q3Counterexample,0,,,match,no counterexample
+Q3,harmony languages,OWL,VowelHarmonyLanguage,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
+Q3,harmony languages,Datalog,vowelHarmonyLanguage,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
+Q4,,OWL,MarkedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
+Q4,,Datalog,markedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
+Q5,,OWL,MultiCountryMultiScriptLanguage,2,Japanese; SerbianCroatianBosnian,Japanese; SerbianCroatianBosnian,match,"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+Q5,,Datalog,multiCountryMultiScriptLanguage,,,Japanese; SerbianCroatianBosnian,pending (rules not in lp/ yet),"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+Q6,shared reading,Datalog,familyWithoutSharedWritingSystem,5,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,match,"closed world (""for all members""); parents of the three expected families included"
+Q7,,OWL,MixedMorphologyFamily,2,AtlanticCongo; SinoTibetan,AtlanticCongo,contrast (expected): OWL cannot require two different members,"two different languages (Q7 reading, to confirm)"
+Q7,,Datalog,mixedMorphologyFamily,1,AtlanticCongo,AtlanticCongo,match,"two different languages (Q7 reading, to confirm)"
+Q8,open world,OWL,Universal4Violator,0,,Persian,contrast (expected): needs closure axioms,OWL without closure axioms
+Q8,open world,Datalog,universal4Violator,1,Persian,Persian,match,OWL without closure axioms
+Q8,with closure,OWL,Universal4Violator (closure),1,Persian,Persian,match,closure-data.owl
+Q9,,OWL,TonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
+Q9,,Datalog,tonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
+Q10,,OWL,MixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,no fixed expected list; check against the country data
+Q10,,Datalog,mixedOrderCountry,,,,pending (rules not in lp/ yet),no fixed expected list; check against the country data
+Q11,fixed,OWL,FixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
+Q11,fixed,Datalog,fixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
+Q11,not fixed,OWL,NoFixedStressLanguage,10,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,match,"French, Turkish: sources conflict"
+Q11,not fixed,Datalog,noFixedStressLanguage,10,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,match,"French, Turkish: sources conflict"
+Q11,not recorded,Datalog,stressNotRecorded,6,Amharic; Japanese; Latin; StandardArabic; Vietnamese; Yoruba,Amharic; Japanese; Latin; StandardArabic; Vietnamese; Yoruba,match,

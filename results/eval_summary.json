@@ -1,0 +1,837 @@
+{
+ "date": "2026-11-30 18:34",
+ "runs": 5,
+ "unsat": [],
+ "rows": [
+  {
+   "cq": "Q1",
+   "part": "VO",
+   "question": "Which languages are VO?",
+   "system": "OWL",
+   "name": "VOLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Hungarian",
+    "Italian",
+    "Mandarin",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "StandardArabic",
+    "Swahili",
+    "Vietnamese",
+    "Yoruba",
+    "Zulu"
+   ],
+   "count": 16,
+   "expected": [
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Hungarian",
+    "Italian",
+    "Mandarin",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "StandardArabic",
+    "Swahili",
+    "Vietnamese",
+    "Yoruba",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": "includes the three two-order languages (WALS 81B)"
+  },
+  {
+   "cq": "Q1",
+   "part": "VO",
+   "question": "Which languages are VO?",
+   "system": "Datalog",
+   "name": "voLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Hungarian",
+    "Italian",
+    "Mandarin",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "StandardArabic",
+    "Swahili",
+    "Vietnamese",
+    "Yoruba",
+    "Zulu"
+   ],
+   "count": 16,
+   "expected": [
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Hungarian",
+    "Italian",
+    "Mandarin",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "StandardArabic",
+    "Swahili",
+    "Vietnamese",
+    "Yoruba",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": "includes the three two-order languages (WALS 81B)"
+  },
+  {
+   "cq": "Q1",
+   "part": "OV",
+   "question": "Which languages are OV?",
+   "system": "OWL",
+   "name": "OVLanguage",
+   "answer": [
+    "Amharic",
+    "Dutch",
+    "German",
+    "Hindi",
+    "Hungarian",
+    "Japanese",
+    "Persian",
+    "Turkish"
+   ],
+   "count": 8,
+   "expected": [
+    "Amharic",
+    "Dutch",
+    "German",
+    "Hindi",
+    "Hungarian",
+    "Japanese",
+    "Persian",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q1",
+   "part": "OV",
+   "question": "Which languages are OV?",
+   "system": "Datalog",
+   "name": "ovLanguage",
+   "answer": [
+    "Amharic",
+    "Dutch",
+    "German",
+    "Hindi",
+    "Hungarian",
+    "Japanese",
+    "Persian",
+    "Turkish"
+   ],
+   "count": 8,
+   "expected": [
+    "Amharic",
+    "Dutch",
+    "German",
+    "Hindi",
+    "Hungarian",
+    "Japanese",
+    "Persian",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q1",
+   "part": "no dominant order",
+   "question": "Which languages have no dominant word order?",
+   "system": "OWL",
+   "name": "NoDominantOrderLanguage",
+   "answer": [
+    "Dutch",
+    "German",
+    "Hungarian"
+   ],
+   "count": 3,
+   "expected": [
+    "Dutch",
+    "German",
+    "Hungarian"
+   ],
+   "match": "match",
+   "note": "derived: VO and OV"
+  },
+  {
+   "cq": "Q1",
+   "part": "no dominant order",
+   "question": "Which languages have no dominant word order?",
+   "system": "Datalog",
+   "name": "noDominantOrderLanguage",
+   "answer": [
+    "Dutch",
+    "German",
+    "Hungarian"
+   ],
+   "count": 3,
+   "expected": [
+    "Dutch",
+    "German",
+    "Hungarian"
+   ],
+   "match": "match",
+   "note": "derived: VO and OV"
+  },
+  {
+   "cq": "Q1",
+   "part": "not recorded",
+   "question": "For which languages is no word order recorded?",
+   "system": "Datalog",
+   "name": "wordOrderNotRecorded",
+   "answer": [
+    "Latin"
+   ],
+   "count": 1,
+   "expected": [
+    "Latin"
+   ],
+   "match": "match",
+   "note": "OWL cannot list missing facts (open world)"
+  },
+  {
+   "cq": "Q2",
+   "part": "",
+   "question": "Which languages are Indo-European, directly or through intermediate stages?",
+   "system": "OWL",
+   "name": "IndoEuropeanLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Latin",
+    "Persian",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian"
+   ],
+   "count": 11,
+   "expected": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Latin",
+    "Persian",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian"
+   ],
+   "match": "match",
+   "note": "proto-languages excluded (AttestedLanguage)"
+  },
+  {
+   "cq": "Q2",
+   "part": "",
+   "question": "Which languages are Indo-European, directly or through intermediate stages?",
+   "system": "Datalog",
+   "name": "indoEuropeanLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Latin",
+    "Persian",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian"
+   ],
+   "count": 11,
+   "expected": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Latin",
+    "Persian",
+    "Polish",
+    "Russian",
+    "SerbianCroatianBosnian"
+   ],
+   "match": "match",
+   "note": "proto-languages excluded (AttestedLanguage)"
+  },
+  {
+   "cq": "Q3",
+   "part": "counterexamples",
+   "question": "Do vowel-harmony languages have large vowel inventories? (counterexamples)",
+   "system": "OWL",
+   "name": "Q3Counterexample",
+   "answer": [],
+   "count": 0,
+   "expected": [],
+   "match": "match",
+   "note": "no counterexample"
+  },
+  {
+   "cq": "Q3",
+   "part": "counterexamples",
+   "question": "Do vowel-harmony languages have large vowel inventories? (counterexamples)",
+   "system": "Datalog",
+   "name": "q3Counterexample",
+   "answer": [],
+   "count": 0,
+   "expected": [],
+   "match": "match",
+   "note": "no counterexample"
+  },
+  {
+   "cq": "Q3",
+   "part": "harmony languages",
+   "question": "Which languages have vowel harmony?",
+   "system": "OWL",
+   "name": "VowelHarmonyLanguage",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "count": 4,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q3",
+   "part": "harmony languages",
+   "question": "Which languages have vowel harmony?",
+   "system": "Datalog",
+   "name": "vowelHarmonyLanguage",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "count": 4,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q4",
+   "part": "",
+   "question": "Which languages have marked consonants (ejectives, clicks, pharyngeals)?",
+   "system": "OWL",
+   "name": "MarkedConsonantLanguage",
+   "answer": [
+    "Amharic",
+    "StandardArabic",
+    "Zulu"
+   ],
+   "count": 3,
+   "expected": [
+    "Amharic",
+    "StandardArabic",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q4",
+   "part": "",
+   "question": "Which languages have marked consonants (ejectives, clicks, pharyngeals)?",
+   "system": "Datalog",
+   "name": "markedConsonantLanguage",
+   "answer": [
+    "Amharic",
+    "StandardArabic",
+    "Zulu"
+   ],
+   "count": 3,
+   "expected": [
+    "Amharic",
+    "StandardArabic",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q5",
+   "part": "",
+   "question": "Which languages are official in at least two countries and written in at least two writing systems?",
+   "system": "OWL",
+   "name": "MultiCountryMultiScriptLanguage",
+   "answer": [
+    "Japanese",
+    "SerbianCroatianBosnian"
+   ],
+   "count": 2,
+   "expected": [
+    "Japanese",
+    "SerbianCroatianBosnian"
+   ],
+   "match": "match",
+   "note": "Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+  },
+  {
+   "cq": "Q5",
+   "part": "",
+   "question": "Which languages are official in at least two countries and written in at least two writing systems?",
+   "system": "Datalog",
+   "name": "multiCountryMultiScriptLanguage",
+   "answer": null,
+   "count": "",
+   "expected": [
+    "Japanese",
+    "SerbianCroatianBosnian"
+   ],
+   "match": "pending (rules not in lp/ yet)",
+   "note": "Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+  },
+  {
+   "cq": "Q6",
+   "part": "shared reading",
+   "question": "Which families have no writing system shared by all their members?",
+   "system": "Datalog",
+   "name": "familyWithoutSharedWritingSystem",
+   "answer": [
+    "AfroAsiatic",
+    "IndoEuropean",
+    "IndoIranian",
+    "Semitic",
+    "Slavic"
+   ],
+   "count": 5,
+   "expected": [
+    "AfroAsiatic",
+    "IndoEuropean",
+    "IndoIranian",
+    "Semitic",
+    "Slavic"
+   ],
+   "match": "match",
+   "note": "closed world (\"for all members\"); parents of the three expected families included"
+  },
+  {
+   "cq": "Q7",
+   "part": "",
+   "question": "Which families contain both an isolating and a concatenative language?",
+   "system": "OWL",
+   "name": "MixedMorphologyFamily",
+   "answer": [
+    "AtlanticCongo",
+    "SinoTibetan"
+   ],
+   "count": 2,
+   "expected": [
+    "AtlanticCongo"
+   ],
+   "match": "contrast (expected): OWL cannot require two different members",
+   "note": "two different languages (Q7 reading, to confirm)"
+  },
+  {
+   "cq": "Q7",
+   "part": "",
+   "question": "Which families contain both an isolating and a concatenative language?",
+   "system": "Datalog",
+   "name": "mixedMorphologyFamily",
+   "answer": [
+    "AtlanticCongo"
+   ],
+   "count": 1,
+   "expected": [
+    "AtlanticCongo"
+   ],
+   "match": "match",
+   "note": "two different languages (Q7 reading, to confirm)"
+  },
+  {
+   "cq": "Q8",
+   "part": "open world",
+   "question": "Which languages violate Universal 4 (SOV only, but prepositions)?",
+   "system": "OWL",
+   "name": "Universal4Violator",
+   "answer": [],
+   "count": 0,
+   "expected": [
+    "Persian"
+   ],
+   "match": "contrast (expected): needs closure axioms",
+   "note": "OWL without closure axioms"
+  },
+  {
+   "cq": "Q8",
+   "part": "open world",
+   "question": "Which languages violate Universal 4 (SOV only, but prepositions)?",
+   "system": "Datalog",
+   "name": "universal4Violator",
+   "answer": [
+    "Persian"
+   ],
+   "count": 1,
+   "expected": [
+    "Persian"
+   ],
+   "match": "match",
+   "note": "OWL without closure axioms"
+  },
+  {
+   "cq": "Q8",
+   "part": "with closure",
+   "question": "Universal 4 violators, OWL with closure axioms",
+   "system": "OWL",
+   "name": "Universal4Violator (closure)",
+   "answer": [
+    "Persian"
+   ],
+   "count": 1,
+   "expected": [
+    "Persian"
+   ],
+   "match": "match",
+   "note": "closure-data.owl"
+  },
+  {
+   "cq": "Q9",
+   "part": "",
+   "question": "Which tonal languages are also isolating?",
+   "system": "OWL",
+   "name": "TonalIsolatingLanguage",
+   "answer": [
+    "Mandarin",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "count": 3,
+   "expected": [
+    "Mandarin",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q9",
+   "part": "",
+   "question": "Which tonal languages are also isolating?",
+   "system": "Datalog",
+   "name": "tonalIsolatingLanguage",
+   "answer": [
+    "Mandarin",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "count": 3,
+   "expected": [
+    "Mandarin",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q10",
+   "part": "",
+   "question": "Which countries have official languages with both VO and OV order?",
+   "system": "OWL",
+   "name": "MixedOrderCountry",
+   "answer": [
+    "Austria",
+    "Belgium",
+    "Germany",
+    "Hungary",
+    "India",
+    "KingdomOfTheNetherlands",
+    "Liechtenstein",
+    "Luxembourg",
+    "Palau",
+    "Slovenia",
+    "Suriname",
+    "Switzerland"
+   ],
+   "count": 12,
+   "expected": null,
+   "match": "check",
+   "note": "no fixed expected list; check against the country data"
+  },
+  {
+   "cq": "Q10",
+   "part": "",
+   "question": "Which countries have official languages with both VO and OV order?",
+   "system": "Datalog",
+   "name": "mixedOrderCountry",
+   "answer": null,
+   "count": "",
+   "expected": null,
+   "match": "pending (rules not in lp/ yet)",
+   "note": "no fixed expected list; check against the country data"
+  },
+  {
+   "cq": "Q11",
+   "part": "fixed",
+   "question": "Which languages have fixed stress?",
+   "system": "OWL",
+   "name": "FixedStressLanguage",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Persian",
+    "Polish",
+    "Swahili",
+    "Zulu"
+   ],
+   "count": 6,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Persian",
+    "Polish",
+    "Swahili",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q11",
+   "part": "fixed",
+   "question": "Which languages have fixed stress?",
+   "system": "Datalog",
+   "name": "fixedStressLanguage",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Persian",
+    "Polish",
+    "Swahili",
+    "Zulu"
+   ],
+   "count": 6,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Persian",
+    "Polish",
+    "Swahili",
+    "Zulu"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q11",
+   "part": "not fixed",
+   "question": "Which languages have no fixed stress?",
+   "system": "OWL",
+   "name": "NoFixedStressLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Mandarin",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "Turkish"
+   ],
+   "count": 10,
+   "expected": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Mandarin",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": "French, Turkish: sources conflict"
+  },
+  {
+   "cq": "Q11",
+   "part": "not fixed",
+   "question": "Which languages have no fixed stress?",
+   "system": "Datalog",
+   "name": "noFixedStressLanguage",
+   "answer": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Mandarin",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "Turkish"
+   ],
+   "count": 10,
+   "expected": [
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Mandarin",
+    "Russian",
+    "SerbianCroatianBosnian",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": "French, Turkish: sources conflict"
+  },
+  {
+   "cq": "Q11",
+   "part": "not recorded",
+   "question": "For which languages is stress not recorded?",
+   "system": "Datalog",
+   "name": "stressNotRecorded",
+   "answer": [
+    "Amharic",
+    "Japanese",
+    "Latin",
+    "StandardArabic",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "count": 6,
+   "expected": [
+    "Amharic",
+    "Japanese",
+    "Latin",
+    "StandardArabic",
+    "Vietnamese",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  }
+ ],
+ "contrast": [
+  {
+   "case": "Unknown values (tone)",
+   "cq": "Q9",
+   "owl": "tonal 5, non-tonal 12, unclassified 5: Dutch, Italian, Latin, SerbianCroatianBosnian, StandardArabic",
+   "datalog": "toneNotRecorded: Dutch, Italian, Latin, SerbianCroatianBosnian, StandardArabic; naive ~tonalLanguage gives 17 non-tonal (wrong for the unrecorded ones)",
+   "point": "Open world leaves unknowns unclassified for free; closed world needs a guard (known-no facts), otherwise missing = false."
+  },
+  {
+   "case": "Unknown values (word order)",
+   "cq": "Q1",
+   "owl": "Latin is in no class; OWL cannot return \"not recorded\"",
+   "datalog": "wordOrderNotRecorded: Latin",
+   "point": "Listing missing facts needs negation as failure."
+  },
+  {
+   "case": "Two different members",
+   "cq": "Q7",
+   "owl": "MixedMorphologyFamily: AtlanticCongo, SinoTibetan",
+   "datalog": "mixedMorphologyFamily: AtlanticCongo",
+   "point": "OWL cannot require two DIFFERENT members: Mandarin (isolating/concatenative) alone makes Sino-Tibetan mixed. Datalog uses ?L1 != ?L2."
+  },
+  {
+   "case": "Closure (Universal 4)",
+   "cq": "Q8",
+   "owl": "without closure: none; with closure: Persian",
+   "datalog": "universal4Violator: Persian",
+   "point": "OWL needs one closure axiom per language with a recorded word order (21 axioms); Datalog needs one negated literal."
+  },
+  {
+   "case": "For-all over family members",
+   "cq": "Q6",
+   "owl": "not expressible under the open world (a member with an unrecorded script could exist)",
+   "datalog": "shared reading: AfroAsiatic, IndoEuropean, IndoIranian, Semitic, Slavic; variety reading: AfroAsiatic, IndoEuropean, IndoIranian, Japonic, Semitic, Slavic",
+   "point": "Universal quantification over the members of a family needs a closed world."
+  },
+  {
+   "case": "Data check (functional properties)",
+   "cq": "all",
+   "owl": "a second value for a functional property would make the KB inconsistent (HermiT: consistent)",
+   "datalog": "functionalClash: none",
+   "point": "OWL rejects contradictory data as a whole; Datalog lists the offending facts."
+  }
+ ],
+ "universals": [
+  {
+   "universal": "Universal 4: SOV languages have postpositions (Greenberg 1963)",
+   "scope": "SOV-only languages (5)",
+   "followers": "Hindi, Japanese, Turkish",
+   "exceptions": "Persian",
+   "not_testable": "Amharic (NoDominantAdposition)",
+   "excluded": "two dominant orders: Dutch, German, Hungarian"
+  },
+  {
+   "universal": "Vowel harmony implies a large vowel inventory (Q3)",
+   "scope": "vowel-harmony languages (4)",
+   "followers": "Finnish, Hungarian, Turkish, Yoruba",
+   "exceptions": "",
+   "not_testable": "",
+   "excluded": ""
+  }
+ ],
+ "timing_median": {
+  "hermit_kb": 2.4670845329999906,
+  "hermit_closure": 2.5694730919999813,
+  "nemo_wall": 0.09519042600001626,
+  "nemo_reasoning": 0.004
+ },
+ "lp_files": [
+  "featuresDatalog.rls",
+  "languagesDatalog.rls",
+  "writingDatalog.rls"
+ ],
+ "kb_size": {
+  "languages": 22
+ },
+ "counts": {
+  "match": 27,
+  "total": 32,
+  "contrast": 2,
+  "pending": 2,
+  "check": 1
+ }
+}
