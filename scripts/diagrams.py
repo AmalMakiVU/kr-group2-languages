@@ -121,9 +121,10 @@ def lp_dot(answers=()):
     return '\n'.join(L)
 
 def svg(dot_src):
-    r = subprocess.run(['dot', '-Tsvg'], input=dot_src, capture_output=True, text=True)
-    if r.returncode: raise RuntimeError(r.stderr)
-    s = r.stdout
+    # bytes in/out as UTF-8: Windows would otherwise encode with cp1252 and fail on symbols like ≡ and →
+    r = subprocess.run(['dot', '-Tsvg', '-Gcharset=UTF-8'], input=dot_src.encode('utf-8'), capture_output=True)
+    if r.returncode: raise RuntimeError(r.stderr.decode('utf-8', 'replace'))
+    s = r.stdout.decode('utf-8')
     return s[s.find('<svg'):]
 
 if __name__ == '__main__':

@@ -49,8 +49,10 @@ CQS = [
   ['Persian'], 'closure-data.owl'),
  ('Q9', '', 'Which tonal languages are also isolating?', 'features#TonalIsolatingLanguage', 'tonalIsolatingLanguage',
   ['Mandarin','Vietnamese','Yoruba'], ''),
- ('Q10', '', 'Which countries have official languages with both VO and OV order?', 'geography#MixedOrderCountry', 'mixedOrderCountry',
-  None, 'no fixed expected list; check against the country data'),
+ ('Q10', 'broad', 'Which countries have official languages with both VO and OV order? (a two-order language counts on its own)', 'geography#MixedOrderCountry', 'mixedOrderCountry',
+  None, 'broad reading: German, Dutch, Hungarian make a country mixed by themselves'),
+ ('Q10', 'strict', 'Which countries have a VO-only and an OV-only official language?', None, 'mixedOrderCountryStrict',
+  ['India'], 'strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses'),
  ('Q11', 'fixed', 'Which languages have fixed stress?', 'features#FixedStressLanguage', 'fixedStressLanguage',
   ['Finnish','Hungarian','Persian','Polish','Swahili','Zulu'], ''),
  ('Q11', 'not fixed', 'Which languages have no fixed stress?', 'features#NoFixedStressLanguage', 'noFixedStressLanguage',
@@ -65,7 +67,9 @@ def owl_run(top, classes, runs):
     times, answers = [], {}
     for _ in range(runs):
         w = o.World(); o.onto_path.append(str(REPO / 'ontology'))
-        w.get_ontology((REPO / 'ontology' / top).as_uri()).load()
+        path = REPO / 'ontology' / top
+        with open(path, 'rb') as f:          # file object: Windows paths break owlready's own file:// handling
+            w.get_ontology(path.as_uri()).load(fileobj=f)
         t = time.perf_counter()
         with w:
             o.sync_reasoner_hermit(w, infer_property_values=False, debug=0)
