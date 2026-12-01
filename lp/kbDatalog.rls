@@ -1,0 +1,22 @@
+%% kbDatalog.rls : rules across modules (the Datalog counterpart of kb.owl's cross-module axioms). Added 1 Dec.
+
+%% O5: an official language is also spoken in the country (OWL: officialLanguageIn subPropertyOf spokenIn)
+spokenIn(?L, ?C) :- officialLanguageIn(?L, ?C) .
+
+%% Universals as individuals (OWL: features.owl Universal4, HarmonyLargeInventory)
+universal(Universal4) .            concernsFeature(Universal4, SOV) .
+concernsFeature(Universal4, Prepositions) .  concernsFeature(Universal4, Postpositions) .
+universal(HarmonyLargeInventory) . concernsFeature(HarmonyLargeInventory, VowelHarmony) .
+concernsFeature(HarmonyLargeInventory, LargeVowelInventory) .
+
+universal4Follower(?L) :- hasWordOrder(?L, SOV), ~voLanguage(?L), hasAdposition(?L, Postpositions) .
+harmonyLargeInventoryFollower(?L) :- vowelHarmonyLanguage(?L), largeVowelInventoryLanguage(?L) .
+
+follows(?L, Universal4) :- universal4Follower(?L) .
+follows(?L, HarmonyLargeInventory) :- harmonyLargeInventoryFollower(?L) .
+exceptionTo(?L, Universal4) :- universal4Violator(?L) .
+exceptionTo(?L, HarmonyLargeInventory) :- q3Counterexample(?L) .
+
+%% in scope but not testable: SOV only with no or another adposition value / harmony without inventory value
+notTestable(?L, Universal4) :- hasWordOrder(?L, SOV), ~voLanguage(?L), ~follows(?L, Universal4), ~exceptionTo(?L, Universal4) .
+notTestable(?L, HarmonyLargeInventory) :- q3Unknown(?L) .

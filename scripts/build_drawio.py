@@ -1,4 +1,4 @@
-"""Write docs/ontology-as-built.drawio (two pages: OWL, Datalog) from the KB files.
+"""Write docs/ontology-generated.drawio (two pages: OWL, Datalog) from the KB files.
 
 Layout comes from Graphviz (same diagrams as docs/index.html); the result is an ordinary draw.io file,
 so it can be hand-edited in diagrams.net afterwards. Re-running this script overwrites hand edits:
@@ -70,7 +70,7 @@ def main():
     root = ET.Element('mxfile', host='app.diagrams.net', type='device')
     page(root, 'OWL (modules + data)', layout(diagrams.owl_dot()), 'owl')
     page(root, 'Datalog (rules)', layout(diagrams.lp_dot()), 'lp')
-    out = REPO / 'docs' / 'ontology-as-built.drawio'
+    out = REPO / 'docs' / 'ontology-generated.drawio'
     ET.ElementTree(root).write(out, encoding='utf-8', xml_declaration=False)
     print(out.relative_to(REPO), out.stat().st_size // 1024, 'KB')
 

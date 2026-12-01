@@ -47,6 +47,12 @@ CQS = [
   ['Persian'], 'OWL without closure axioms'),
  ('Q8', 'with closure', 'Universal 4 violators, OWL with closure axioms', 'features#Universal4Violator@closure', None,
   ['Persian'], 'closure-data.owl'),
+ ('Q8', 'followers', 'Which languages follow Universal 4 (SOV only, postpositions)?', 'features#Universal4Follower', 'universal4Follower',
+  ['Hindi','Japanese','Turkish'], 'OWL without closure axioms'),
+ ('Q8', 'followers, with closure', 'Universal 4 followers, OWL with closure axioms', 'features#Universal4Follower@closure', None,
+  ['Hindi','Japanese','Turkish'], 'closure-data.owl; each follower is inferred to follow the individual Universal4'),
+ ('Q3', 'followers', 'Which vowel-harmony languages have a large inventory (follow the Q3 tendency)?', 'features#HarmonyLargeInventoryFollower', 'harmonyLargeInventoryFollower',
+  ['Finnish','Hungarian','Turkish','Yoruba'], ''),
  ('Q9', '', 'Which tonal languages are also isolating?', 'features#TonalIsolatingLanguage', 'tonalIsolatingLanguage',
   ['Mandarin','Vietnamese','Yoruba'], ''),
  ('Q10', 'broad', 'Which countries have official languages with both VO and OV order? (a two-order language counts on its own)', 'geography#MixedOrderCountry', 'mixedOrderCountry',
@@ -117,7 +123,7 @@ def main():
     open_classes = [c[3] for c in CQS if c[3] and '@' not in c[3]] + ['features#TonalLanguage', 'features#NonTonalLanguage',
                     'features#IsolatingLanguage', 'features#ConcatenativeLanguage']
     print('HermiT on kb.owl ...'); owl, t_owl, unsat = owl_run('kb.owl', open_classes, a.runs)
-    print('HermiT on closure-data.owl ...'); owlc, t_owlc, unsatc = owl_run('closure-data.owl', ['features#Universal4Violator', 'languages#MixedOrderCountryStrict'], a.runs)
+    print('HermiT on closure-data.owl ...'); owlc, t_owlc, unsatc = owl_run('closure-data.owl', ['features#Universal4Violator', 'features#Universal4Follower', 'languages#MixedOrderCountryStrict'], a.runs)
     print('Nemo on lp/*.rls ...'); dl, t_dl, t_dl_int = nemo_run(a.nemo, a.runs)
     one = lambda p: sorted({r[0] for r in dl.get(p, [])}) if p in dl else None
 
@@ -125,7 +131,8 @@ def main():
     # mismatches that are the point of the comparison (OWL open world), not errors
     CONTRAST = {('Q7', ''): 'contrast (expected): OWL cannot require two different members',
                 ('Q8', 'open world'): 'contrast (expected): needs closure axioms',
-                ('Q10', 'strict'): 'contrast (expected): needs closure axioms'}
+                ('Q10', 'strict'): 'contrast (expected): needs closure axioms',
+                ('Q8', 'followers'): 'contrast (expected): needs closure axioms'}
     geo_missing = not dl.get('officialLanguageIn')
     for q, part, text, oc, pred, exp, note in CQS:
         if oc:

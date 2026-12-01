@@ -110,7 +110,7 @@ def main():
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Group 2 KB map</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
-<nav class="nav"><div><a href="#results">Results</a><a href="#contrast">Contrast cases</a><a href="#universals">Universals</a><a href="#timing">Timing</a><a href="#owl-diagram">OWL diagram</a><a href="#lp-diagram">Datalog diagram</a><a href="#map">Implementation map</a></div></nav>
+<nav class="nav"><div><a href="#results">Results</a><a href="#contrast">Contrast cases</a><a href="#universals">Universals</a><a href="#timing">Timing</a><a href="#owl-diagram">OWL diagram</a><a href="#lp-diagram">Datalog diagram</a><a href="#map">Implementation map</a><a href="#meeting-1-dec-implemented-since-24-nov-and-open-points">Meeting 1 Dec</a><a href="#shared-working-doc-isabela-imported-1-dec">Shared doc</a></div></nav>
 <header class="band top" id="results">
 <div><h1>{cnt['match']} of {cnt['total']} answers match; the {cnt['contrast']} differences are the open-world contrasts</h1>
 <p class="lead">Typological KB of {S['kb_size']['languages']} languages, Group 2 (KR 2026). Every competency question run in OWL (HermiT) and Datalog (Nemo) and compared with the expected answers. {cnt['pending']} Datalog answers wait for the geography rules.</p>

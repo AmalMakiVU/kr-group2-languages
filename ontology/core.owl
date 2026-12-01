@@ -110,17 +110,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/group2/languages/core#hasStatus -->
-
-    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/core#hasStatus">
-        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#EGIDSLevel"/>
-    </owl:ObjectProperty>
-    
-
-
     <!-- http://www.semanticweb.org/group2/languages/core#hasVowel -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/core#hasVowel">
@@ -137,16 +126,6 @@
         <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/group2/languages/core#hasFeature"/>
         <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#WordOrderType"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://www.semanticweb.org/group2/languages/core#inRegion -->
-
-    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/core#inRegion">
-        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Region"/>
     </owl:ObjectProperty>
     
 
@@ -250,12 +229,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/group2/languages/core#EGIDSLevel -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#EGIDSLevel"/>
-    
-
-
     <!-- http://www.semanticweb.org/group2/languages/core#Feature -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#Feature"/>
@@ -303,12 +276,6 @@
     <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#Process">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/group2/languages/core#Feature"/>
     </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/group2/languages/core#Region -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#Region"/>
     
 
 
@@ -375,19 +342,6 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#PhonemicFeature"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Process"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#WordOrderType"/>
-        </owl:members>
-    </rdf:Description>
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Country"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#EGIDSLevel"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Feature"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Region"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Universal"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
         </owl:members>
     </rdf:Description>
 </rdf:RDF>

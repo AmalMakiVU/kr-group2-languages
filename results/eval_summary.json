@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01 15:20",
+ "date": "2026-12-01 15:39",
  "runs": 3,
  "unsat": [],
  "rows": [
@@ -531,6 +531,106 @@
    "note": "closure-data.owl"
   },
   {
+   "cq": "Q8",
+   "part": "followers",
+   "question": "Which languages follow Universal 4 (SOV only, postpositions)?",
+   "system": "OWL",
+   "name": "Universal4Follower",
+   "answer": [],
+   "count": 0,
+   "expected": [
+    "Hindi",
+    "Japanese",
+    "Turkish"
+   ],
+   "match": "contrast (expected): needs closure axioms",
+   "note": "OWL without closure axioms"
+  },
+  {
+   "cq": "Q8",
+   "part": "followers",
+   "question": "Which languages follow Universal 4 (SOV only, postpositions)?",
+   "system": "Datalog",
+   "name": "universal4Follower",
+   "answer": [
+    "Hindi",
+    "Japanese",
+    "Turkish"
+   ],
+   "count": 3,
+   "expected": [
+    "Hindi",
+    "Japanese",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": "OWL without closure axioms"
+  },
+  {
+   "cq": "Q8",
+   "part": "followers, with closure",
+   "question": "Universal 4 followers, OWL with closure axioms",
+   "system": "OWL",
+   "name": "Universal4Follower (closure)",
+   "answer": [
+    "Hindi",
+    "Japanese",
+    "Turkish"
+   ],
+   "count": 3,
+   "expected": [
+    "Hindi",
+    "Japanese",
+    "Turkish"
+   ],
+   "match": "match",
+   "note": "closure-data.owl; each follower is inferred to follow the individual Universal4"
+  },
+  {
+   "cq": "Q3",
+   "part": "followers",
+   "question": "Which vowel-harmony languages have a large inventory (follow the Q3 tendency)?",
+   "system": "OWL",
+   "name": "HarmonyLargeInventoryFollower",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "count": 4,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
+   "cq": "Q3",
+   "part": "followers",
+   "question": "Which vowel-harmony languages have a large inventory (follow the Q3 tendency)?",
+   "system": "Datalog",
+   "name": "harmonyLargeInventoryFollower",
+   "answer": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "count": 4,
+   "expected": [
+    "Finnish",
+    "Hungarian",
+    "Turkish",
+    "Yoruba"
+   ],
+   "match": "match",
+   "note": ""
+  },
+  {
    "cq": "Q9",
    "part": "",
    "question": "Which tonal languages are also isolating?",
@@ -878,14 +978,15 @@
   }
  ],
  "timing_median": {
-  "hermit_kb": 6.746338006000002,
-  "hermit_closure": 10.722790336000003,
-  "nemo_wall": 0.16026322899999457,
-  "nemo_reasoning": 0.008
+  "hermit_kb": 7.081197430000003,
+  "hermit_closure": 11.533431030000003,
+  "nemo_wall": 0.17637871100001234,
+  "nemo_reasoning": 0.007
  },
  "lp_files": [
   "featuresDatalog.rls",
   "geographyDatalog.rls",
+  "kbDatalog.rls",
   "languagesDatalog.rls",
   "writingDatalog.rls"
  ],
@@ -893,9 +994,9 @@
   "languages": 22
  },
  "counts": {
-  "match": 28,
-  "total": 35,
-  "contrast": 3,
+  "match": 32,
+  "total": 40,
+  "contrast": 4,
   "pending": 0,
   "check": 2
  }

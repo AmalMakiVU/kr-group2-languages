@@ -22,6 +22,11 @@ Q7,,Datalog,mixedMorphologyFamily,1,AtlanticCongo,AtlanticCongo,match,"two diffe
 Q8,open world,OWL,Universal4Violator,0,,Persian,contrast (expected): needs closure axioms,OWL without closure axioms
 Q8,open world,Datalog,universal4Violator,1,Persian,Persian,match,OWL without closure axioms
 Q8,with closure,OWL,Universal4Violator (closure),1,Persian,Persian,match,closure-data.owl
+Q8,followers,OWL,Universal4Follower,0,,Hindi; Japanese; Turkish,contrast (expected): needs closure axioms,OWL without closure axioms
+Q8,followers,Datalog,universal4Follower,3,Hindi; Japanese; Turkish,Hindi; Japanese; Turkish,match,OWL without closure axioms
+Q8,"followers, with closure",OWL,Universal4Follower (closure),3,Hindi; Japanese; Turkish,Hindi; Japanese; Turkish,match,closure-data.owl; each follower is inferred to follow the individual Universal4
+Q3,followers,OWL,HarmonyLargeInventoryFollower,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
+Q3,followers,Datalog,harmonyLargeInventoryFollower,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
 Q9,,OWL,TonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
 Q9,,Datalog,tonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
 Q10,broad,OWL,MixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"

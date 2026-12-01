@@ -213,6 +213,11 @@
         </owl:equivalentClass>
         <rdfs:comment>Q10 strict: a country with an official language that is VO and not two-order, and one that is OV and not two-order. Under the open world OWL cannot prove "not two-order" without the closure axioms in closure-data.owl; Datalog uses ~ (mixedOrderCountryStrict).</rdfs:comment>
     </owl:Class>
+
+    <!-- O5 (added 1 Dec): an official language is also spoken there, so spokenIn is filled by inference -->
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/geography#officialLanguageIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/group2/languages/core#spokenIn"/>
+    </rdf:Description>
 </rdf:RDF>
 
 

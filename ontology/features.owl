@@ -832,6 +832,63 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
         </owl:distinctMembers>
     </rdf:Description>
+
+    <!-- Universals as individuals (added 1 Dec): what each universal is about, who follows it, who is an exception -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/features#exceptionTo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Universal"/>
+        <rdfs:comment>L exceptionTo U: language L contradicts the tendency stated by universal U.</rdfs:comment>
+    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/features#follows">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Universal"/>
+        <rdfs:comment>L follows U: language L is in the scope of universal U and behaves as it predicts.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/features#Universal4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Universal"/>
+        <core:concernsFeature rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+        <core:concernsFeature rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+        <core:concernsFeature rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+        <rdfs:comment>Greenberg (1963) Universal 4: with overwhelmingly greater than chance frequency, languages with normal SOV order are postpositional. Tested by Q8.</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventory">
+        <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#Universal"/>
+        <core:concernsFeature rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+        <core:concernsFeature rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+        <rdfs:comment>Tendency tested by Q3: languages with vowel harmony have large vowel inventories (WALS 2A: 7-14 vowel qualities).</rdfs:comment>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/features#Universal4"><owl:differentFrom rdf:resource="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventory"/></owl:NamedIndividual>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/features#Universal4Follower">
+        <owl:equivalentClass><owl:Class><owl:intersectionOf rdf:parseType="Collection"><rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/></owl:Restriction><owl:Class><owl:complementOf rdf:resource="http://www.semanticweb.org/group2/languages/features#VOLanguage"/></owl:Class><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/></owl:Restriction></owl:intersectionOf></owl:Class></owl:equivalentClass>
+        <rdfs:comment>SOV only (not VO) with postpositions: follows Universal 4. Like Universal4Violator it needs the closure axioms in OWL.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventoryFollower">
+        <owl:equivalentClass><owl:Class><owl:intersectionOf rdf:parseType="Collection"><rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#VowelHarmonyLanguage"/><rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#LargeVowelInventoryLanguage"/></owl:intersectionOf></owl:Class></owl:equivalentClass>
+        <rdfs:comment>Vowel-harmony language with a large vowel inventory: follows the Q3 tendency.</rdfs:comment>
+    </owl:Class>
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#Universal4Violator">
+        <rdfs:subClassOf><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#exceptionTo"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#Universal4"/></owl:Restriction></rdfs:subClassOf>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#Q3Counterexample">
+        <rdfs:subClassOf><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#exceptionTo"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventory"/></owl:Restriction></rdfs:subClassOf>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#Universal4Follower">
+        <rdfs:subClassOf><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#follows"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#Universal4"/></owl:Restriction></rdfs:subClassOf>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventoryFollower">
+        <rdfs:subClassOf><owl:Restriction><owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#follows"/><owl:hasValue rdf:resource="http://www.semanticweb.org/group2/languages/features#HarmonyLargeInventory"/></owl:Restriction></rdfs:subClassOf>
+    </rdf:Description>
+
 </rdf:RDF>
 
 
