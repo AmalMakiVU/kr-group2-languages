@@ -13,7 +13,7 @@
         <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/core"/>
         <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/features"/>
         <rdfs:comment>Geography module (owner: Bengisu). Terminology only: the country individuals and the
-officialLanguageIn facts are generated from Wikidata into geography-data.owl by scripts/build_geography.py.
+officialLanguageIn facts are generated from CLDR 49 into geography-data.owl by scripts/build_geography.py.
 Answers the country half of Q5 and Q10. Imports features for VOLanguage / OVLanguage.</rdfs:comment>
     </owl:Ontology>
 
