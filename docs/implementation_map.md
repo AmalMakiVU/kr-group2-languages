@@ -42,14 +42,14 @@ This map records every modelling choice in our knowledge base and the reason for
 | O16 | Regional official statuses (Wikidata) vs CLDR 49 national status | CLDR 49 as the answer (Q5 = SCB, Q10 strict = India); keep Wikidata status as a column so the difference can be reported; cite CLDR version and date | Bengisu (implement), Isabela |
 | O18 | Q10: broad or strict reading | Strict as the answer (India); broad (12 countries) in the Evaluation as a contrast; strict needs closure axioms in OWL (built) | team |
 | O19 | Q2: which route to Indo-European counts | Ancestor chain (hasAncestor) is the answer; memberOfFamily gives the same 11 and is the cross-check (review F) | team |
-| O20 | Q6 wording: shared vs exclusive writing system | "Which families have no writing system shared by all members?" (shared reading matches the expected answer); both readings are built | Eliska |
-| O21 | Q7 reading: two different languages vs one mixed language | Two different languages (Datalog !=); OWL counts Sino-Tibetan via Mandarin alone (contrast case) | Eliska |
-| O22 | Case: build WALS 49A / Grambank GB070 + Greenberg Universal 41 as Q12, or drop Case and move it to the outlook | Decide today; Q12 costs ~45 min + report text. Ties to O15 (English case) and D8 | team |
+| O20 | Q6 wording: shared vs exclusive writing system | **Proposal 2 Dec:** report "Which families have no writing system shared by all members?" as Q6 (matches the expected answer); the "several writing systems" reading is shown as a contrast. Both readings are built: no code change, only confirm the wording | Eliska |
+| O21 | Q7 reading: two different languages vs one mixed language | **Proposal 2 Dec:** the intended answer is two *different* languages (Datalog `!=`); OWL's extra answer (Sino-Tibetan, via Mandarin alone being both) stays as a deliberate contrast case. No code change, only confirm | Eliska |
+| O22 | Case: build WALS 49A / Grambank GB070 + Greenberg Universal 41 as Q12, or drop Case and move it to the outlook | **Decided 2 Dec (Amal): drop.** No time for new work. Case has no data and no rules; remove `Case`/`hasCase` from core.owl (or keep as unused vocabulary) and name it in the outlook. Closes O15 | Amal |
 | O23 | Leftover core terms EGIDSLevel/hasStatus and Region/inRegion | Removed from core (Amal, 1 Dec); name them in the outlook | Amal |
-| O14 | Swahili verb-extension height harmony: vowel harmony for Q3? | If counted, Swahili (Average inventory) becomes the first exception to the Q3 tendency: decide with the source in the Data research tab | Isabela |
+| O14 | Swahili verb-extension height harmony: vowel harmony for Q3? | **Proposal 2 Dec:** keep "no" (current data: Swahili has no VowelHarmony entry). Textbook vowel harmony spans the whole word; Swahili's is limited to verb extensions. Mention it in one sentence as a borderline case. If the team says yes: one CSV row + rerun, and Swahili becomes the first exception to Q3 | Isabela |
 | O6 | Datalog "unknown" vs "no" | Closed by implementation: guard rules (`toneNotRecorded`, `stressNotRecorded`, `wordOrderNotRecorded`); the naive rule is kept as a contrast | — |
 | O8 | Universals: strict OWL vs default-like Datalog | Report counts (follow / exception / not testable), from the KB itself (`follows`, `exceptionTo`, `notTestable`) | Isabela (Evaluation) |
-| O15 | English noun case: Grambank vs WALS 49A | Only if Case stays (O22) | Isabela |
+| O15 | English noun case: Grambank vs WALS 49A | Closed with O22 (Case dropped) | — |
 | O17 | Literature fallback where WALS has no value | Keep in the note column unless needed by a CQ; Latin stays unknown (D26) | Isabela |
 | O9 | AI-use appendix format | One line per person, plus the generated scripts listed | team |
 | O10 | Vocabulary table: body or appendix | Appendix (page budget, reviews D and E); `terms/terms.csv` is the source | Amal |
