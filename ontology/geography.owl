@@ -35,7 +35,7 @@ Answers the country half of Q5 and Q10. Imports features for VOLanguage / OVLang
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/geography#officialLanguageIn">
         <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Country"/>
-        <rdfs:comment>L officialLanguageIn C: L is a current official language of sovereign state C (Wikidata P37). Replaces core:spokenIn, which said less than the data supports.</rdfs:comment>
+        <rdfs:comment>L officialLanguageIn C: L is an official or de facto official language of country or territory C (CLDR 49 territoryInfo; official_regional not counted). Replaces core:spokenIn, which said less than the data supports.</rdfs:comment>
     </owl:ObjectProperty>
 
 

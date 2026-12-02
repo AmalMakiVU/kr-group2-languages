@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01 15:39",
- "runs": 3,
+ "date": "2026-12-02 12:51",
+ "runs": 1,
  "unsat": [],
  "rows": [
   {
@@ -398,16 +398,14 @@
    "system": "OWL",
    "name": "MultiCountryMultiScriptLanguage",
    "answer": [
-    "Japanese",
     "SerbianCroatianBosnian"
    ],
-   "count": 2,
+   "count": 1,
    "expected": [
-    "Japanese",
     "SerbianCroatianBosnian"
    ],
    "match": "match",
-   "note": "Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+   "note": "CLDR 49: Japanese is official in Japan only (Palau lists English); with Wikidata P37 Japanese was an answer too"
   },
   {
    "cq": "Q5",
@@ -416,16 +414,14 @@
    "system": "Datalog",
    "name": "multiCountryMultiScriptLanguage",
    "answer": [
-    "Japanese",
     "SerbianCroatianBosnian"
    ],
-   "count": 2,
+   "count": 1,
    "expected": [
-    "Japanese",
     "SerbianCroatianBosnian"
    ],
    "match": "match",
-   "note": "Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+   "note": "CLDR 49: Japanese is official in Japan only (Palau lists English); with Wikidata P37 Japanese was an answer too"
   },
   {
    "cq": "Q6",
@@ -677,20 +673,22 @@
    "system": "OWL",
    "name": "MixedOrderCountry",
    "answer": [
+    "Aruba",
     "Austria",
     "Belgium",
+    "CaribbeanNetherlands",
+    "Curacao",
     "Germany",
     "Hungary",
     "India",
-    "KingdomOfTheNetherlands",
     "Liechtenstein",
     "Luxembourg",
-    "Palau",
-    "Slovenia",
+    "Netherlands",
+    "SintMaarten",
     "Suriname",
     "Switzerland"
    ],
-   "count": 12,
+   "count": 14,
    "expected": null,
    "match": "check",
    "note": "broad reading: German, Dutch, Hungarian make a country mixed by themselves"
@@ -702,20 +700,22 @@
    "system": "Datalog",
    "name": "mixedOrderCountry",
    "answer": [
+    "Aruba",
     "Austria",
     "Belgium",
+    "CaribbeanNetherlands",
+    "Curacao",
     "Germany",
     "Hungary",
     "India",
-    "KingdomOfTheNetherlands",
     "Liechtenstein",
     "Luxembourg",
-    "Palau",
-    "Slovenia",
+    "Netherlands",
+    "SintMaarten",
     "Suriname",
     "Switzerland"
    ],
-   "count": 12,
+   "count": 14,
    "expected": null,
    "match": "check",
    "note": "broad reading: German, Dutch, Hungarian make a country mixed by themselves"
@@ -732,7 +732,7 @@
     "India"
    ],
    "match": "contrast (expected): needs closure axioms",
-   "note": "strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+   "note": "strict reading (answer, decided 1 Dec); CLDR 49 official + de facto official; with Wikidata P37 also Palau"
   },
   {
    "cq": "Q10",
@@ -741,15 +741,14 @@
    "system": "Datalog",
    "name": "mixedOrderCountryStrict",
    "answer": [
-    "India",
-    "Palau"
+    "India"
    ],
-   "count": 2,
+   "count": 1,
    "expected": [
     "India"
    ],
-   "match": "extra: Palau",
-   "note": "strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
+   "match": "match",
+   "note": "strict reading (answer, decided 1 Dec); CLDR 49 official + de facto official; with Wikidata P37 also Palau"
   },
   {
    "cq": "Q10",
@@ -758,14 +757,13 @@
    "system": "OWL",
    "name": "MixedOrderCountryStrict (closure)",
    "answer": [
-    "India",
-    "Palau"
+    "India"
    ],
-   "count": 2,
+   "count": 1,
    "expected": [
     "India"
    ],
-   "match": "extra: Palau",
+   "match": "match",
    "note": "closure-data.owl"
   },
   {
@@ -978,10 +976,10 @@
   }
  ],
  "timing_median": {
-  "hermit_kb": 7.081197430000003,
-  "hermit_closure": 11.533431030000003,
-  "nemo_wall": 0.17637871100001234,
-  "nemo_reasoning": 0.007
+  "hermit_kb": 10.262116163999963,
+  "hermit_closure": 19.280513139000504,
+  "nemo_wall": 0.1476698039996336,
+  "nemo_reasoning": 0.006
  },
  "lp_files": [
   "featuresDatalog.rls",
@@ -994,7 +992,7 @@
   "languages": 22
  },
  "counts": {
-  "match": 32,
+  "match": 34,
   "total": 40,
   "contrast": 4,
   "pending": 0,

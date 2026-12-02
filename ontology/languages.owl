@@ -166,7 +166,6 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#AdpositionType"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Case"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#MorphologicalType"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Phoneme"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#PhonemicFeature"/>

@@ -1,0 +1,215 @@
+country,countryLabel,iso2,lang,langLabel,officialStatus
+cldr:AE,United Arab Emirates,AE,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:AF,Afghanistan,AF,http://www.wikidata.org/entity/Q9168,Persian,official
+cldr:AG,Antigua & Barbuda,AG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:AI,Anguilla,AI,http://www.wikidata.org/entity/Q1860,English,official
+cldr:AS,American Samoa,AS,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:AT,Austria,AT,http://www.wikidata.org/entity/Q188,German,official
+cldr:AU,Australia,AU,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:AW,Aruba,AW,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:BA,Bosnia & Herzegovina,BA,http://www.wikidata.org/entity/Q9303,Bosnian,official
+cldr:BA,Bosnia & Herzegovina,BA,http://www.wikidata.org/entity/Q9303,Bosnian,official
+cldr:BA,Bosnia & Herzegovina,BA,http://www.wikidata.org/entity/Q6654,Croatian,official
+cldr:BA,Bosnia & Herzegovina,BA,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:BA,Bosnia & Herzegovina,BA,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:BB,Barbados,BB,http://www.wikidata.org/entity/Q1860,English,official
+cldr:BE,Belgium,BE,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:BE,Belgium,BE,http://www.wikidata.org/entity/Q150,French,official
+cldr:BE,Belgium,BE,http://www.wikidata.org/entity/Q188,German,official
+cldr:BF,Burkina Faso,BF,http://www.wikidata.org/entity/Q150,French,official
+cldr:BH,Bahrain,BH,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:BI,Burundi,BI,http://www.wikidata.org/entity/Q150,French,official
+cldr:BI,Burundi,BI,http://www.wikidata.org/entity/Q1860,English,official
+cldr:BJ,Benin,BJ,http://www.wikidata.org/entity/Q150,French,official
+cldr:BL,St. Barthélemy,BL,http://www.wikidata.org/entity/Q150,French,official
+cldr:BM,Bermuda,BM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:BQ,Caribbean Netherlands,BQ,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:BS,Bahamas,BS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:BW,Botswana,BW,http://www.wikidata.org/entity/Q1860,English,official
+cldr:BY,Belarus,BY,http://www.wikidata.org/entity/Q7737,Russian,official
+cldr:BZ,Belize,BZ,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CA,Canada,CA,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CA,Canada,CA,http://www.wikidata.org/entity/Q150,French,official
+cldr:CC,Cocos (Keeling) Islands,CC,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:CD,Congo - Kinshasa,CD,http://www.wikidata.org/entity/Q150,French,official
+cldr:CF,Central African Republic,CF,http://www.wikidata.org/entity/Q150,French,official
+cldr:CG,Congo - Brazzaville,CG,http://www.wikidata.org/entity/Q150,French,official
+cldr:CH,Switzerland,CH,http://www.wikidata.org/entity/Q188,German,official
+cldr:CH,Switzerland,CH,http://www.wikidata.org/entity/Q150,French,official
+cldr:CH,Switzerland,CH,http://www.wikidata.org/entity/Q652,Italian,official
+cldr:CI,Côte d’Ivoire,CI,http://www.wikidata.org/entity/Q150,French,official
+cldr:CK,Cook Islands,CK,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CM,Cameroon,CM,http://www.wikidata.org/entity/Q150,French,official
+cldr:CM,Cameroon,CM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CN,China,CN,http://www.wikidata.org/entity/Q7850,Chinese,official
+cldr:CQ,Sark,CQ,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CW,Curaçao,CW,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:CX,Christmas Island,CX,http://www.wikidata.org/entity/Q1860,English,official
+cldr:CY,Cyprus,CY,http://www.wikidata.org/entity/Q256,Turkish,official
+cldr:DE,Germany,DE,http://www.wikidata.org/entity/Q188,German,official
+cldr:DG,Diego Garcia,DG,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:DJ,Djibouti,DJ,http://www.wikidata.org/entity/Q150,French,official
+cldr:DJ,Djibouti,DJ,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:DM,Dominica,DM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:DZ,Algeria,DZ,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:DZ,Algeria,DZ,http://www.wikidata.org/entity/Q150,French,official
+cldr:EG,Egypt,EG,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:EH,Western Sahara,EH,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:ER,Eritrea,ER,http://www.wikidata.org/entity/Q1860,English,official
+cldr:ER,Eritrea,ER,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:ET,Ethiopia,ET,http://www.wikidata.org/entity/Q28244,Amharic,official
+cldr:FI,Finland,FI,http://www.wikidata.org/entity/Q1412,Finnish,official
+cldr:FJ,Fiji,FJ,http://www.wikidata.org/entity/Q1860,English,official
+cldr:FK,Falkland Islands,FK,http://www.wikidata.org/entity/Q1860,English,official
+cldr:FM,Micronesia,FM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:FR,France,FR,http://www.wikidata.org/entity/Q150,French,official
+cldr:GA,Gabon,GA,http://www.wikidata.org/entity/Q150,French,official
+cldr:GB,United Kingdom,GB,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GD,Grenada,GD,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GF,French Guiana,GF,http://www.wikidata.org/entity/Q150,French,official
+cldr:GG,Guernsey,GG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GH,Ghana,GH,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GI,Gibraltar,GI,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GM,Gambia,GM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GN,Guinea,GN,http://www.wikidata.org/entity/Q150,French,official
+cldr:GP,Guadeloupe,GP,http://www.wikidata.org/entity/Q150,French,official
+cldr:GQ,Equatorial Guinea,GQ,http://www.wikidata.org/entity/Q150,French,official
+cldr:GS,South Georgia & South Sandwich Islands,GS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:GU,Guam,GU,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:GY,Guyana,GY,http://www.wikidata.org/entity/Q1860,English,official
+cldr:HK,Hong Kong SAR China,HK,http://www.wikidata.org/entity/Q7850,Chinese,official
+cldr:HK,Hong Kong SAR China,HK,http://www.wikidata.org/entity/Q1860,English,official
+cldr:HR,Croatia,HR,http://www.wikidata.org/entity/Q6654,Croatian,official
+cldr:HT,Haiti,HT,http://www.wikidata.org/entity/Q150,French,official
+cldr:HU,Hungary,HU,http://www.wikidata.org/entity/Q9067,Hungarian,official
+cldr:IE,Ireland,IE,http://www.wikidata.org/entity/Q1860,English,official
+cldr:IL,Israel,IL,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:IM,Isle of Man,IM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:IN,India,IN,http://www.wikidata.org/entity/Q1568,Hindi,official
+cldr:IN,India,IN,http://www.wikidata.org/entity/Q1860,English,official
+cldr:IO,British Indian Ocean Territory,IO,http://www.wikidata.org/entity/Q1860,English,official
+cldr:IQ,Iraq,IQ,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:IR,Iran,IR,http://www.wikidata.org/entity/Q9168,Persian,official
+cldr:IT,Italy,IT,http://www.wikidata.org/entity/Q652,Italian,official
+cldr:JE,Jersey,JE,http://www.wikidata.org/entity/Q1860,English,official
+cldr:JM,Jamaica,JM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:JO,Jordan,JO,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:JP,Japan,JP,http://www.wikidata.org/entity/Q5287,Japanese,official
+cldr:KE,Kenya,KE,http://www.wikidata.org/entity/Q7838,Swahili,official
+cldr:KE,Kenya,KE,http://www.wikidata.org/entity/Q1860,English,official
+cldr:KG,Kyrgyzstan,KG,http://www.wikidata.org/entity/Q7737,Russian,official
+cldr:KI,Kiribati,KI,http://www.wikidata.org/entity/Q1860,English,official
+cldr:KM,Comoros,KM,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:KM,Comoros,KM,http://www.wikidata.org/entity/Q150,French,official
+cldr:KN,St. Kitts & Nevis,KN,http://www.wikidata.org/entity/Q1860,English,official
+cldr:KW,Kuwait,KW,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:KY,Cayman Islands,KY,http://www.wikidata.org/entity/Q1860,English,official
+cldr:KZ,Kazakhstan,KZ,http://www.wikidata.org/entity/Q7737,Russian,official
+cldr:LB,Lebanon,LB,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:LC,St. Lucia,LC,http://www.wikidata.org/entity/Q1860,English,official
+cldr:LI,Liechtenstein,LI,http://www.wikidata.org/entity/Q188,German,official
+cldr:LR,Liberia,LR,http://www.wikidata.org/entity/Q1860,English,official
+cldr:LS,Lesotho,LS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:LU,Luxembourg,LU,http://www.wikidata.org/entity/Q150,French,official
+cldr:LU,Luxembourg,LU,http://www.wikidata.org/entity/Q188,German,official
+cldr:LY,Libya,LY,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:MA,Morocco,MA,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:MA,Morocco,MA,http://www.wikidata.org/entity/Q150,French,de_facto_official
+cldr:MC,Monaco,MC,http://www.wikidata.org/entity/Q150,French,official
+cldr:ME,Montenegro,ME,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:MF,St. Martin,MF,http://www.wikidata.org/entity/Q150,French,official
+cldr:MG,Madagascar,MG,http://www.wikidata.org/entity/Q150,French,official
+cldr:MG,Madagascar,MG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:MH,Marshall Islands,MH,http://www.wikidata.org/entity/Q1860,English,official
+cldr:ML,Mali,ML,http://www.wikidata.org/entity/Q150,French,official
+cldr:MO,Macao SAR China,MO,http://www.wikidata.org/entity/Q7850,Chinese,official
+cldr:MP,Northern Mariana Islands,MP,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:MQ,Martinique,MQ,http://www.wikidata.org/entity/Q150,French,official
+cldr:MR,Mauritania,MR,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:MS,Montserrat,MS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:MT,Malta,MT,http://www.wikidata.org/entity/Q1860,English,official
+cldr:MU,Mauritius,MU,http://www.wikidata.org/entity/Q150,French,official
+cldr:MU,Mauritius,MU,http://www.wikidata.org/entity/Q1860,English,official
+cldr:MW,Malawi,MW,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NA,Namibia,NA,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NC,New Caledonia,NC,http://www.wikidata.org/entity/Q150,French,official
+cldr:NE,Niger,NE,http://www.wikidata.org/entity/Q150,French,official
+cldr:NF,Norfolk Island,NF,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NG,Nigeria,NG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NG,Nigeria,NG,http://www.wikidata.org/entity/Q34311,Yoruba,official
+cldr:NL,Netherlands,NL,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:NR,Nauru,NR,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NU,Niue,NU,http://www.wikidata.org/entity/Q1860,English,official
+cldr:NZ,New Zealand,NZ,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:OM,Oman,OM,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:PF,French Polynesia,PF,http://www.wikidata.org/entity/Q150,French,official
+cldr:PG,Papua New Guinea,PG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:PH,Philippines,PH,http://www.wikidata.org/entity/Q1860,English,official
+cldr:PK,Pakistan,PK,http://www.wikidata.org/entity/Q1860,English,official
+cldr:PL,Poland,PL,http://www.wikidata.org/entity/Q809,Polish,official
+cldr:PM,St. Pierre & Miquelon,PM,http://www.wikidata.org/entity/Q150,French,official
+cldr:PN,Pitcairn Islands,PN,http://www.wikidata.org/entity/Q1860,English,official
+cldr:PR,Puerto Rico,PR,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:PS,Palestinian Territories,PS,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:PW,Palau,PW,http://www.wikidata.org/entity/Q1860,English,official
+cldr:QA,Qatar,QA,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:RE,Réunion,RE,http://www.wikidata.org/entity/Q150,French,official
+cldr:RS,Serbia,RS,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:RS,Serbia,RS,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:RU,Russia,RU,http://www.wikidata.org/entity/Q7737,Russian,official
+cldr:RW,Rwanda,RW,http://www.wikidata.org/entity/Q1860,English,official
+cldr:RW,Rwanda,RW,http://www.wikidata.org/entity/Q150,French,official
+cldr:SA,Saudi Arabia,SA,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:SB,Solomon Islands,SB,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SC,Seychelles,SC,http://www.wikidata.org/entity/Q150,French,official
+cldr:SC,Seychelles,SC,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SD,Sudan,SD,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:SD,Sudan,SD,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SG,Singapore,SG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SG,Singapore,SG,http://www.wikidata.org/entity/Q7850,Chinese,official
+cldr:SH,"St. Helena, Ascension & Tristan da Cunha",SH,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SL,Sierra Leone,SL,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SM,San Marino,SM,http://www.wikidata.org/entity/Q652,Italian,official
+cldr:SN,Senegal,SN,http://www.wikidata.org/entity/Q150,French,official
+cldr:SO,Somalia,SO,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:SR,Suriname,SR,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:SS,South Sudan,SS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SX,Sint Maarten,SX,http://www.wikidata.org/entity/Q1860,English,official
+cldr:SX,Sint Maarten,SX,http://www.wikidata.org/entity/Q7411,Dutch,official
+cldr:SY,Syria,SY,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:SZ,Eswatini,SZ,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TC,Turks & Caicos Islands,TC,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TD,Chad,TD,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:TD,Chad,TD,http://www.wikidata.org/entity/Q150,French,official
+cldr:TG,Togo,TG,http://www.wikidata.org/entity/Q150,French,official
+cldr:TK,Tokelau,TK,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TN,Tunisia,TN,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:TN,Tunisia,TN,http://www.wikidata.org/entity/Q150,French,official
+cldr:TO,Tonga,TO,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TR,Türkiye,TR,http://www.wikidata.org/entity/Q256,Turkish,official
+cldr:TT,Trinidad & Tobago,TT,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TV,Tuvalu,TV,http://www.wikidata.org/entity/Q1860,English,official
+cldr:TW,Taiwan,TW,http://www.wikidata.org/entity/Q7850,Chinese,official
+cldr:TZ,Tanzania,TZ,http://www.wikidata.org/entity/Q7838,Swahili,official
+cldr:TZ,Tanzania,TZ,http://www.wikidata.org/entity/Q1860,English,official
+cldr:UA,Ukraine,UA,http://www.wikidata.org/entity/Q7737,Russian,de_facto_official
+cldr:UG,Uganda,UG,http://www.wikidata.org/entity/Q7838,Swahili,official
+cldr:UG,Uganda,UG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:UM,U.S. Outlying Islands,UM,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:US,United States,US,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:VA,Vatican City,VA,http://www.wikidata.org/entity/Q652,Italian,de_facto_official
+cldr:VC,St. Vincent & Grenadines,VC,http://www.wikidata.org/entity/Q1860,English,official
+cldr:VG,British Virgin Islands,VG,http://www.wikidata.org/entity/Q1860,English,official
+cldr:VI,U.S. Virgin Islands,VI,http://www.wikidata.org/entity/Q1860,English,de_facto_official
+cldr:VN,Vietnam,VN,http://www.wikidata.org/entity/Q9199,Vietnamese,official
+cldr:VU,Vanuatu,VU,http://www.wikidata.org/entity/Q1860,English,official
+cldr:VU,Vanuatu,VU,http://www.wikidata.org/entity/Q150,French,official
+cldr:WF,Wallis & Futuna,WF,http://www.wikidata.org/entity/Q150,French,official
+cldr:WS,Samoa,WS,http://www.wikidata.org/entity/Q1860,English,official
+cldr:XK,Kosovo,XK,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:XK,Kosovo,XK,http://www.wikidata.org/entity/Q9299,Serbian,official
+cldr:YE,Yemen,YE,http://www.wikidata.org/entity/Q13955,Arabic,official
+cldr:YT,Mayotte,YT,http://www.wikidata.org/entity/Q150,French,official
+cldr:ZA,South Africa,ZA,http://www.wikidata.org/entity/Q1860,English,official
+cldr:ZM,Zambia,ZM,http://www.wikidata.org/entity/Q1860,English,official
+cldr:ZW,Zimbabwe,ZW,http://www.wikidata.org/entity/Q1860,English,official

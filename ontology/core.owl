@@ -42,16 +42,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/group2/languages/core#hasCase -->
-
-    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/core#hasCase">
-        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/group2/languages/core#hasFeature"/>
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/group2/languages/core#Language"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/group2/languages/core#Case"/>
-    </owl:ObjectProperty>
-    
-
-
     <!-- http://www.semanticweb.org/group2/languages/core#hasFeature -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/group2/languages/core#hasFeature">
@@ -215,14 +205,6 @@
     
 
 
-    <!-- http://www.semanticweb.org/group2/languages/core#Case -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#Case">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/group2/languages/core#Feature"/>
-    </owl:Class>
-    
-
-
     <!-- http://www.semanticweb.org/group2/languages/core#Country -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/group2/languages/core#Country"/>
@@ -321,29 +303,6 @@
     <!-- http://www.semanticweb.org/group2/languages/core#Germanic -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/core#Germanic"/>
-    
-
-
-    <!-- 
-    ///////////////////////////////////////////////////////////////////////////////////////
-    //
-    // General axioms
-    //
-    ///////////////////////////////////////////////////////////////////////////////////////
-     -->
-
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#AdpositionType"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Case"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#MorphologicalType"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Phoneme"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#PhonemicFeature"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Process"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#WordOrderType"/>
-        </owl:members>
-    </rdf:Description>
 </rdf:RDF>
 
 

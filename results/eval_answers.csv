@@ -14,8 +14,8 @@ Q3,harmony languages,OWL,VowelHarmonyLanguage,4,Finnish; Hungarian; Turkish; Yor
 Q3,harmony languages,Datalog,vowelHarmonyLanguage,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
 Q4,,OWL,MarkedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
 Q4,,Datalog,markedConsonantLanguage,3,Amharic; StandardArabic; Zulu,Amharic; StandardArabic; Zulu,match,
-Q5,,OWL,MultiCountryMultiScriptLanguage,2,Japanese; SerbianCroatianBosnian,Japanese; SerbianCroatianBosnian,match,"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
-Q5,,Datalog,multiCountryMultiScriptLanguage,2,Japanese; SerbianCroatianBosnian,Japanese; SerbianCroatianBosnian,match,"Japanese: Japan + Palau (Wikidata), Hanzi + Kana"
+Q5,,OWL,MultiCountryMultiScriptLanguage,1,SerbianCroatianBosnian,SerbianCroatianBosnian,match,CLDR 49: Japanese is official in Japan only (Palau lists English); with Wikidata P37 Japanese was an answer too
+Q5,,Datalog,multiCountryMultiScriptLanguage,1,SerbianCroatianBosnian,SerbianCroatianBosnian,match,CLDR 49: Japanese is official in Japan only (Palau lists English); with Wikidata P37 Japanese was an answer too
 Q6,shared reading,Datalog,familyWithoutSharedWritingSystem,5,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,AfroAsiatic; IndoEuropean; IndoIranian; Semitic; Slavic,match,"closed world (""for all members""); parents of the three expected families included"
 Q7,,OWL,MixedMorphologyFamily,2,AtlanticCongo; SinoTibetan,AtlanticCongo,contrast (expected): OWL cannot require two different members,"two different languages (Q7 reading, to confirm)"
 Q7,,Datalog,mixedMorphologyFamily,1,AtlanticCongo,AtlanticCongo,match,"two different languages (Q7 reading, to confirm)"
@@ -29,11 +29,11 @@ Q3,followers,OWL,HarmonyLargeInventoryFollower,4,Finnish; Hungarian; Turkish; Yo
 Q3,followers,Datalog,harmonyLargeInventoryFollower,4,Finnish; Hungarian; Turkish; Yoruba,Finnish; Hungarian; Turkish; Yoruba,match,
 Q9,,OWL,TonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
 Q9,,Datalog,tonalIsolatingLanguage,3,Mandarin; Vietnamese; Yoruba,Mandarin; Vietnamese; Yoruba,match,
-Q10,broad,OWL,MixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
-Q10,broad,Datalog,mixedOrderCountry,12,Austria; Belgium; Germany; Hungary; India; KingdomOfTheNetherlands; Liechtenstein; Luxembourg; Palau; Slovenia; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
-Q10,strict,OWL,MixedOrderCountryStrict,0,,India,contrast (expected): needs closure axioms,"strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
-Q10,strict,Datalog,mixedOrderCountryStrict,2,India; Palau,India,extra: Palau,"strict reading (answer, decided 1 Dec); expected India with CLDR national status, India + Palau with Wikidata regional statuses"
-Q10,"strict, with closure",OWL,MixedOrderCountryStrict (closure),2,India; Palau,India,extra: Palau,closure-data.owl
+Q10,broad,OWL,MixedOrderCountry,14,Aruba; Austria; Belgium; CaribbeanNetherlands; Curacao; Germany; Hungary; India; Liechtenstein; Luxembourg; Netherlands; SintMaarten; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
+Q10,broad,Datalog,mixedOrderCountry,14,Aruba; Austria; Belgium; CaribbeanNetherlands; Curacao; Germany; Hungary; India; Liechtenstein; Luxembourg; Netherlands; SintMaarten; Suriname; Switzerland,,check,"broad reading: German, Dutch, Hungarian make a country mixed by themselves"
+Q10,strict,OWL,MixedOrderCountryStrict,0,,India,contrast (expected): needs closure axioms,"strict reading (answer, decided 1 Dec); CLDR 49 official + de facto official; with Wikidata P37 also Palau"
+Q10,strict,Datalog,mixedOrderCountryStrict,1,India,India,match,"strict reading (answer, decided 1 Dec); CLDR 49 official + de facto official; with Wikidata P37 also Palau"
+Q10,"strict, with closure",OWL,MixedOrderCountryStrict (closure),1,India,India,match,closure-data.owl
 Q11,fixed,OWL,FixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
 Q11,fixed,Datalog,fixedStressLanguage,6,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,Finnish; Hungarian; Persian; Polish; Swahili; Zulu,match,
 Q11,not fixed,OWL,NoFixedStressLanguage,10,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,Dutch; English; French; German; Hindi; Italian; Mandarin; Russian; SerbianCroatianBosnian; Turkish,match,"French, Turkish: sources conflict"

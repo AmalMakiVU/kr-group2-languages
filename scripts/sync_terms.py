@@ -6,7 +6,7 @@ Keeps the hand-written columns (definition, source, added_by, notes, definition_
   class_group  parent class (classes), type (individuals), domain -> range (properties)
   in_owl / in_lp  yes / no, from the files
 Terms in the CSV that exist nowhere are kept and flagged in notes ("not built").
-Countries (128, generated from Wikidata) are summarised in one row, not listed.
+Countries (generated from CLDR 49) are summarised in one row, not listed.
 Reads the old file in any of utf-8 / mac_roman / latin-1; writes UTF-8.
 Usage: python scripts/sync_terms.py
 """
@@ -116,9 +116,10 @@ def main():
                          **{k: h.get(k, '') for k in ['definition', 'source', 'notes', 'definition_source', 'plan_group']},
                          added_by=h.get('added_by') or 'generated 30 Nov'))
         seen.add(pred)
-    rows.append(dict(term='(128 countries)', kind='individual', module='geography (data)', class_group='Country', in_owl='yes',
-                     in_lp='yes' if 'officialLanguageIn' in P else 'no', definition='Generated from Wikidata by scripts/build_geography.py',
-                     source='Wikidata', added_by='Bengisu', notes='listed in ontology/geography-data.owl', definition_source='', plan_group='Individuals'))
+    n_countries = (REPO / 'ontology' / 'geography-data.owl').read_text(encoding='utf-8').count('core#Country"/>')
+    rows.append(dict(term=f'({n_countries} countries)', kind='individual', module='geography (data)', class_group='Country', in_owl='yes',
+                     in_lp='yes' if 'officialLanguageIn' in P else 'no', definition='Generated from CLDR 49 by scripts/build_cldr_export.py + build_geography.py',
+                     source='CLDR 49', added_by='Bengisu', notes='listed in ontology/geography-data.owl', definition_source='', plan_group='Individuals'))
     for name, h in old.items():
         if name in seen or name in O or name.startswith('('): continue
         rows.append(dict(term=name, kind='', module='', class_group='', in_owl='no', in_lp='no', **{k: h.get(k, '') for k in ['definition', 'source', 'definition_source', 'plan_group']},

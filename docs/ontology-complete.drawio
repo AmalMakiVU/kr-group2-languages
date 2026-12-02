@@ -1,10 +1,10 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" pages="2">
   <diagram name="1/2 core, languages, geography, writing" id="built">
-    <mxGraphModel dx="992" dy="594" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="1005" dy="601" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="1360" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;" value="Ontology - Phase II (1/2): core.owl, languages.owl, geography.owl, writing.owl" vertex="1">
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;" value="Ontology - (1/2): core.owl, languages.owl, geography.owl, writing.owl" vertex="1">
           <mxGeometry height="26" width="799" y="11" as="geometry" />
         </mxCell>
         <mxCell id="core" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#e3c800;strokeColor=#000000;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;fontColor=#000000;strokeColor=#B09500" value="core.owl  (6 top classes, mutually disjoint)" vertex="1">
@@ -28,29 +28,26 @@
         <mxCell id="un" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="Universal" vertex="1">
           <mxGeometry height="44" width="170" x="590" y="339" as="geometry" />
         </mxCell>
-        <mxCell id="feat" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;" value="Feature  (7 subclasses, mutually disjoint)" vertex="1">
+        <mxCell id="feat" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;" value="Feature  (6 subclasses, mutually disjoint)" vertex="1">
           <mxGeometry height="176" width="720" x="42" y="419" as="geometry" />
         </mxCell>
         <mxCell id="ch0" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;WordOrderType&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasWordOrder (not functional)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="56" y="457" as="geometry" />
+          <mxGeometry height="52" width="190" x="95" y="457" as="geometry" />
         </mxCell>
         <mxCell id="ch1" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;MorphologicalType&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasMorphType (functional)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="232" y="457" as="geometry" />
+          <mxGeometry height="52" width="190" x="308" y="457" as="geometry" />
         </mxCell>
         <mxCell id="ch2" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;AdpositionType&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasAdposition (functional)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="408" y="457" as="geometry" />
-        </mxCell>
-        <mxCell id="ch3" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#8A8A8A;fontSize=14;dashed=1" value="&lt;b&gt;Case&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasCase&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="584" y="457" as="geometry" />
+          <mxGeometry height="52" width="190" x="520" y="458" as="geometry" />
         </mxCell>
         <mxCell id="ch4" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;Phoneme ⊃ Vowel&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasPhoneme ⊃ hasVowel&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="56" y="530" as="geometry" />
+          <mxGeometry height="52" width="190" x="95" y="530" as="geometry" />
         </mxCell>
         <mxCell id="ch5" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;PhonemicFeature&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasPhonemicFeature&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="232" y="530" as="geometry" />
+          <mxGeometry height="52" width="190" x="308" y="530" as="geometry" />
         </mxCell>
         <mxCell id="ch6" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;Process&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasProcess&lt;/font&gt;" vertex="1">
-          <mxGeometry height="52" width="164" x="408" y="530" as="geometry" />
+          <mxGeometry height="52" width="190" x="520" y="531" as="geometry" />
         </mxCell>
         <mxCell id="pl" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;align=center;fontColor=#000000;" value="&lt;b&gt;ProtoLanguage&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#555555&quot;&gt;⊑ Language&lt;/font&gt;" vertex="1">
           <mxGeometry height="52" width="136" x="40" y="666" as="geometry" />
@@ -113,7 +110,7 @@
             <mxPoint x="380" y="415" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="l10" parent="1" style="text;html=1;fontSize=12;fontColor=#000000;align=right;verticalAlign=middle;" value="hasFeature +&amp;nbsp;&lt;div&gt;11 sub-roles (detailed in Feature's&amp;nbsp;&lt;/div&gt;&lt;div&gt;subclasses)&lt;/div&gt;" vertex="1">
+        <mxCell id="l10" parent="1" style="text;html=1;fontSize=12;fontColor=#000000;align=right;verticalAlign=middle;" value="hasFeature +&amp;nbsp;&lt;div&gt;10 sub-roles (detailed in Feature&#39;s&amp;nbsp;&lt;/div&gt;&lt;div&gt;subclasses)&lt;/div&gt;" vertex="1">
           <mxGeometry height="16" width="178" x="198" y="353" as="geometry" />
         </mxCell>
         <mxCell id="e11" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;">
@@ -148,32 +145,29 @@
         <mxCell id="wUQtigcELBJxmggtSZfn-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Glottolog" vertex="1">
           <mxGeometry height="30" width="76" x="594.5" y="113" as="geometry" />
         </mxCell>
-        <mxCell id="wUQtigcELBJxmggtSZfn-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="The world's writing systems." vertex="1">
+        <mxCell id="wUQtigcELBJxmggtSZfn-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="The world&#39;s writing systems." vertex="1">
           <mxGeometry height="30" width="160" x="34" y="113" as="geometry" />
         </mxCell>
-        <mxCell id="wUQtigcELBJxmggtSZfn-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Wikidata P37 + CLDR 49 (O16)" vertex="1">
+        <mxCell id="wUQtigcELBJxmggtSZfn-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="CLDR 49" vertex="1">
           <mxGeometry height="30" width="237" x="35" y="211" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="WALS" vertex="1">
-          <mxGeometry height="30" width="76" x="40" y="434" as="geometry" />
+          <mxGeometry height="30" width="76" x="79" y="434" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="WALS" vertex="1">
-          <mxGeometry height="30" width="76" x="218" y="434" as="geometry" />
+          <mxGeometry height="30" width="76" x="294" y="434" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="WALS" vertex="1">
-          <mxGeometry height="30" width="76" x="391" y="434" as="geometry" />
-        </mxCell>
-        <mxCell id="wUQtigcELBJxmggtSZfn-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Grambank" vertex="1">
-          <mxGeometry height="30" width="76" x="580.2" y="434" as="geometry" />
+          <mxGeometry height="30" width="76" x="498" y="434" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="PHOIBLE / WALS" vertex="1">
-          <mxGeometry height="30" width="144.9" x="40" y="507" as="geometry" />
+          <mxGeometry height="30" width="144.9" x="79" y="507" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="WALS" vertex="1">
-          <mxGeometry height="30" width="76" x="219" y="508" as="geometry" />
+          <mxGeometry height="30" width="76" x="295" y="508" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="WALS" vertex="1">
-          <mxGeometry height="30" width="76" x="391" y="507" as="geometry" />
+          <mxGeometry height="30" width="76" x="498" y="507" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Campbell" vertex="1">
           <mxGeometry height="30" width="76" x="28" y="641" as="geometry" />
@@ -188,7 +182,7 @@
           <mxGeometry height="48" width="136" x="181" y="668" as="geometry" />
         </mxCell>
         <mxCell id="p2" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=12;align=left;spacingLeft=6;strokeColor=#8A8A8A;fillColor=#FFFFFF;dashed=0;" value="&lt;b&gt;closure-data.owl&lt;/b&gt; (imports kb.owl): each language: hasWordOrder only {its recorded orders} (used by Q8, Q10 strict)" vertex="1">
-          <mxGeometry height="40" width="422" x="343" y="719" as="geometry" />
+          <mxGeometry height="40" width="422" x="342" y="772" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-1" parent="1" style="rounded=1;arcSize=3;html=1;whiteSpace=wrap;fillColor=#e3c800;strokeColor=#B09500;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;fontColor=#000000;" value="geography.owl  (imports core.owl)" vertex="1">
           <mxGeometry height="140" width="760" x="20" y="892" as="geometry" />
@@ -197,7 +191,7 @@
           <mxGeometry height="40" width="720" x="43.6" y="973" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-12" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=6;strokeColor=#10739E;fillColor=#B1DDF0;" value="&lt;b&gt;Q5 &lt;/b&gt;MultiCountryMultiScriptLanguage ≡ MultiCountryLanguage ⊓ MultiScriptLanguage" vertex="1">
-          <mxGeometry height="40" width="422" x="341" y="770" as="geometry" />
+          <mxGeometry height="40" width="422" x="343.5" y="721" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-13" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=6;strokeColor=#10739E;fillColor=#B1DDF0;" value="&lt;b&gt;Q5 &lt;/b&gt;MultiCountryLanguage ≡ Language ⊓ ≥2 officialLanguageIn.Country" vertex="1">
           <mxGeometry height="40" width="724" x="40" y="923" as="geometry" />
@@ -227,7 +221,7 @@
         <mxCell id="JcfSXTZCxPpinvPj9wzw-21" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=14;" value="&lt;b&gt;WritingSystem&lt;/b&gt;" vertex="1">
           <mxGeometry height="48" width="220" x="464" y="1096" as="geometry" />
         </mxCell>
-        <mxCell id="JcfSXTZCxPpinvPj9wzw-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="The world's writing systems." vertex="1">
+        <mxCell id="JcfSXTZCxPpinvPj9wzw-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="The world&#39;s writing systems." vertex="1">
           <mxGeometry height="30" width="190" x="222" y="1051" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-27" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=6;strokeColor=#36393d;fillColor=#eeeeee;" value="ScriptType: Abjad · Abugida · Alphabet · Logographic · Syllabary&lt;br&gt;WritingSystem: ArabicScript · Cyrillic · Devanagari · Geez · Hanzi · Kana · LatinScript  (all different)" vertex="1">
@@ -271,202 +265,204 @@
         <mxCell id="JcfSXTZCxPpinvPj9wzw-49" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;align=left;spacingLeft=6;strokeColor=#10739E;fillColor=#B1DDF0;" value="&lt;b&gt;Q10 (strict) &lt;/b&gt;MixedOrderCountryStrict ≡ Country ⊓ ∃hasOfficialLanguage.(VOLanguage ⊓ ¬NoDominantOrderLanguage) ⊓ ∃hasOfficialLanguage.(OVLanguage ⊓ ¬NoDominantOrderLanguage)" vertex="1">
           <mxGeometry height="40" width="724" x="41.5" y="821" as="geometry" />
         </mxCell>
-        <mxCell id="JcfSXTZCxPpinvPj9wzw-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Wikidata P37 + CLDR 49 (O16)" vertex="1">
+        <mxCell id="JcfSXTZCxPpinvPj9wzw-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="CLDR 49" vertex="1">
           <mxGeometry height="30" width="237" x="248" y="894" as="geometry" />
         </mxCell>
-        <mxCell id="JcfSXTZCxPpinvPj9wzw-55" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="pie" value="hasAncestor">
-          <mxGeometry relative="1" as="geometry">
-            </mxGeometry>
+        <mxCell id="JcfSXTZCxPpinvPj9wzw-55" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="pie" value="&lt;span&gt;hasAncestor&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Campbell" vertex="1">
           <mxGeometry height="30" width="76" x="176" y="643" as="geometry" />
         </mxCell>
-      <mxCell id="datanote" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;fontSize=12;fontColor=#555555;align=left;" value="Data modules (individuals, generated from data/*.csv by scripts): language-data.owl, geography-data.owl · kb.owl imports languages.owl + both data files · closure-data.owl imports kb.owl"><mxGeometry x="20" y="1272" width="760" height="20" as="geometry" /></mxCell><mxCell id="lghub_p1" parent="1" style="rounded=1;fillColor=#d0cee2;strokeColor=#56517e;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="30" y="1308.0" as="geometry" />
+        <mxCell id="datanote" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=12;fontColor=#555555;align=left;" value="Data modules (individuals, generated from data/*.csv by scripts): language-data.owl, geography-data.owl · kb.owl imports languages.owl + both data files · closure-data.owl imports kb.owl" vertex="1">
+          <mxGeometry height="20" width="760" x="20" y="1272" as="geometry" />
+        </mxCell>
+        <mxCell id="lghub_p1" parent="1" style="rounded=1;fillColor=#d0cee2;strokeColor=#56517e;" value="" vertex="1">
+          <mxGeometry height="16" width="26" x="30" y="1308" as="geometry" />
         </mxCell>
         <mxCell id="lthub_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="hub class" vertex="1">
-          <mxGeometry height="20" width="69.4" x="60" y="1306.0" as="geometry" />
+          <mxGeometry height="20" width="69.4" x="60" y="1306" as="geometry" />
         </mxCell>
         <mxCell id="lgcls_p1" parent="1" style="rounded=1;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="143.4" y="1308.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="143.4" y="1308" as="geometry" />
         </mxCell>
         <mxCell id="ltcls_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="class" vertex="1">
-          <mxGeometry height="20" width="43" x="173.4" y="1306.0" as="geometry" />
+          <mxGeometry height="20" width="43" x="173.4" y="1306" as="geometry" />
         </mxCell>
         <mxCell id="lgdef_p1" parent="1" style="rounded=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="514" y="1310.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="514" y="1310" as="geometry" />
         </mxCell>
         <mxCell id="ltdef_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="defined class (≡)" vertex="1">
-          <mxGeometry height="20" width="122.19999999999999" x="544" y="1308.0" as="geometry" />
+          <mxGeometry height="20" width="122.19999999999999" x="544" y="1308" as="geometry" />
         </mxCell>
         <mxCell id="lgind_p1" parent="1" style="rounded=1;fillColor=#eeeeee;strokeColor=#36393d;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="396.6" y="1308.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="396.6" y="1308" as="geometry" />
         </mxCell>
         <mxCell id="ltind_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="individual" vertex="1">
-          <mxGeometry height="20" width="76" x="426.6" y="1306.0" as="geometry" />
+          <mxGeometry height="20" width="76" x="426.6" y="1306" as="geometry" />
         </mxCell>
         <mxCell id="lgtodo_p1" parent="1" style="rounded=1;dashed=1;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="230" y="1309.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="230" y="1309" as="geometry" />
         </mxCell>
         <mxCell id="lttodo_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="class under review" vertex="1">
-          <mxGeometry height="20" width="128.8" x="260" y="1307.0" as="geometry" />
+          <mxGeometry height="20" width="128.8" x="260" y="1307" as="geometry" />
         </mxCell>
         <mxCell id="note_p1" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="&amp;nbsp;object properties (domain, range)" vertex="1">
-          <mxGeometry height="20" width="227" x="56" y="1331.0" as="geometry" />
+          <mxGeometry height="20" width="227" x="56" y="1331" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-4_p1" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="34" y="1343.0" as="sourcePoint" />
-            <mxPoint x="55" y="1343.0" as="targetPoint" />
+            <mxPoint x="34" y="1343" as="sourcePoint" />
+            <mxPoint x="55" y="1343" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-23_p1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Source" vertex="1">
-          <mxGeometry height="20" width="76" x="242" y="1334.0" as="geometry" />
+          <mxGeometry height="20" width="76" x="242" y="1334" as="geometry" />
         </mxCell>
-        </root>
+      </root>
     </mxGraphModel>
   </diagram>
-<diagram name="2/2 features.owl" id="feat2">
-    <mxGraphModel dx="992" dy="594" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="960" background="#FFFFFF" math="0" shadow="0">
+  <diagram name="2/2 features.owl" id="feat2">
+    <mxGraphModel dx="1075" dy="643" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="960" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title2" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;" value="Ontology - Phase II (2/2): features.owl" vertex="1">
+        <mxCell id="title2" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;" value="Ontology - (2/2): features.owl" vertex="1">
           <mxGeometry height="26" width="799" y="11" as="geometry" />
         </mxCell>
         <mxCell id="fbox" parent="1" style="rounded=1;arcSize=2;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;align=left;spacingLeft=10;fontStyle=1;fontSize=14;fontColor=#000000;" value="features.owl  (imports core.owl)" vertex="1">
-          <mxGeometry height="855" width="760" x="20" y="31.0" as="geometry" />
+          <mxGeometry height="855" width="760" x="20" y="42" as="geometry" />
         </mxCell>
         <mxCell id="lghub" parent="1" style="rounded=1;fillColor=#d0cee2;strokeColor=#56517e;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="30" y="898.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="30" y="909" as="geometry" />
         </mxCell>
         <mxCell id="lthub" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="hub class" vertex="1">
-          <mxGeometry height="20" width="69.4" x="60" y="896.0" as="geometry" />
+          <mxGeometry height="20" width="69.4" x="60" y="907" as="geometry" />
         </mxCell>
         <mxCell id="lgcls" parent="1" style="rounded=1;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="143.4" y="898.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="143.4" y="909" as="geometry" />
         </mxCell>
         <mxCell id="ltcls" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="class" vertex="1">
-          <mxGeometry height="20" width="43" x="173.4" y="896.0" as="geometry" />
+          <mxGeometry height="20" width="43" x="173.4" y="907" as="geometry" />
         </mxCell>
         <mxCell id="lgdef" parent="1" style="rounded=1;fillColor=#b1ddf0;strokeColor=#10739e;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="514" y="900.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="514" y="911" as="geometry" />
         </mxCell>
         <mxCell id="ltdef" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="defined class (≡)" vertex="1">
-          <mxGeometry height="20" width="122.19999999999999" x="544" y="898.0" as="geometry" />
+          <mxGeometry height="20" width="122.19999999999999" x="544" y="909" as="geometry" />
         </mxCell>
         <mxCell id="lgind" parent="1" style="rounded=1;fillColor=#eeeeee;strokeColor=#36393d;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="396.6" y="898.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="396.6" y="909" as="geometry" />
         </mxCell>
         <mxCell id="ltind" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="individual" vertex="1">
-          <mxGeometry height="20" width="76" x="426.6" y="896.0" as="geometry" />
+          <mxGeometry height="20" width="76" x="426.6" y="907" as="geometry" />
         </mxCell>
         <mxCell id="lgtodo" parent="1" style="rounded=1;dashed=1;" value="" vertex="1">
-          <mxGeometry height="16" width="26" x="230" y="899.0" as="geometry" />
+          <mxGeometry height="16" width="26" x="230" y="910" as="geometry" />
         </mxCell>
         <mxCell id="lttodo" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="class under review" vertex="1">
-          <mxGeometry height="20" width="128.8" x="260" y="897.0" as="geometry" />
+          <mxGeometry height="20" width="128.8" x="260" y="908" as="geometry" />
         </mxCell>
         <mxCell id="note" parent="1" style="text;html=1;fontSize=12;fontColor=#555555;align=left;" value="&amp;nbsp;object properties (domain, range)" vertex="1">
-          <mxGeometry height="20" width="227" x="56" y="921.0" as="geometry" />
+          <mxGeometry height="20" width="227" x="56" y="932" as="geometry" />
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-4" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="34" y="933.0" as="sourcePoint" />
-            <mxPoint x="55" y="933.0" as="targetPoint" />
+            <mxPoint x="34" y="944" as="sourcePoint" />
+            <mxPoint x="55" y="944" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wUQtigcELBJxmggtSZfn-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#B3261E;" value="Source" vertex="1">
-          <mxGeometry height="20" width="76" x="242" y="924.0" as="geometry" />
+          <mxGeometry height="20" width="76" x="242" y="935" as="geometry" />
         </mxCell>
         <mxCell id="fsrc" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=#B3261E;fontSize=12;" value="WALS 81A/81B, 2A, 13A, 14A, 20A, 85A; PHOIBLE" vertex="1">
-          <mxGeometry height="22" width="440" x="243" y="38.0" as="geometry" />
+          <mxGeometry height="22" width="440" x="243" y="49" as="geometry" />
         </mxCell>
         <mxCell id="fv0" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;VowelInventorySize ⊑ Feature&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasVowelInventory (functional)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="62" width="172" x="40" y="65.0" as="geometry" />
+          <mxGeometry height="62" width="172" x="40" y="76" as="geometry" />
         </mxCell>
         <mxCell id="fv1" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;ToneSystem ⊑ PhonemicFeature&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasTone ⊑ hasPhonemicFeature (F)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="62" width="172" x="222" y="65.0" as="geometry" />
+          <mxGeometry height="62" width="172" x="222" y="76" as="geometry" />
         </mxCell>
         <mxCell id="fv2" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;StressType ⊑ PhonemicFeature&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;hasStress ⊑ hasPhonemicFeature (F)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="62" width="172" x="404" y="65.0" as="geometry" />
+          <mxGeometry height="62" width="172" x="404" y="76" as="geometry" />
         </mxCell>
         <mxCell id="fv3" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;Consonant ⊑ Phoneme (⊥ Vowel)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#555555&quot;&gt;MarkedConsonant ⊃ Ejective, Click, Pharyngeal&lt;/font&gt;" vertex="1">
-          <mxGeometry height="62" width="172" x="586" y="65.0" as="geometry" />
+          <mxGeometry height="62" width="172" x="586" y="76" as="geometry" />
         </mxCell>
         <mxCell id="find" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#eeeeee;strokeColor=#36393d;fontSize=14;align=left;spacingLeft=6;arcSize=6;" value="SOV, SVO, VSO, VOS, OVS, OSV : WordOrderType  ·  Small / Average / LargeVowelInventory  ·  NoTones, SimpleTone, ComplexTone  ·  InitialStress, PenultimateStress, FinalStress, NoFixedStress  ·  7 WALS 20A values : MorphologicalType  ·  Prepositions, Postpositions, NoDominantAdposition  ·  VowelHarmony : Process  ·  EjectiveConsonant, ClickConsonant, PharyngealConsonant  ·  Universal4, HarmonyLargeInventory : Universal   (all different within each group)" vertex="1">
-          <mxGeometry height="104" width="724" x="38.6" y="134.0" as="geometry" />
+          <mxGeometry height="104" width="724" x="38.6" y="145" as="geometry" />
         </mxCell>
         <mxCell id="fd0" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q1&lt;/b&gt;  VOLanguage ≡ Language ⊓ ∃hasWordOrder.{SVO, VSO, VOS}" vertex="1">
-          <mxGeometry height="36" width="356" x="40" y="247.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="40" y="258" as="geometry" />
         </mxCell>
         <mxCell id="fd1" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q1&lt;/b&gt;  OVLanguage ≡ Language ⊓ ∃hasWordOrder.{SOV, OSV, OVS}" vertex="1">
-          <mxGeometry height="36" width="356" x="408" y="247.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="408" y="258" as="geometry" />
         </mxCell>
         <mxCell id="fd2" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q1&lt;/b&gt;  NoDominantOrderLanguage ≡ VOLanguage ⊓ OVLanguage" vertex="1">
-          <mxGeometry height="36" width="724" x="40" y="291.0" as="geometry" />
+          <mxGeometry height="36" width="724" x="40" y="302" as="geometry" />
         </mxCell>
         <mxCell id="fd3" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3&lt;/b&gt;  LargeVowelInventoryLanguage ≡ Language ⊓ ∃hasVowelInventory.{Large}" vertex="1">
-          <mxGeometry height="36" width="356" x="38.60000000000002" y="334.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="38.60000000000002" y="345" as="geometry" />
         </mxCell>
         <mxCell id="fd4" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3&lt;/b&gt;&amp;nbsp;HarmonyLargeInventoryFollower ≡ VowelHarmonyLanguage ⊓ LargeVowelInventoryLanguage" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="421.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="432" as="geometry" />
         </mxCell>
         <mxCell id="fd5" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3&lt;/b&gt; VowelHarmonyLanguage ≡ Language ⊓ ∃hasProcess.{VowelHarmony}" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="334.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="345" as="geometry" />
         </mxCell>
         <mxCell id="fd6" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q4&lt;/b&gt;  MarkedConsonant ≡ Ejective ⊔ Click ⊔ Pharyngeal  (covering)" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="466.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="477" as="geometry" />
         </mxCell>
         <mxCell id="fd7" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q4&lt;/b&gt;  MarkedConsonantLanguage ≡ Language ⊓ ∃hasPhoneme.MarkedConsonant" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="465.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="476" as="geometry" />
         </mxCell>
         <mxCell id="fd8" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q7/9&lt;/b&gt;  IsolatingLanguage ≡ Language ⊓ ∃hasMorphType.{isolating values}" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="510.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="521" as="geometry" />
         </mxCell>
         <mxCell id="fd9" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q7&lt;/b&gt;  ConcatenativeLanguage ≡ Language ⊓ ∃hasMorphType.{concatenative values}" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="510.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="521" as="geometry" />
         </mxCell>
         <mxCell id="fd10" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q7&lt;/b&gt;  MixedMorphologyFamily ≡ LanguageFamily ⊓ ∃hasMember.IsolatingLanguage ⊓ ∃hasMember.ConcatenativeLanguage" vertex="1">
-          <mxGeometry height="36" width="724" x="39" y="554.0" as="geometry" />
+          <mxGeometry height="36" width="724" x="39" y="565" as="geometry" />
         </mxCell>
         <mxCell id="fd11" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q8&lt;/b&gt;  Universal4Violator ≡ Language ⊓ ∃hasWordOrder.{SOV} ⊓ ¬VOLanguage ⊓ ∃hasAdposition.{Prepositions}" vertex="1">
-          <mxGeometry height="36" width="725" x="39" y="598.0" as="geometry" />
+          <mxGeometry height="36" width="725" x="39" y="609" as="geometry" />
         </mxCell>
         <mxCell id="fd12" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q9&lt;/b&gt;  TonalLanguage ≡ Language ⊓ ∃hasTone.{SimpleTone, ComplexTone}" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="733.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="744" as="geometry" />
         </mxCell>
         <mxCell id="fd13" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q9&lt;/b&gt;  NonTonalLanguage ≡ Language ⊓ ∃hasTone.{NoTones}  (⊥ Tonal)" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="733.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="744" as="geometry" />
         </mxCell>
         <mxCell id="fd14" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q9&lt;/b&gt;  TonalIsolatingLanguage ≡ TonalLanguage ⊓ IsolatingLanguage" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="778.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="789" as="geometry" />
         </mxCell>
         <mxCell id="fd15" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q11&lt;/b&gt;  FixedStressLanguage ≡ Language ⊓ ∃hasStress.{Initial, Penultimate, Final}" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="778.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="789" as="geometry" />
         </mxCell>
         <mxCell id="fd16" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q8 &lt;/b&gt;Universal4Follower&amp;nbsp;≡ Language ⊓ ∃hasWordOrder.{SOV} ⊓ ¬VOLanguage ⊓ ∃hasAdposition.{Postpositions}" vertex="1">
-          <mxGeometry height="36" width="724" x="39" y="643.0" as="geometry" />
+          <mxGeometry height="36" width="724" x="39" y="654" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-35" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q11&lt;/b&gt;&amp;nbsp;NoFixedStressLanguage ≡ Language ⊓ ∃hasStress.{NoFixedStress} (⊥ FixedStress)" vertex="1">
-          <mxGeometry height="36" width="724" x="38.599999999999994" y="826.0" as="geometry" />
+          <mxGeometry height="36" width="724" x="38.599999999999994" y="837" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-36" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q8&amp;nbsp;&lt;/b&gt;Universal4Violator ⊑ ∃exceptionTo.{Universal4}" vertex="1">
-          <mxGeometry height="36" width="356" x="39" y="688.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="39" y="699" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-37" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q8&amp;nbsp;&lt;/b&gt;Universal4Follower ⊑ ∃follows.{Universal4}" vertex="1">
-          <mxGeometry height="36" width="356" x="406" y="688.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="406" y="699" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-38" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3 &lt;/b&gt;HarmonyLargeInventoryFollower&amp;nbsp;⊑ ∃follows.{HarmonyLargeInventory}" vertex="1">
-          <mxGeometry height="36" width="356" x="407" y="422.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="407" y="433" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-40" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3&lt;/b&gt;  Q3Counterexample ≡ VowelHarmonyLanguage ⊓ ¬LargeVowelInventoryLanguage" vertex="1">
-          <mxGeometry height="36" width="356" x="38.60000000000002" y="377.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="38.60000000000002" y="388" as="geometry" />
         </mxCell>
         <mxCell id="JcfSXTZCxPpinvPj9wzw-50" parent="1" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#b1ddf0;strokeColor=#10739e;fontSize=13;align=left;spacingLeft=6;" value="&lt;b&gt;Q3&lt;/b&gt;&amp;nbsp;Q3Counterexample ⊑ ∃exceptionTo.{HarmonyLargeInventory}" vertex="1">
-          <mxGeometry height="36" width="356" x="406" y="378.0" as="geometry" />
+          <mxGeometry height="36" width="356" x="406" y="389" as="geometry" />
         </mxCell>
-        </root>
+      </root>
     </mxGraphModel>
   </diagram>
 </mxfile>
