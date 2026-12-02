@@ -6,7 +6,7 @@ Q652,Italian,it,Italian,
 Q7411,Dutch,nl,Dutch,
 Q397,Latin,la,Latin,
 Q1568,Hindi,hi,Hindi,
-Q9168,Persian,fa,Persian,Dari and Tajik are not merged (separate languages in Glottolog)
+Q9168,Persian,fa,Persian, CLDR codes Dari as fa (named fa_AF) so Afghanistan counts as Persian; Tajik (tg) stays separate
 Q7737,Russian,ru,Russian,
 Q809,Polish,pl,Polish,
 Q9301,Serbo-Croatian,sh,SerbianCroatianBosnian,one KB entry following Glottolog (report 2.1)
