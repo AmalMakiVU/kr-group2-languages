@@ -8,53 +8,19 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N83359685eab943ff89e36399022fc258">
+  <rdf:Description rdf:nodeID="N532b078042e746bfb93371426943a79a">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (eng)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (hun)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N7c4f2bde41e84bc8a30b600bac331bbd">
+  <rdf:Description rdf:nodeID="N303d72dc22cd49049c75963e519b466b">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
-    <dcterms:source>WALS 13A (jpn)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne8bdf439de42448e8082420d18549f6a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81B (ger)</dcterms:source>
-    <rdfs:comment>81A: no dominant order</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N884bfc7180c84e2c90f4ef1b002d2bee">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (dut)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfb62a1ad0a0644cfb963da1f800ed6a8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (ita)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (tur)</dcterms:source>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -66,24 +32,90 @@
     <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
     <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne1cb05574a684562a9d22fa42e8d63d2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (hin)</dcterms:source>
+  <rdf:Description rdf:nodeID="N02100d8e5a3d4f4caa6fabc746c843a3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
+    <rdf:rest rdf:nodeID="Nc3f8b43dfe8d4fc1a1c9a26fe092e2b9"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N014dc86f59d14e81be23034c5031785a">
+  <rdf:Description rdf:nodeID="Nc9cf7e61565e4ee890898694d42bfea5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1b9fabea2e34c6cba9378146c2af0a1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (eng)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6659bc568fab449784c1867577b68284">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <dcterms:source>WALS 81B (hun)</dcterms:source>
+    <rdfs:comment>Grambank: verb-final</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b7c6534b9dc4c07a87815e34e3572ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (tur)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N16ed3eb459604fae8396af9350b5fcfb">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (rus)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N802bd686d11748d3bda5a47eb34e8222">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
+    <dcterms:source>WALS 20A (vie)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3904fa76df549d5a334ff4cd2bd3583">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N35eb74fb36174d39b4008bbde00897d9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (scr)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf9acaafe2f894063b4adf9343d275107">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (rus)</dcterms:source>
+    <dcterms:source>WALS 14A (fre)</dcterms:source>
+    <rdfs:comment>conflict: textbooks often give final stress</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Germanic"/>
     <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
     <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
@@ -92,114 +124,47 @@
     <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N719c418b5ff34100b9cbafb5809c385e">
+  <rdf:Description rdf:nodeID="N5ba59359945b44d5b8509e8b1902005e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
+    <dcterms:source>WALS 14A (prs)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4620aebdd8834969b426245500f81e4f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (hun)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3838a202ba4a4690a16c6ea64c602db4">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <dcterms:source>WALS 14A (ita)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N1432407b29634b2f8587f816ecf572f9">
+  <rdf:Description rdf:nodeID="N882cb6e3dd2f44a2b9cabbdb6efb26bb">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
-    <dcterms:source>WALS 13A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndb0e8b0f6809463d9549b14f8bd7b6af">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (fin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd9f9bec718944c65bbe51e21b46a09a4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <dcterms:source>WALS 85A (hin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4dc7c4c7340246d28e213d923f839cc6">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
-    <rdf:rest rdf:nodeID="Nbadbff776fe6464eb73d72bb175cf031"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoIranian">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N898f3f23ab6a4c449a22cca27886ef9b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
-    <rdf:rest rdf:nodeID="N6dd45084ee0949e694ba004c6f656f0d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N14771df9598f43538b035f9894769ddb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
-    <dcterms:source>WALS 13A (mnd)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne4bc4fde3bb64548ac89976bf3812d37">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (swa)</dcterms:source>
+    <dcterms:source>WALS 85A (rus)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N79d470b38e9740889fb22d32a03e636f">
+  <rdf:Description rdf:nodeID="Nec17e9f81aa54d7fac4b974c7469513b">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
-    <dcterms:source>WALS 81A (ams)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (pol)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6efab8d2436e4caba44c6525be7c4935">
+  <rdf:Description rdf:nodeID="N365f7f62ed3a43479ff73ac3f3794432">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (fin)</dcterms:source>
+    <dcterms:source>WALS 13A (swa)</dcterms:source>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -214,135 +179,20 @@
     <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
     <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#ClickConsonant"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd97ba8210a5d4f688c8ee30a6861cd64">
+  <rdf:Description rdf:nodeID="N7f24d91b457d473da0849f6a53c7a6ce">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81A (jpn)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PharyngealConsonant"/>
+    <dcterms:source>PHOIBLE 2.0 inventory 2157 (UZ)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne1082ac2a38844c6b78c23a7269a7100">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <dcterms:source>WALS 85A (hun)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf668abb48b1e40e1b27ed6b64e265423">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
-    <dcterms:source>WALS 13A (vie)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb101cd6fcaac46d1b14bf926bcd18827">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81A (prs)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Latin">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoItalic"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N7f3c19a8ab044b718f5265d097a02f68">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N158ab5229a734232829e5d6e200a8215">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (mnd)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne4ca6e5ba65443798070e96dc3180ef7">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (rus)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2667bb884b364461b374eb696cef1f68">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
-    <rdf:rest rdf:nodeID="N0323fac4dcd1429c8692395034d3babf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N65ca992fee454274a825a61c79575de5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
-    <dcterms:source>WALS 14A (swa)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na1c2152c78e44dc49716d67f7929effd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (swa)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5bf8f4ae68fb4f26a77ffe41aae5c158">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (ger)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N99f2b726f0a8478282054f68986cd0a8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (scr)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9f1c8cc78f6d465fa3b224445f803fdf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (tur)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nde12d7615be3408a93052627d59eb807">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (jpn)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N261aa0e0bf5a49a5a0b1e2645774d730">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (fin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nda4dfefeea0046d89c36e05c14897608">
+  <rdf:Description rdf:nodeID="Nb3c85832b529438b976257629c6abce4">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
@@ -350,228 +200,332 @@
     <dcterms:source>Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217</dcterms:source>
     <rdfs:comment>literature</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf7e7e0a28d54507b1fbcf2eed103494">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-    <owl:distinctMembers rdf:nodeID="N0cbe3927a66b46f284f62ab2062456ef"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N41b94a1ac22c4b8cb57bf11115c80a10">
+  <rdf:Description rdf:nodeID="N1f96187aff0347d78271bf05c730abe5">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (vie)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbfedb4679f28431a9c6c2355f561d456">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
-    <dcterms:source>WALS 7A (amh)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne7a215542d174436995989ee44e0efd8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (yor)</dcterms:source>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
+    <dcterms:source>WALS 85A (mnd)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+  <rdf:Description rdf:nodeID="Ne88c25f355ac49c2a770c0137595b437">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+    <dcterms:source>WALS 20A (mnd)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N1b427959aea049f4b9e29c367041aed0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <rdf:rest rdf:nodeID="N7020914ee4bc49de9d52d98b9f15d8ca"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1e8f45934dc44dd0bba1faca88ba850d">
+  <rdf:Description rdf:nodeID="N256dc3668bd049088fde7c77b86f9f82">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (eng)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Uralic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3be92159dcd240249987d245ae6cdb9f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (prs)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#PharyngealConsonant"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#SmallVowelInventory"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4a0f0a94c0674ec58976879eebb6d94f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (fre)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf3b87ff90fbb45a1b9422bc5d0f23121">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (rus)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N98a39fec8b74401e9163f1fd393c511a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SmallVowelInventory"/>
-    <dcterms:source>PHOIBLE 2.0 inventories 2157</dcterms:source>
-    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 3</rdfs:comment>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (eng)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Na03d992194f54c208441bc395cb16ac4">
+  <rdf:Description rdf:nodeID="Nc4fa199b53694bf2a6d13bb4ed451e36">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (fre)</dcterms:source>
+    <dcterms:source>WALS 20A (jpn)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N97f3b13847b14c88a67be942ac1d3158">
+  <rdf:Description rdf:nodeID="Nf7732283b1b649d09eb8c1b915547f4d">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <dcterms:source>WALS 14A (ger)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne9846cad3df64e71bfaa79e447906acd">
+  <rdf:Description rdf:nodeID="N35ae84c759334d78816e5c4e9f705599">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
+    <dcterms:source>WALS 81A (ams)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60135912d32a43378a067913401cf6c8">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#TonalIsolating"/>
     <dcterms:source>WALS 20A (yor)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb239d11bdf4746c6a13c4c714bd3b641">
+  <rdf:Description rdf:nodeID="N45130be87f364fbe8a2b8269c453d27c">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (ger)</dcterms:source>
+    <dcterms:source>WALS 20A (prs)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd1b72ad56278462ca2fc3273b680e788">
+  <rdf:Description rdf:nodeID="Ncea3cdffb26e482fa855a15001939e6c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
+    <rdf:rest rdf:nodeID="Nf77352513eaa4e1f9fdffa03ea4badd7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ba7e3707839498b96c0129c0f8e3381">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>PHOIBLE 2.0 inventories 1139 2499</dcterms:source>
-    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 5 5</rdfs:comment>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (zul)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncd02cafc8fa14a0fa5d5c0b51f429ff4">
+  <rdf:Description rdf:nodeID="Nd3c710a65496448e9385dd6d8c9a6ae3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (vie)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad4adb9481cd48a78550ab3dab1e41d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+    <dcterms:source>Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25</dcterms:source>
+    <rdfs:comment>literature</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89ec06ce5cb240d18d1fce5258f14aec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (tur)</dcterms:source>
+    <rdfs:comment>conflict: textbooks often give final stress</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ccc7ee356b84f2a8a91e11823706cc9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
+    <rdf:rest rdf:nodeID="Nbc8bdde2e7d7448ca156a97bd662ab59"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5e1d7a29cee64b459a07fa84e37e5c41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+    <dcterms:source>WALS 14A (zul)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N654ab697da674d5982956f1369382a37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <dcterms:source>WALS 14A (hun)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde00369598a84f32916cfef624b32d60">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <dcterms:source>WALS 81A (yor)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Romance">
+  <rdf:Description rdf:nodeID="Nb5485c79d48b4180bfe1caa3d66322fb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <rdf:rest rdf:nodeID="N031ae90aa4414ab595d96028f2b55b0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoIranian">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndad19df30b06410da2b2cf159310f838">
+  <rdf:Description rdf:nodeID="Ncde81d7b3eed47c586ba9ab361973643">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+    <dcterms:source>WALS 14A (swa)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab375dda169a448eaec45049c54e0457">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (amh)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff6b649aa8e541c6841852241718777a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (fre)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N865402e40c8a4aa58f1567d04f4fd41f">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (tur)</dcterms:source>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (tur)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N818f1ed856994742a94aef4c428772be">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d4ed8558a4841fb8c5148b292cd7c40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (yor)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b7f301b1a2d4adabee2d822e6cc90af">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
+    <dcterms:source>WALS 7A (amh)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd135610a7ad24910a70529917bd68a86">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N310df9424edf4fa1ae366b12f6d161b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (scr)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b6068c4bf3d49f1afe27c9a95f43007">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <dcterms:source>WALS 81A (jpn)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61e497e8e9e54ede89c8937a91176368">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e53add377c440df91f5307c3d3863d2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81B (dut)</dcterms:source>
+    <rdfs:comment>81A: no dominant order</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3f8987be8dee439e98e638780626276a">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#EjectiveConsonant"/>
     <dcterms:source>WALS 7A (zul)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0122afaa41be483eb8014577e845c268">
+  <rdf:Description rdf:nodeID="Nf2e807d1df3f4c2183ad4b52b2c61dbe">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (hin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2dc92ce0fe234193a3c143d287a67cfc">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
-    <dcterms:source>WALS 13A (yor)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf135e530248948699ed89b33300077e3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81B (dut)</dcterms:source>
+    <dcterms:source>WALS 81B (ger)</dcterms:source>
     <rdfs:comment>81A: no dominant order</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0e2faab4e3cb45f88f2d4f5964a9e3ba">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (pol)</dcterms:source>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Germanic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N04e6d3fca79a4816a7357b2b6070a33e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (swa)</dcterms:source>
+  <rdf:Description rdf:nodeID="N0e6871bbe6214f419172f1c7e74c51ab">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <rdf:rest rdf:nodeID="Ncea3cdffb26e482fa855a15001939e6c"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf0a84a8f781d4d4ca61a1010dcf125df">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
-    <rdf:rest rdf:nodeID="Nb7af49a2fcda4595a8cc549d6e76a646"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb4205ecdc5454918abdb1610f2d92d71">
+  <rdf:Description rdf:nodeID="N0554cfb6081d440eaa9afbf25e9af6d9">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (dut)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80d92c8ae6d2434ebbc3e923c8e20219">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <rdf:rest rdf:nodeID="N836fd3eff4794db08b43542cd87bba8c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52cfb727d5174f9a8609f8177699d999">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <dcterms:source>WALS 14A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63829d0f8a8b4776a375bcc3916eee42">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (prs)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SinoTibetan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f493acef7ff4f058c774b4c43788132">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>PHOIBLE 2.0 inventories 1145 2195 2427</dcterms:source>
-    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 7 7 7</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4a89d8e07316458289742e594d1ab5f2">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
-    <rdf:rest rdf:nodeID="N607241cf5b0840a39107ee2e0d682b03"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0cbe3927a66b46f284f62ab2062456ef">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
-    <rdf:rest rdf:nodeID="Nf0a84a8f781d4d4ca61a1010dcf125df"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (rus)</dcterms:source>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Yoruba">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -584,56 +538,13 @@
     <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#TonalIsolating"/>
     <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd5b267c69559461d8e8ad4582c34f44a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <rdf:rest rdf:nodeID="N0c4fb39a5aac478e861b40fe714b90b8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8eade062c1164e6f9fb65acc09c133ec">
+  <rdf:Description rdf:nodeID="Ne7a2e88af1f54b6b875fb7c949b4c336">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (hin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N859233a49e8042ada1dafa9c7fdecfe6">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (tur)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N144c4db7c7e841918fe0cd4c35ee149f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (dut)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc3180491ab3a4b0abb27feff0a691a37">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
-    <dcterms:source>WALS 14A (pol)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbfc43a44812b4b6ba89320c58d37dba0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <rdf:rest rdf:nodeID="N5c0240f37df34003a18955278fd44175"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8d13604513ef4a3881e22bc01654932b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <rdf:rest rdf:nodeID="N64ed3adf7427449b947db19dc7172167"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5fc3c03f1c9f4ad4ad3b84d727c58107">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (mnd)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5c0240f37df34003a18955278fd44175">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <rdf:rest rdf:nodeID="N7e5610852bd6416a879f785f06900133"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+    <dcterms:source>Hayes and Londe 2006, Phonology 23(1), p. 62</dcterms:source>
+    <rdfs:comment>literature</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -646,61 +557,34 @@
     <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
     <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0ad05b9f34794b6993cd8df2e4baf115">
+  <rdf:Description rdf:nodeID="Nf77352513eaa4e1f9fdffa03ea4badd7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb2a361b23af4af6a72325ffaa530cf1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (swa)</dcterms:source>
+    <dcterms:source>PHOIBLE 2.0 inventories 1139 2499</dcterms:source>
+    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 5 5</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1896f6d80a10406aad39ea3a4e541abc">
+  <rdf:Description rdf:nodeID="Nbf1d8ecd856146f19d993cca31b1a4a0">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (fin)</dcterms:source>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (hin)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf80abc1bde294411b8529356c410a05d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
-    <dcterms:source>WALS 14A (fin)</dcterms:source>
+  <rdf:Description rdf:nodeID="Nfdea047de46340818b7a437c3fd98336">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <rdf:rest rdf:nodeID="N1f153d33569640d389461006aafdf905"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N5392f3012dd34e29bbf40d0850ea853f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81B (dut)</dcterms:source>
-    <rdfs:comment>81A: no dominant order</rdfs:comment>
+  <rdf:Description rdf:nodeID="Nbc8bdde2e7d7448ca156a97bd662ab59">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
+    <rdf:rest rdf:nodeID="N80d92c8ae6d2434ebbc3e923c8e20219"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N88fd187d499247bdb7f1605fd94d1c0c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (tur)</dcterms:source>
-    <rdfs:comment>conflict: textbooks often give final stress</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb3669908ca9b4ddfaf47bbb88ffbd12c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (eng)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4142d4293b764e41a72a036f6443a5cc">
+  <rdf:Description rdf:nodeID="N1a46fa7e11844524b7efe742ccb1312d">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
@@ -717,176 +601,225 @@
     <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N9d2467bb3fd745748153e900d2000850">
+  <rdf:Description rdf:nodeID="N47b7937f4e0f49d4816754e857e7bd13">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
-    <dcterms:source>WALS 14A (hun)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (fre)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf2fb3d1c276f4bc99af3bee769b318dd">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1d8791aa2c3341019be047a9f5bb8c15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (swa)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Semitic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2aa58547cf1d4171a7354472b7ebdd76">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
     <dcterms:source>WALS 13A (eng)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc13b2e6ee1fe4d9b8dc609f28fc565c5">
+  <rdf:Description rdf:nodeID="N055c5777c3744f45b482228dc92cf431">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (prs)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4099ac06c9d34757aada78148f1ce841">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <rdf:rest rdf:nodeID="N2ad5dd2a588944fcb92ee5f0dc5f8bde"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N607241cf5b0840a39107ee2e0d682b03">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
-    <rdf:rest rdf:nodeID="N8b9bbf755fcc4ffca77d389db64d32de"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf81c90a218dc49b1b85229d537b9ec4c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (pol)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Bantu">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Germanic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne99b55c286504da894cefb9584e38fe6">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (scr)</dcterms:source>
+    <dcterms:source>WALS 81A (fre)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndcaaca46f70f435b891e215311adbcc0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
-    <rdf:rest rdf:nodeID="Nd48f2e90e6404643bfb145d719fbf58e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na8f9159307564904a569d443643059d5">
+  <rdf:Description rdf:nodeID="Nb130719fe5c54293936ac43ab60e6ea5">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <dcterms:source>WALS 85A (jpn)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81B (ger)</dcterms:source>
+    <rdfs:comment>81A: no dominant order</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N31b0da1db4da4c0db415ad8f124b073d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
-    <rdf:rest rdf:nodeID="N0b61d0e08a444b039142cbd077073db3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd48f2e90e6404643bfb145d719fbf58e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
-    <rdf:rest rdf:nodeID="N4549f881d1164aa8ae995d71e24675b1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb76f8d0e7d3e42229df7496fceefdf9d">
+  <rdf:Description rdf:nodeID="N48fd5aad147040dea3cf521687cefd87">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (eng)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+    <dcterms:source>Karlsson 2015, Finnish: An Essential Grammar, 3rd ed. (Routledge), pp. 16-18</dcterms:source>
+    <rdfs:comment>literature</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd9302b93a71d4c68b6da5548a80e276f">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoItalic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5f9563e7e2d47cba0c8db7b540052e7">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81B (hun)</dcterms:source>
-    <rdfs:comment>Grambank: verb-final</rdfs:comment>
+    <dcterms:source>WALS 81A (hin)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N665e2f882ee349f1b47afcccf0f74e29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N6368a7eda35f4ed69aa0126e152c7670"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nadddb36d3aaf4de1bd4539608624b943">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (mnd)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4706ae8b3e248dc81b0c48f84d1a1e2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
+    <dcterms:source>WALS 13A (jpn)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1159b51d55004fc197b69a327c584b97">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (mnd)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N82e73192685348748645ec7089bef795">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (vie)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkic"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian"/>
     <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
     <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
     <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N8ca0240ecf9446ee9574fa16d1c2bdc4">
+  <rdf:Description rdf:nodeID="N89d3c6d748044c99956a7023efe2b257">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
     <dcterms:source>WALS 13A (amh)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0869de46ac1c4316b0ab55c927181bea">
+  <rdf:Description rdf:nodeID="N75c9480a1f4746beba5e4141ae824d64">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (yor)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (fre)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N5198d11963e6414d9f05ca997230630b">
+  <rdf:Description rdf:nodeID="N1897c01e5f98440bbcaa9ec48c13e5b7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+    <rdf:rest rdf:nodeID="Na2b58a9ed9404d3eb643b75fb157ab74"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a15923ed4a5480db0c1016d58733613">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PharyngealConsonant"/>
-    <dcterms:source>PHOIBLE 2.0 inventory 2157 (UZ)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Latin">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoItalic"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N00ef6060ffa242dca88505d84770d3a1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-    <owl:distinctMembers rdf:nodeID="N2667bb884b364461b374eb696cef1f68"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N299f6723d1874bf5978993a83dc299c0">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81A (tur)</dcterms:source>
+    <dcterms:source>WALS 81A (prs)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N781ad8b7fa084ea696277b085986a7bf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ClickConsonant"/>
-    <dcterms:source>WALS 19A (zul)</dcterms:source>
+  <rdf:Description rdf:nodeID="N86cd039fdf904a488d2307bbbe7ce5b2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <rdf:rest rdf:nodeID="N0cb2cd31493b49efa1dd13233f39af93"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf368780b69bb454f8d31c4c6badd08b1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (amh)</dcterms:source>
+  <rdf:Description rdf:nodeID="N0cb2cd31493b49efa1dd13233f39af93">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <rdf:rest rdf:nodeID="Nfdea047de46340818b7a437c3fd98336"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoEuropean">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncef04b60c40d41fcb25eaff7cb4576a7">
+  <rdf:Description rdf:nodeID="Nf117620558794ef6ae8189ff3005ddb4">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (prs)</dcterms:source>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <dcterms:source>WALS 85A (tur)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Neb2dc8f2d60f457dae48c034ede92506">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Bantu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3e5d3118ca442e69f8cc8b504ed7a39">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <dcterms:source>WALS 81A (pol)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N56ccd9250337441688c312ad7262f359">
+  <rdf:Description rdf:nodeID="N667d453adeaf4742bbefa0ec5445b555">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (ita)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87b16ce761fd46cf979a4c0485b5cf72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (ger)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N46bd08bde06d436baca980cc72e6a004">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <dcterms:source>WALS 13A (mnd)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1852a9c276e34418b7cabfe61d210646">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <dcterms:source>WALS 81B (dut)</dcterms:source>
+    <rdfs:comment>81A: no dominant order</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naffb6cfb4e934c569fce322eb7932a4d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <dcterms:source>WALS 13A (yor)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68de9120ba85498790e4236e657029c4">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
@@ -894,159 +827,95 @@
     <dcterms:source>WALS 85A (amh)</dcterms:source>
     <rdfs:comment>Greenberg: prepositions</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb520b24f5f064b2094f702bbfd88159e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (pol)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoItalic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1ee365ce541647f0befcaf5ec205b1f3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyIsolating"/>
-    <dcterms:source>WALS 20A (vie)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N578949cb8e9c419da236293d6c0d252c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (mnd)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N86c43e210db34809a584f3c14ecd88c1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (rus)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6dd45084ee0949e694ba004c6f656f0d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
-    <rdf:rest rdf:nodeID="Nd5b267c69559461d8e8ad4582c34f44a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N78e496f2ccee423a8ec38dccc3b92b39">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
-    <rdf:rest rdf:nodeID="Ndcaaca46f70f435b891e215311adbcc0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1c16e688882942d992c2f6dc5d62813a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>PHOIBLE 2.0 inventories 1050 2169 2170 2171 2172 2173 2174 2405</dcterms:source>
-    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 12 12 14 17 13 15 15 14</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7a3b932bdcd04984a74eea773cc3684c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (fre)</dcterms:source>
-    <rdfs:comment>conflict: textbooks often give final stress</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd65892b184324596b0f0572595081ccb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (rus)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbadbff776fe6464eb73d72bb175cf031">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
-    <rdf:rest rdf:nodeID="N78e496f2ccee423a8ec38dccc3b92b39"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfa3ac76ea62042a68fd7f87698cd91fa">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (hun)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7ab96e0f93fe437da67b1c8539f27689">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
-    <rdf:rest rdf:nodeID="Nc13c0e5d69b042f9a7494b22844cb91a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nee42a2ea1ae44f30950f1a3b431e7dff">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (prs)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne0f4f41e5c9748818a93b44f8767febc">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (ger)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5bfb196facab4cf8a766939be8617dd5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (vie)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne139a22e7ca94fb7a44acbab9f77bb7a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Bantu"/>
-    <rdf:rest rdf:nodeID="N7ab96e0f93fe437da67b1c8539f27689"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N90008490ad0849458b96cf78d95d3560">
+  <rdf:Description rdf:nodeID="N6cc53a95c87f4ffd809f22befb45d914">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <dcterms:source>WALS 14A (hin)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N6feb4775ac234c1f96447e9ce1820de1">
+  <rdf:Description rdf:nodeID="N1f206088b21b4501999f2b6faf4d9825">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
-    <dcterms:source>Hayes and Londe 2006, Phonology 23(1), p. 62</dcterms:source>
-    <rdfs:comment>literature</rdfs:comment>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (hun)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N539e4e2ea7c2414d820661295da4fc89">
+  <rdf:Description rdf:nodeID="N90302d51169b48ce8599c5cbc3593f19">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#IsolatingConcatenative"/>
-    <dcterms:source>WALS 20A (mnd)</dcterms:source>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (swa)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Romance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italic"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N863a501115c0455c9dde0b8c3c651cf8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (yor)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40b63e88b6f14b5d8521ede78bc0ae97">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (eng)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86305011f5a741e4a634886ba35fb2b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <dcterms:source>WALS 85A (hin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e77b7bff43c4339bddd103c88a1a9d1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <rdf:rest rdf:nodeID="N86cd039fdf904a488d2307bbbe7ce5b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#InitialStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <core:hasProcess rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9591f86bfe374d71b241e72a71ec01c7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ComplexTone"/>
+    <dcterms:source>WALS 13A (vie)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbed50175d3764592964a4557acc09e47">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
+    <dcterms:source>WALS 13A (zul)</dcterms:source>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hindi">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1060,86 +929,28 @@
     <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
     <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Na0adba024a9d4a738c00732991167ae2">
+  <rdf:Description rdf:nodeID="Nfff4fb2a092d42838cadcbc667ec8fda">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <dcterms:source>WALS 14A (scr)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8b9bbf755fcc4ffca77d389db64d32de">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
-    <rdf:rest rdf:nodeID="N898f3f23ab6a4c449a22cca27886ef9b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1fbaad1131ad43e6a9d84b2ab73cac13">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#FinalStress"/>
-    <dcterms:source>WALS 14A (prs)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5e833fa4e3294492845fdf4f128b3620">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
-    <rdf:rest rdf:nodeID="Nf9fc8a9ea25e41aabf1360cf15a5ab27"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japonic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N568be376954d40ad8e787b15c4976394">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (fre)</dcterms:source>
+    <dcterms:source>WALS 13A (rus)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne108954a255f4ee599038d5ef1b15274">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
-    <dcterms:source>Karlsson 2015, Finnish: An Essential Grammar, 3rd ed. (Routledge), pp. 16-18</dcterms:source>
-    <rdfs:comment>literature</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4e604b8ef3d24115969d49c4540398de">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <dcterms:source>WALS 85A (fin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N64ed3adf7427449b947db19dc7172167">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
-    <rdf:rest rdf:nodeID="N4a89d8e07316458289742e594d1ab5f2"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbfbb39d327964462b4431b386f448f20">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N03dc841c8b7047dfbef40da943e95707">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
-    <dcterms:source>WALS 2A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Semitic">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#SimpleTone"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N2fe5bba43f5a4970ba227a6a3c4b3a8e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
-    <dcterms:source>Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25</dcterms:source>
-    <rdfs:comment>literature</rdfs:comment>
+  <rdf:Description rdf:nodeID="N73412080847f45cf9c02345169fec0ec">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <rdf:rest rdf:nodeID="N4a90423c23e645069790d186a524ed2b"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Na0c156908ffb474e83c79c2945e524be">
+  <rdf:Description rdf:nodeID="N13e64272a7d84a82a1517f8499199ced">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
@@ -1147,233 +958,422 @@
     <dcterms:source>WALS 81B (hun)</dcterms:source>
     <rdfs:comment>Grambank: verb-final</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N3c95e80ca89e42c8b075771596c18057">
+  <rdf:Description rdf:nodeID="Nb230f12a85b6442382a7664ac8f085af">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81A (eng)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N94c89fe62e7940da87abacd74aeda5f1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (ams)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0076dcdbce504a308ecc8310405eeba3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (ger)</dcterms:source>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (prs)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfb22fd4fb3fe4c61ad95cfe0aa4a52ba">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <dcterms:source>WALS 81A (hin)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Austroasiatic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Slavic">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncf8952b6574f4987bb9d637a5fee7b71">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (jpn)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7020914ee4bc49de9d52d98b9f15d8ca">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
-    <rdf:rest rdf:nodeID="N8d13604513ef4a3881e22bc01654932b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N083603af2c614d4ea865e1bf033beeba">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <dcterms:source>WALS 81B (ger)</dcterms:source>
-    <rdfs:comment>81A: no dominant order</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N222ffa13667843fd9666b77414185bc1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (hun)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c4fb39a5aac478e861b40fe714b90b8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
-    <rdf:rest rdf:nodeID="N5e833fa4e3294492845fdf4f128b3620"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0e9136cf28bb4573be65304ef4e291bb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
-    <dcterms:source>WALS 14A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf767223128e148db90e6aa5d4dd3d516">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
-    <dcterms:source>WALS 20A (hun)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N67f3a9a6af3d4359bc49a31909776b49">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
-    <dcterms:source>WALS 13A (swa)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7e5610852bd6416a879f785f06900133">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
-    <rdf:rest rdf:nodeID="N1b427959aea049f4b9e29c367041aed0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2ad5dd2a588944fcb92ee5f0dc5f8bde">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
-    <rdf:rest rdf:nodeID="N9745babf8cc04a0e9a297aae6bb7cafc"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
-    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/core#Germanic"/>
-    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
-    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc13c0e5d69b042f9a7494b22844cb91a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
-    <rdf:rest rdf:nodeID="N4dc7c4c7340246d28e213d923f839cc6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0b61d0e08a444b039142cbd077073db3">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Uralic"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N739f6a066875406dbbe04d55aac3ddcd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (ita)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4549f881d1164aa8ae995d71e24675b1">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
-    <rdf:rest rdf:nodeID="N31b0da1db4da4c0db415ad8f124b073d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SinoTibetan">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6e7a21abac82486b812c4d8fda10d46c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
-    <rdf:rest rdf:nodeID="Ne139a22e7ca94fb7a44acbab9f77bb7a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nacb11e083a5d45f198941a4a5f834de9">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
-    <dcterms:source>WALS 85A (tur)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N45ad4f404c6c426f9bee78fb47f9e6e8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoDominantAdposition"/>
-    <dcterms:source>WALS 85A (mnd)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1cae2f9acdca472585f88cdab0c8386d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
-    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (zul)</dcterms:source>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3d38faceee8846b2b844eac749c22194">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
-    <rdf:rest rdf:nodeID="Nbfc43a44812b4b6ba89320c58d37dba0"/>
+  <rdf:Description rdf:nodeID="N836fd3eff4794db08b43542cd87bba8c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
+    <rdf:rest rdf:nodeID="Nb5485c79d48b4180bfe1caa3d66322fb"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoIndoIranian">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
     <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N37249c8b8f3f486f8efb2a56b73cdd47">
+  <rdf:Description rdf:nodeID="N073847a0038749d994ddf83e386e6403">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>PHOIBLE 2.0 inventories 1050 2169 2170 2171 2172 2173 2174 2405</dcterms:source>
+    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 12 12 14 17 13 15 15 14</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc0af37d2e8bb430b9da4ca2d6da57106">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SmallVowelInventory"/>
+    <dcterms:source>PHOIBLE 2.0 inventories 2157</dcterms:source>
+    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 3</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Germanic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoGermanic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <ns1:hasTone rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <core:hasMorphType rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#IndoEuropean">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7236e033b90f48e486b5b0a83171315a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>WALS 2A (ger)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf224b66d66a4183aa7c595d6ae79abd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#PenultimateStress"/>
+    <dcterms:source>WALS 14A (pol)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2b58a9ed9404d3eb643b75fb157ab74">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japonic"/>
+    <rdf:rest rdf:nodeID="N4b2f3ed257c442338eee1b2f0f05c84d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72953af7f9574d5eba3482aff37be4de">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (fre)</dcterms:source>
+    <dcterms:source>WALS 85A (pol)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nac521d03575e42d5bbc3cc22ce4702e8">
+  <rdf:Description rdf:nodeID="N499ca9cee7b64354874913ad57fbc2df">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (hin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90ca24e67656411eb72122648043abc9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (zul)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb7c75bbc648464ca29d3b5fc4a4dbb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (vie)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fbec0ed54e240ce98f31a1221308b22">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <rdf:rest rdf:nodeID="N9ccc7ee356b84f2a8a91e11823706cc9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9408e32f3aaa43189867ca7d2b83014c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hungarian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <dcterms:source>WALS 85A (hun)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa0ebd627503448695f43eb5c591735d">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
     <dcterms:source>WALS 81A (amh)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N03d5eab0b3c74bb0ba96d664a05f81e7">
+  <rdf:Description rdf:nodeID="Nef34e4770aed4f119e2b0958a3a7124e">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
-    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (eng)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d7674fa21c748638874ccb858d2ef04">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (scr)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d23e2fc8df94baf901594e4534a8a35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
-    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
-    <dcterms:source>WALS 2A (vie)</dcterms:source>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (jpn)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N0323fac4dcd1429c8692395034d3babf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
-    <rdf:rest rdf:nodeID="N4099ac06c9d34757aada78148f1ce841"/>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Slavic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb7af49a2fcda4595a8cc549d6e76a646">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
-    <rdf:rest rdf:nodeID="N6e7a21abac82486b812c4d8fda10d46c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne3150b0d83c447609576a668180fda08">
+  <rdf:Description rdf:nodeID="N1bfeebf89d914a32ae44a4066a781c6b">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (rus)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N104df488321d45b49350d29c34557b82">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <rdf:rest rdf:nodeID="N2fbec0ed54e240ce98f31a1221308b22"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N389726015b1a4c898efa38278dcbd5a5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Russian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (rus)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb657b0f3ce8245bfac1e9e2fbf06e54e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Dutch"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (dut)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a90423c23e645069790d186a524ed2b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <rdf:rest rdf:nodeID="Nff6015c0541e4d9c83c8aadc70bb7fbb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb61608b69f14680ad05e4a96c52799d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (ger)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Slavic"/>
+    <languages:hasParentLanguage rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoSlavic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <ns1:hasStress rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N53ff68d127524cf49c1ecf7bf208efac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <dcterms:source>WALS 85A (fin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N332ada7474b3448b9c0d3a6ec3f09de5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Persian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (prs)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe1f962c0a75434db6969bec3878bbf0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Germanic"/>
+    <rdf:rest rdf:nodeID="N54ed3c235610477da633e7687226fbaa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naf28caca3b224eaf9a0dc1935af28fc3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nb98d4ece571e4df48ec38a48afd5ee01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ff1cc0992ae4245a82d369aa64a7592">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#StandardArabic"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
-    <dcterms:source>WALS 85A (rus)</dcterms:source>
+    <dcterms:source>WALS 85A (ams)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean">
+  <rdf:Description rdf:nodeID="N9170b94c2426467d94d3de7c2fc04486">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#English"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (eng)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3924e15785bc48c88de90656beb4e983">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Vietnamese"/>
+    <rdf:rest rdf:nodeID="Nb0f97ebdde534439948794dadbf5db9d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0f97ebdde534439948794dadbf5db9d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Yoruba"/>
+    <rdf:rest rdf:nodeID="N166d17d61a144754afa6705755448320"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1b0cc8b9b0014a9790028fdd2e25ed74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <dcterms:source>WALS 81A (tur)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd90f71f0d1a24a18bd4124559661f7aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#LargeVowelInventory"/>
+    <dcterms:source>PHOIBLE 2.0 inventories 1145 2195 2427</dcterms:source>
+    <rdfs:comment>no WALS 2A value; vowel qualities per inventory: 7 7 7</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd77a766d6cf74ced9ab3113415d7f228">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <dcterms:source>WALS 81A (swa)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff6015c0541e4d9c83c8aadc70bb7fbb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
+    <rdf:rest rdf:nodeID="N3fd8f0cac43447c799e7573a74aa8f6f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Uralic">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6368a7eda35f4ed69aa0126e152c7670">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AfroAsiatic"/>
+    <rdf:rest rdf:nodeID="N4bf928128a68480c96098a3e408dbafe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N031ae90aa4414ab595d96028f2b55b0c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Turkish"/>
+    <rdf:rest rdf:nodeID="N3924e15785bc48c88de90656beb4e983"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Germanic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+    <core:subgroupOf rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4bf928128a68480c96098a3e408dbafe">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#AtlanticCongo"/>
+    <rdf:rest rdf:nodeID="N1b95e52cf9e04683b19f137f99e13b49"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3f8b43dfe8d4fc1a1c9a26fe092e2b9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#SinoTibetan"/>
+    <rdf:rest rdf:nodeID="N0e6871bbe6214f419172f1c7e74c51ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5d5b07a3a41c435e88da716406552a67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (ger)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N935f3aa66d71461ba153f17a311ab9ec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasVowelInventory"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#AverageVowelInventory"/>
+    <dcterms:source>WALS 2A (zul)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Austroasiatic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f2a6ec78bf54dd0a419375b9bf07e52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasPhoneme"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ClickConsonant"/>
+    <dcterms:source>WALS 19A (zul)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b67f8f7683a4c97b0055b16ff41d184">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Mandarin"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasStress"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoFixedStress"/>
+    <dcterms:source>WALS 14A (mnd)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ec3d0cbf2a54e41b97c8a156493a819">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
+    <rdf:rest rdf:nodeID="N73412080847f45cf9c02345169fec0ec"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N54ed3c235610477da633e7687226fbaa">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoEuropean"/>
+    <rdf:rest rdf:nodeID="Nb8aafec0122f425cb1c44576c4155c6f"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/language-data">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/languages"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N9745babf8cc04a0e9a297aae6bb7cafc">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#French"/>
-    <rdf:rest rdf:nodeID="N3d38faceee8846b2b844eac749c22194"/>
+  <rdf:Description rdf:nodeID="N47033502d16b4c539b493cdd6c96bac2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Japanese"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Postpositions"/>
+    <dcterms:source>WALS 85A (jpn)</dcterms:source>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf9fc8a9ea25e41aabf1360cf15a5ab27">
+  <rdf:Description rdf:nodeID="N0721836f7f004e28bab6ea04b5d98847">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Swahili"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasMorphType"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#ExclusivelyConcatenative"/>
+    <dcterms:source>WALS 20A (swa)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b60375ed7824c3cbd0cdeefda61c045">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Hindi"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (hin)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1b95e52cf9e04683b19f137f99e13b49">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Austroasiatic"/>
+    <rdf:rest rdf:nodeID="Nc74030cd97604699a6696ff84e1d7fcf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9e34dde440e245c288a4c260c11d258c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Polish"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/features#hasTone"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#NoTones"/>
+    <dcterms:source>WALS 13A (pol)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f153d33569640d389461006aafdf905">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#German"/>
+    <rdf:rest rdf:nodeID="N9ec3d0cbf2a54e41b97c8a156493a819"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b2f3ed257c442338eee1b2f0f05c84d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Romance"/>
+    <rdf:rest rdf:nodeID="N02100d8e5a3d4f4caa6fabc746c843a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8aafec0122f425cb1c44576c4155c6f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#IndoIranian"/>
+    <rdf:rest rdf:nodeID="N1897c01e5f98440bbcaa9ec48c13e5b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japonic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#ProtoIndoEuropean">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#ProtoLanguage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8ca08d2d99b4a53825bd8e530fafd4d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Italian"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (ita)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N166d17d61a144754afa6705755448320">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  <rdf:Description rdf:nodeID="Nc74030cd97604699a6696ff84e1d7fcf">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Bantu"/>
+    <rdf:rest rdf:nodeID="Nfe1f962c0a75434db6969bec3878bbf0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a590abf5da544e298f85f9902642cfa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Axiom"/>
+    <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Zulu"/>
+    <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasAdposition"/>
+    <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <dcterms:source>WALS 85A (zul)</dcterms:source>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/group2/languages/languages#AttestedLanguage"/>
+    <core:memberOfFamily rdf:resource="http://www.semanticweb.org/group2/languages/languages#Semitic"/>
+    <core:hasWordOrder rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
+    <core:hasAdposition rdf:resource="http://www.semanticweb.org/group2/languages/features#Prepositions"/>
+    <core:hasPhoneme rdf:resource="http://www.semanticweb.org/group2/languages/features#PharyngealConsonant"/>
+    <ns1:hasVowelInventory rdf:resource="http://www.semanticweb.org/group2/languages/features#SmallVowelInventory"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb98d4ece571e4df48ec38a48afd5ee01">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Amharic"/>
+    <rdf:rest rdf:nodeID="N2e77b7bff43c4339bddd103c88a1a9d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fd8f0cac43447c799e7573a74aa8f6f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/languages#Latin"/>
+    <rdf:rest rdf:nodeID="N104df488321d45b49350d29c34557b82"/>
   </rdf:Description>
 </rdf:RDF>

@@ -289,20 +289,6 @@
     
 
 
-    <!-- 
-    ///////////////////////////////////////////////////////////////////////////////////////
-    //
-    // Individuals
-    //
-    ///////////////////////////////////////////////////////////////////////////////////////
-     -->
-
-    
-
-
-    <!-- http://www.semanticweb.org/group2/languages/core#Germanic -->
-
-    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/group2/languages/core#Germanic"/>
 </rdf:RDF>
 
 

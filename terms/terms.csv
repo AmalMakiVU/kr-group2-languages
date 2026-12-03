@@ -97,7 +97,6 @@ familyWithoutSharedWritingSystem,Datalog predicate,writingDatalog,,,,no,yes,gene
 familyWithSeveralWritingSystems,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
 familyWithSharedWritingSystem,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
 memberNotUsing,Datalog predicate,writingDatalog,,,,no,yes,generated 30 Nov,,,
-Germanic,individual,core,LanguageFamily,,,yes,yes,Amal,,,Individuals
 AblautConcatenative,individual,features,,,,yes,yes,generated 30 Nov,,,
 AverageVowelInventory,individual,features,VowelInventorySize,,,yes,yes,generated 30 Nov,,,
 ClickConsonant,individual,features,Click,,,yes,yes,generated 30 Nov,,,
@@ -159,6 +158,7 @@ AfroAsiatic,individual,languages (data),LanguageFamily,,Glottolog,yes,yes,Isabel
 AtlanticCongo,individual,languages (data),LanguageFamily,,,yes,yes,generated 30 Nov,formerly Atlantic-Congo,,Individuals
 Austroasiatic,individual,languages (data),LanguageFamily,,Glottolog,yes,yes,Isabela,,,individual
 Bantu,individual,languages (data),LanguageFamily,,,yes,yes,generated 30 Nov,,,
+Germanic,individual,languages (data),LanguageFamily,,,yes,yes,Amal,,,Individuals
 IndoEuropean,individual,languages (data),LanguageFamily,,,yes,yes,generated 30 Nov,,,
 IndoIranian,individual,languages (data),LanguageFamily,,,yes,yes,generated 30 Nov,formerly Indo-Iranian,,Individuals
 Italic,individual,languages (data),LanguageFamily,,,yes,yes,generated 30 Nov,,,
@@ -184,20 +184,20 @@ Kana,individual,writing,WritingSystem,,,yes,yes,generated 30 Nov,,,Individuals
 LatinScript,individual,writing,WritingSystem,,,yes,yes,generated 30 Nov,formerly LatinAlphabet,,Individuals
 Logographic,individual,writing,ScriptType,,,yes,yes,generated 30 Nov,,,Classes
 Syllabary,individual,writing,ScriptType,,,yes,yes,generated 30 Nov,,,Classes
-AllLatinFamily,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
+AllLatinFamily,,,,,,no,no,,"planned, not built",,DefinedClasses
 Case,,,,,,no,no,Amal,"planned, not built",,Classes
-ComplexConsonantLanguage,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
-ContourTone,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,Classes
-EGIDSLevel,,,,,,no,no,Amal,"planned, not built; planned, not built; planned, not built",,
-FreeOrderLanguage,,,,,,no,no,Amal,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
+ComplexConsonantLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
+ContourTone,,,,,,no,no,,"planned, not built",,Classes
+EGIDSLevel,,,,,,no,no,Amal,"planned, not built",,
+FreeOrderLanguage,,,,,,no,no,Amal,"planned, not built",,DefinedClasses
 hasCase,,,,,,no,no,Amal,"planned, not built",,Roles
-hasLanguage,,,,,own definition,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,role
-hasStatus,,,,,,no,no,Amal,"planned, not built; planned, not built; planned, not built",,
-inRegion,,,,,,no,no,Amal,"planned, not built; planned, not built; planned, not built",,
-LevelTone,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,Classes
-LowVowelLanguage,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
-PitchAccent,,,,,WALS 13A,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,class
-ProtoUralic,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; the exact intermediate nodes from Glottolog",,Individuals
-Region,,,,,,no,no,Amal,"planned, not built; planned, not built; planned, not built",,
-RichVowelLanguage,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
-SpreadMultiScriptLanguage,,,,,,no,no,,"planned, not built; planned, not built; planned, not built; planned, not built; planned, not built; planned, not built",,DefinedClasses
+hasLanguage,,,,,own definition,no,no,,"planned, not built",,role
+hasStatus,,,,,,no,no,Amal,"planned, not built",,
+inRegion,,,,,,no,no,Amal,"planned, not built",,
+LevelTone,,,,,,no,no,,"planned, not built",,Classes
+LowVowelLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
+PitchAccent,,,,,WALS 13A,no,no,,"planned, not built",,class
+ProtoUralic,,,,,,no,no,,"planned, not built; the exact intermediate nodes from Glottolog",,Individuals
+Region,,,,,,no,no,Amal,"planned, not built",,
+RichVowelLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses
+SpreadMultiScriptLanguage,,,,,,no,no,,"planned, not built",,DefinedClasses

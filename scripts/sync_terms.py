@@ -123,7 +123,7 @@ def main():
     for name, h in old.items():
         if name in seen or name in O or name.startswith('('): continue
         rows.append(dict(term=name, kind='', module='', class_group='', in_owl='no', in_lp='no', **{k: h.get(k, '') for k in ['definition', 'source', 'definition_source', 'plan_group']},
-                         added_by=h.get('added_by', ''), notes=('planned, not built' + ('; ' + h['notes'] if h.get('notes') else ''))))
+                         added_by=h.get('added_by', ''), notes='; '.join(['planned, not built'] + [n.strip() for n in h.get('notes', '').split(';') if n.strip() and n.strip() != 'planned, not built'])))
     order = {'class': 0, 'defined class': 1, 'object property': 2, 'data property': 3, 'Datalog predicate': 4, 'individual': 5, '': 6}
     rows.sort(key=lambda r: (order.get(r['kind'], 6), r['module'], r['term'].lower()))
     with open(CSV, 'w', newline='', encoding='utf-8') as f:
