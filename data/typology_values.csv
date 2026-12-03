@@ -118,6 +118,6 @@ Italian,ital1282,hasVowelInventory,LargeVowelInventory,PHOIBLE 2.0 inventories 1
 SerbianCroatianBosnian,sout1528,hasVowelInventory,AverageVowelInventory,PHOIBLE 2.0 inventories 1139 2499,no WALS 2A value; vowel qualities per inventory: 5 5
 StandardArabic,stan1318,hasVowelInventory,SmallVowelInventory,PHOIBLE 2.0 inventories 2157,no WALS 2A value; vowel qualities per inventory: 3
 Turkish,nucl1301,hasProcess,VowelHarmony,"Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25",literature
-Finnish,finn1318,hasProcess,VowelHarmony,"Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18",literature
+Finnish,finn1318,hasProcess,VowelHarmony,"Karlsson 2015, Finnish: An Essential Grammar, 3rd ed. (Routledge), pp. 16-18",literature
 Hungarian,hung1274,hasProcess,VowelHarmony,"Hayes and Londe 2006, Phonology 23(1), p. 62",literature
 Yoruba,yoru1245,hasProcess,VowelHarmony,"Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217",literature

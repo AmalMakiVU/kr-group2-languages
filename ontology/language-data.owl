@@ -1098,7 +1098,7 @@
     <owl:annotatedSource rdf:resource="http://www.semanticweb.org/group2/languages/languages#Finnish"/>
     <owl:annotatedProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasProcess"/>
     <owl:annotatedTarget rdf:resource="http://www.semanticweb.org/group2/languages/features#VowelHarmony"/>
-    <dcterms:source>Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18</dcterms:source>
+    <dcterms:source>Karlsson 2015, Finnish: An Essential Grammar, 3rd ed. (Routledge), pp. 16-18</dcterms:source>
     <rdfs:comment>literature</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:nodeID="N4e604b8ef3d24115969d49c4540398de">

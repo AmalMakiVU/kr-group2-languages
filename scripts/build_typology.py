@@ -51,7 +51,7 @@ NOTES = {
 # Vowel harmony: literature, not WALS (pages checked against the books, see the Data research tab)
 HARMONY = {
     'Turkish': 'Goksel and Kerslake 2005, Turkish: A Comprehensive Grammar (Routledge), pp. 21-25',
-    'Finnish': 'Karlsson 2015, Finnish: A Comprehensive Grammar, 3rd ed. (Routledge), pp. 16-18',
+    'Finnish': 'Karlsson 2015, Finnish: An Essential Grammar, 3rd ed. (Routledge), pp. 16-18',
     'Hungarian': 'Hayes and Londe 2006, Phonology 23(1), p. 62',
     'Yoruba': 'Archangeli and Pulleyblank 1989, Linguistic Inquiry 20(2), pp. 173-217',
 }
