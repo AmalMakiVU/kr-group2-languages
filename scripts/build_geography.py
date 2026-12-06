@@ -163,7 +163,7 @@ def write_owl(countries, official, path: Path):
         g.add((all_diff, OWL.distinctMembers, members))
         Collection(g, members, country_nodes)
 
-    g.serialize(path, format="xml")
+    g.serialize(path, format="xml", base=str(onto))
 
 
 RULES = r"""

@@ -99,11 +99,11 @@ def main():
         members = sorted({s for s in g.subjects(RDF.type, N[cls])})
         node = BNode(); g.add((node, RDF.type, OWL.AllDifferent))
         lst = BNode(); Collection(g, lst, members); g.add((node, OWL.distinctMembers, lst))
-    g.serialize(ONT / 'language-data.owl', format='xml')
+    g.serialize(ONT / 'language-data.owl', format='xml', base=B + 'language-data')
 
     # top file
     k = new_graph(B + 'kb', [B + 'languages', B + 'geography-data', B + 'language-data'])
-    k.serialize(ONT / 'kb.owl', format='xml')
+    k.serialize(ONT / 'kb.owl', format='xml', base=B + 'kb')
 
     # closure axioms: "the recorded word orders are the only ones" (used for Q8)
     c = new_graph(B + 'closure-data', [B + 'kb'])
@@ -112,7 +112,7 @@ def main():
         one = BNode(); c.add((one, RDF.type, OWL.Class)); lst = BNode()
         Collection(c, lst, [N[o] for o in os_]); c.add((one, OWL.oneOf, lst))
         c.add((r, OWL.allValuesFrom, one)); c.add((iri(lang), RDF.type, r))
-    c.serialize(ONT / 'closure-data.owl', format='xml')
+    c.serialize(ONT / 'closure-data.owl', format='xml', base=B + 'closure-data')
     print(f'language-data.owl: {len(g)} triples; closure-data.owl: {len(orders)} closure axioms; kb.owl written')
 
 if __name__ == '__main__':
