@@ -1,10 +1,10 @@
 # Knowledge base (OWL 2, Datalog)
 
 ## OWL
-The OWL knowledge  base of 22 languages from eight families. It covers word order, morphology, sounds, writing systems, genealogy and official languages (country based).Hermit answers the competency questions from our accompanying report by classifying its defined classes.
+The OWL knowledge  base of 22 languages from eight families. It covers word order, morphology, sounds, writing systems, genealogy and official languages (country based). HermiT answers the competency questions from our accompanying report by classifying its defined classes.
 
 ### Quick Start
-**Protégé** keep all `.owl` files in this folder together, then **File → Open → languages.owl** and
+**Protégé** keep all `.owl` files in this folder together, then **File → Open → kb.owl** and
 **Reasoner → HermiT → Start reasoner** The results appear as inferred instances of the defined classes, or via the DL Query tab.
 
 **Python** from the repository root,
@@ -13,7 +13,7 @@ python scripts/check_core.py # core module
 python scripts/check_geography.py # geography module
 python scripts/run_evaluation.py --nemo PATH/TO/nmo # all CQs, OWL and Datalog
 ```
-These need Java on PATH (see `requirements.txt).
+These need Java on PATH (see `requirements.txt`).
 
 ### Files
 | File | Contents | Edited |
@@ -30,9 +30,9 @@ These need Java on PATH (see `requirements.txt).
 
 **Generated files are never edited by hand**, also not by saving them in Protégé. To edit, change source data or script, then rerun.
 
-The same source data also generated the Datalog facts in `lp/`, so both approaches share one dataset. 
+The same source data also generates the Datalog facts in `lp/`, so both approaches share one dataset. 
 
-## Import structure
+### Import structure
 ```
 closure-data.owl
 └── kb.owl
@@ -45,15 +45,15 @@ closure-data.owl
     └── language-data.owl ─── languages.owl
 ```
 ### Open world and closure 
-OWL treats a missing fact as unknown rather than false. `closure-data.owl`adds, for every language with a recorded word order, and axiom such as `English ⊑ ∀hasWordOrder.{SVO}`
+OWL treats a missing fact as unknown rather than false. `closure-data.owl` adds, for every language with a recorded word order, an axiom such as `English : ∀hasWordOrder.{SVO}`. Open `closure-data.owl` instead of `kb.owl` to reason with closure axioms(Q8, Q10-strict)
 
 ### Names
 
 Every module has its own namespace:
-`http://www.semanticweb.org/group2/languages/<module>#Name. for example:
-`http://www.semanticweb.org/group2/languages/<languages>#French and `http://www.semanticweb.org/group2/languages/<features>#SOV. The Datalog files in `lp/`use the same names (`French`, `India`).
+`http://www.semanticweb.org/group2/languages/<module>#Name`. for example:
+`http://www.semanticweb.org/group2/languages/<languages>#French` and `http://www.semanticweb.org/group2/languages/<features>#SOV`. The Datalog files in `lp/` use the same names (`French`, `India`).
 
-##Datalog
+## Datalog
 The same knowledge base in Datalog, for the Nemo reasoner. The files are in `lp`, one per module:
 | File | Contents | Edited |
 |---|---|---|
@@ -64,7 +64,9 @@ The same knowledge base in Datalog, for the Nemo reasoner. The files are in `lp`
 | `kbDatalog.rls` | Rules across modules, the counterpart of `kb.owl` | by hand |
 
 ### Running
-`python scripts/run_evakuation.py – nemo PATH/TO/nm0`merges all `lp/*.rls`files into oneprogram, runs Nemo, and compares its answers with HermiT’s for every competency question/.
+`python scripts/run_evakuation.py – nemo PATH/TO/nm0`merges all
+`lp/*.rls`files into oneprogram, runs Nemo, and compares its answers with
+HermiT’s for every competency question.
 Download `nmo` from https://github.com/knowsys/nemo/releases
 
 ### Closed world
