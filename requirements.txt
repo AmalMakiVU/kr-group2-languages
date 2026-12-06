@@ -1,11 +1,16 @@
-# Logic programming (ASP solver with Python API)
-clingo>=5.8
-
-# OWL from Python (load ontology, run HermiT/Pellet, query) — needs Java on PATH
+# OWL from Python (load ontology, run HermiT, query) — needs Java on PATH
 owlready2>=0.47
 
 # RDF graphs + SPARQL queries over the ontology
 rdflib>=7.0
 
-# Wikidata SPARQL queries
-SPARQLWrapper>=2.0
+# Datalog: Download the nmo binary from
+# https://github.com/knowsys/nemo/releases and pass its path to
+# scripts/run_evaluation.py with --nemo PATH/TO/nmo
+
+# Optional: markdown>=3.0
+# Only necessary for scripts/build_report_page.py (HTML page of the results)
+
+clingo>=5.8
+# left over from initial plan to use ASP (switched to Datalog)
+# only checked by scripts/check_setup.py
