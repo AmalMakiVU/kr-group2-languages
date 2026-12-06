@@ -8,7 +8,8 @@ rdflib>=7.0
 # https://github.com/knowsys/nemo/releases and pass its path to
 # scripts/run_evaluation.py with --nemo PATH/TO/nmo
 
-# Optional: markdown>=3.0
+# Optional: 
+markdown>=3.0
 # Only necessary for scripts/build_report_page.py (HTML page of the results)
 
 clingo>=5.8
