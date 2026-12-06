@@ -289,6 +289,17 @@
     
 
 
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Country"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Feature"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Language"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#LanguageFamily"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#Universal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/core#WritingSystem"/>
+        </owl:members>
+    </rdf:Description>
 </rdf:RDF>
 
 

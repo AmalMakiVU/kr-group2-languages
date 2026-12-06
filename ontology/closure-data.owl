@@ -1,358 +1,359 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
+   xml:base="http://www.semanticweb.org/group2/languages/closure-data"
    xmlns:owl="http://www.w3.org/2002/07/owl#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
-  <rdf:Description rdf:nodeID="N09d5448b57c14188a227a40bc5d46793">
+  <rdf:Description rdf:nodeID="N5ac59a580aca4814b572b365823c3272">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N75627e96ecc44eef892caf0982bda0cf"/>
+    <owl:oneOf rdf:nodeID="N2ad9a933c4774ca2ab0e0046bd321f13"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N8feac0f89d3e4469af9fdf9a870a60af">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:nodeID="N8a19963f67c84cadb089ea19c89a5ce2"/>
+  <rdf:Description rdf:nodeID="Nc145d33ff6a64319862615050cfe3d9a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N145915b50604457b9e568eeeb22d384b"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndb7d63c513da4a65a01af8e7d083afe8">
+  <rdf:Description rdf:nodeID="N7f26302a36974c128235f6f50e40e809">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N2ee9256ed9c743b586e81e43dbc7447a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
+    <rdf:type rdf:nodeID="Nc35c5a8cc1464c6fb53de3503ea46036"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ee9256ed9c743b586e81e43dbc7447a">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N03b3dfcaac2f44fc89248e0eb05060b5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Naad95cf0c9614d12b06f955405d91e32"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N026a83313fc24d6a87da9166bca1b697">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Ndfb34db2e4304f72868f77336ef2f38d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N39923b7bff0246aea5b00b1440eaf2e6">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Neeebf4ce5a2a476a987c6ad1b2969941"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hindi">
-    <rdf:type rdf:nodeID="N51da6658dde745c69bd0d942a1f21573"/>
+    <rdf:type rdf:nodeID="N64ed800d6f6a49cdb372b75c6ecb79a5"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N95375266857e4074979a70266f5f0865">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N2cf9aa66cb074be5b7fad1c01cabfaf8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na0ac640582e64842b7b511794f39bf09">
+  <rdf:Description rdf:nodeID="Nc599f0038aa542d7ab13cc08e2cb51d8">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N8d3e7000386b4210b83092a4ba437748">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Nc56da4171f654b2daedd82bae06942ff"/>
+  <rdf:Description rdf:nodeID="N974991fe7e274389b74e8c3fea8ea863">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nd4450c13cf7b483c9007302ba31c27aa"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nffcddd99f4b84f1aac60b46b7fc8dacc">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N120e87490075453386b15c2c529cdd92"/>
+  <rdf:Description rdf:nodeID="N94390d51f6c649ff955a0bededbbc846">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N828082be4eae49a5804be5ae7dc04d15"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf3a86f1176514957bbf2a08c1d2135af">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N0b2719fcc4694b4389046215279194ff"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N713a667ff604428ba926a932b6fdf9eb">
+  <rdf:Description rdf:nodeID="N61279853d04f420ca841f6a5568f60f8">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncb7a6d2337cd41b2a972ef5e793fbcc3">
+  <rdf:Description rdf:nodeID="N8d49357a8a8645269154301b99a2fd81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Nf7827eba96544ad09260a221c854f6c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncc6c753311864c3989fa0548ce15f457">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Nc553affc581342b682e4ea706ca817c3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N284beb06cce0496ba948162879381fab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nc51c2480340640bd8bee12455c348c3c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fffdd72c91e4fab9105ca93a57d9c16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N5ac59a580aca4814b572b365823c3272"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncbee2010d8134e5497461fe35e2b08c3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:nodeID="Nd5fb4b94635b437fa13331bc3d78541f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1d01a99f58c04fa1a3f5731fb307f018">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N94390d51f6c649ff955a0bededbbc846"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6fbd49fb20df47d0b5d8f1d4c241c6f7">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N16bced38d1e14d2e972f4827ee132dbb">
+  <rdf:Description rdf:nodeID="Nd88504cea417418690eeb3c145100ec4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N7f26302a36974c128235f6f50e40e809"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
+    <rdf:type rdf:nodeID="Nc5dbc3477e3a456683781ab8b9729aba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N64ed800d6f6a49cdb372b75c6ecb79a5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Nd07351bdf41b4d1aa4136c491c7e5a3c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec529aa2f8ce4ec280839c7d3aad6aa1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
+    <rdf:type rdf:nodeID="Ndc5e826b83874eaf95d73636bd882165"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne46264fa64e149bd9d3e1ff013cde642">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nb8eb9317f8f9466c8a4e4878659bf74b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a218342bceb472183fc9f06d188ddba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Na0a5505c6c324df78a6402ed89323a2d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N360edecb87674f1fa795a318d5a916cc">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
+    <rdf:type rdf:nodeID="Nfdc74f82931e41e59478ab920ea8876e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc35c5a8cc1464c6fb53de3503ea46036">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Nc145d33ff6a64319862615050cfe3d9a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc553affc581342b682e4ea706ca817c3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N6e26e56789914d13867922db4a199c7e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf540e733029b4a0d9f57fdb63f7e0254">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdc74f82931e41e59478ab920ea8876e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N1fc0bda94978405eb0862299222aee07"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5bc2360bb424294be976c3821814470">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N547c0d97d43744dfbdf105fecf3464fd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc51c2480340640bd8bee12455c348c3c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
+    <rdf:type rdf:nodeID="N8d49357a8a8645269154301b99a2fd81"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4450c13cf7b483c9007302ba31c27aa">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:nodeID="Nd38e4e8d4eb245439437a1fa6a062c5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95aaf053992a43379216ddd8f1f8c38f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N497bb923ead9451a84a170dce3750d3e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0a5505c6c324df78a6402ed89323a2d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N7556396e6257403fa5b868962289475e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12b57686245349d8a4cbd858f809cde2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N432e6a6a372f43c8bda583ab1202c1f2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd07351bdf41b4d1aa4136c491c7e5a3c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N74fefb3197884789b437c7aef0e5c3f0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7556396e6257403fa5b868962289475e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31377fe543cb4355a201355baf8cc9a7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N0e06a47776c04edb9a8981d703db5ad8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N549c348d6b7647fe9201e45910b43cec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N41405e530e7644b49f62389b42eca083"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5fb4b94635b437fa13331bc3d78541f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fc6f3a8e7c743638b6f1584d200241b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N0d9389178bce4bbdb88841fdb5319653"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N828082be4eae49a5804be5ae7dc04d15">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
-    <rdf:type rdf:nodeID="Nd95d657626b547b599071087ef149df3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbb128ad252c44989a623c714704dfbff">
+  <rdf:Description rdf:nodeID="Nba964d56dfea445ca861533b510d8ebe">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
     <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N72d60b1957f741ce9c29c169a9a2b4d2"/>
+    <owl:allValuesFrom rdf:nodeID="N70625b1ad3cd4d78aab1bbe391ee11b3"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
-    <rdf:type rdf:nodeID="Nbb128ad252c44989a623c714704dfbff"/>
+  <rdf:Description rdf:nodeID="N6e26e56789914d13867922db4a199c7e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Russian">
-    <rdf:type rdf:nodeID="Nc3d3d49f8d7f4062b4daba8a42b6da7a"/>
+  <rdf:Description rdf:nodeID="Nc5dbc3477e3a456683781ab8b9729aba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N974991fe7e274389b74e8c3fea8ea863"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N8021309d528943c09068f88d29a9b6d0">
+  <rdf:Description rdf:nodeID="N2ad9a933c4774ca2ab0e0046bd321f13">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:nodeID="Nc61b27c0c0a64175b3c653b159016b9d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Yoruba">
+    <rdf:type rdf:nodeID="Nea9cacb770ff44daafd9ecd734f81713"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8eb9317f8f9466c8a4e4878659bf74b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7ecd78ead5b4b12a806a683059cd0c9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
+    <rdf:type rdf:nodeID="Nd88504cea417418690eeb3c145100ec4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N547c0d97d43744dfbdf105fecf3464fd">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Ndf98d75cd2774b8fa1ef3153bd279239"/>
+    <owl:oneOf rdf:nodeID="N61279853d04f420ca841f6a5568f60f8"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/closure-data">
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
+    <rdf:type rdf:nodeID="N1d01a99f58c04fa1a3f5731fb307f018"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d9389178bce4bbdb88841fdb5319653">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N610200a1fc4c47528dbf0b70f9ef45f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea9cacb770ff44daafd9ecd734f81713">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Ne46264fa64e149bd9d3e1ff013cde642"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N432e6a6a372f43c8bda583ab1202c1f2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Ncbee2010d8134e5497461fe35e2b08c3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e06a47776c04edb9a8981d703db5ad8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N360edecb87674f1fa795a318d5a916cc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb943628071b946bab8788ac6cc56fdb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N284beb06cce0496ba948162879381fab"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N74fefb3197884789b437c7aef0e5c3f0">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
+    <rdf:type rdf:nodeID="N549c348d6b7647fe9201e45910b43cec"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6697c228c5664271bee24391825aa6ef">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="N0c8a1cd985324d69b24fd72159c13419"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
+    <rdf:type rdf:nodeID="N3fffdd72c91e4fab9105ca93a57d9c16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N145915b50604457b9e568eeeb22d384b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd38e4e8d4eb245439437a1fa6a062c5f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
+    <rdf:type rdf:nodeID="Ncc6c753311864c3989fa0548ce15f457"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f1c4754ed2946b4b3d9969a26cc7a49">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
+    <rdf:type rdf:nodeID="N31377fe543cb4355a201355baf8cc9a7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
+    <rdf:type rdf:nodeID="Na5bc2360bb424294be976c3821814470"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N610200a1fc4c47528dbf0b70f9ef45f8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0f4de1026d148cf8efb52208df71e7b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N6fbd49fb20df47d0b5d8f1d4c241c6f7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc61b27c0c0a64175b3c653b159016b9d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc5e826b83874eaf95d73636bd882165">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
+    <owl:allValuesFrom rdf:nodeID="Na0f4de1026d148cf8efb52208df71e7b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italian">
+    <rdf:type rdf:nodeID="N9a218342bceb472183fc9f06d188ddba"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N41405e530e7644b49f62389b42eca083">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N5f1c4754ed2946b4b3d9969a26cc7a49"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
+    <rdf:type rdf:nodeID="Nb943628071b946bab8788ac6cc56fdb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
     <owl:imports rdf:resource="http://www.semanticweb.org/group2/languages/kb"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
-    <rdf:type rdf:nodeID="Ndb2fbb4ffc9d45d3812f089250fb34ba"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na47525600a884c79b3c397ddf9d18672">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb1ee9fe74cfa4a92becbb5db61ee2850">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Nfb900ca7e4314f69a64f6fd9ab360af7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6821e4a41a3343a094829b0e77961676">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N48ec9178f31445dba60d38a22dbd8835"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
-    <rdf:type rdf:nodeID="N960884ba46a44f4aaaac50f43e9fe1a0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N120e87490075453386b15c2c529cdd92">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Nf07fbcd2e6b2429ab33304e3b480cf32"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd3b4b9caf5014f428c2f9bf350f44b17">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N6821e4a41a3343a094829b0e77961676"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N79ed40aace40456ba98311f99f570cb4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N09d5448b57c14188a227a40bc5d46793"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N45c41b4d5472492fbffa4831c49bba43">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd550c33e3aff4876b6ad0c0214988bab">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N9b0b4702ea9e43edb92d6bc17c81c60f"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#German">
-    <rdf:type rdf:nodeID="Naea1c69418364c6cbf37c144be793b0c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf07fbcd2e6b2429ab33304e3b480cf32">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nce617a3d54454da496beb9bf71cfdc61">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5b8a3bc365084f03892447947db51741">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Ne17762b5b4604a1ba83f619a50e447ec"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Mandarin">
-    <rdf:type rdf:nodeID="Nffcddd99f4b84f1aac60b46b7fc8dacc"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Dutch">
-    <rdf:type rdf:nodeID="N026a83313fc24d6a87da9166bca1b697"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7f07760774ff44d3956367c92994c9f9">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N7e00d1dcc27746e6aa0d597006b75533"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7e00d1dcc27746e6aa0d597006b75533">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1facda5b29fa4c9aa4c8a5c5c9673993">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N7f07760774ff44d3956367c92994c9f9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2cf9aa66cb074be5b7fad1c01cabfaf8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N16bced38d1e14d2e972f4827ee132dbb"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N40c73200533547b7abb03eb1244a1483">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc56da4171f654b2daedd82bae06942ff">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N45c41b4d5472492fbffa4831c49bba43"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne6f995e8fedc46adadf32e7f35706002">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N3b73989bc9024af6b9c81a9805dc456e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndb2fbb4ffc9d45d3812f089250fb34ba">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N22a5534b306b4d90a4a87c6d7ce9125a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naad95cf0c9614d12b06f955405d91e32">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Nce617a3d54454da496beb9bf71cfdc61"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naea1c69418364c6cbf37c144be793b0c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Nb1ee9fe74cfa4a92becbb5db61ee2850"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N20802be597fc48f29af66d0bc00d067e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na9c1b353b65042e8ad9be4436b7baac8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N713a667ff604428ba926a932b6fdf9eb"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na3346bfdc62548c196157d57e70b189e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N5b8a3bc365084f03892447947db51741"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndf98d75cd2774b8fa1ef3153bd279239">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N960884ba46a44f4aaaac50f43e9fe1a0">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Ne6f995e8fedc46adadf32e7f35706002"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N48ec9178f31445dba60d38a22dbd8835">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Neeebf4ce5a2a476a987c6ad1b2969941">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:nodeID="Nf05dfc9078a24bd59eb4c74d95b4a30b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9b0b4702ea9e43edb92d6bc17c81c60f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N2e79297cab694a408cdec9b5a46cb721"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne17762b5b4604a1ba83f619a50e447ec">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3b73989bc9024af6b9c81a9805dc456e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0b2719fcc4694b4389046215279194ff">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N20802be597fc48f29af66d0bc00d067e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf05dfc9078a24bd59eb4c74d95b4a30b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfb900ca7e4314f69a64f6fd9ab360af7">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:nodeID="Na0ac640582e64842b7b511794f39bf09"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf0a54b684c8a4a2093e5b6e8117fd09f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N2ed47b8d89e7405f88e955a24106e2ea"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#English">
-    <rdf:type rdf:nodeID="N1facda5b29fa4c9aa4c8a5c5c9673993"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N51da6658dde745c69bd0d942a1f21573">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N8021309d528943c09068f88d29a9b6d0"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Yoruba">
-    <rdf:type rdf:nodeID="N79ed40aace40456ba98311f99f570cb4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N10b3f674e9ea4637b670045b38a48e66">
+  <rdf:Description rdf:nodeID="N907f1aa1251d4ff686300967b5e20031">
     <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#VSO"/>
     <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="N2808b12ff84646a8a08e63ea197addc1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Na9c1b353b65042e8ad9be4436b7baac8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N22a5534b306b4d90a4a87c6d7ce9125a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N10b3f674e9ea4637b670045b38a48e66"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#French">
-    <rdf:type rdf:nodeID="Nddb32b33b097462cbebdfad200e878fa"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Polish">
-    <rdf:type rdf:nodeID="N2808b12ff84646a8a08e63ea197addc1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc3d3d49f8d7f4062b4daba8a42b6da7a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Nb3ecde8eb8af40499cadbdd62735f7fa"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nddb32b33b097462cbebdfad200e878fa">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="Nf9eb750b7a184e98817a1586983f1ddb"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb3ecde8eb8af40499cadbdd62735f7fa">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Na47525600a884c79b3c397ddf9d18672"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Zulu">
-    <rdf:type rdf:nodeID="N8d3e7000386b4210b83092a4ba437748"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2e79297cab694a408cdec9b5a46cb721">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SOV"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Italian">
-    <rdf:type rdf:nodeID="Nf3a86f1176514957bbf2a08c1d2135af"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Vietnamese">
-    <rdf:type rdf:nodeID="Na3346bfdc62548c196157d57e70b189e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd95d657626b547b599071087ef149df3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/group2/languages/core#hasWordOrder"/>
-    <owl:allValuesFrom rdf:nodeID="N39923b7bff0246aea5b00b1440eaf2e6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf9eb750b7a184e98817a1586983f1ddb">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Ndb7d63c513da4a65a01af8e7d083afe8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N75627e96ecc44eef892caf0982bda0cf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2ed47b8d89e7405f88e955a24106e2ea">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N40c73200533547b7abb03eb1244a1483"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8a19963f67c84cadb089ea19c89a5ce2">
-    <rdf:first rdf:resource="http://www.semanticweb.org/group2/languages/features#SVO"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N72d60b1957f741ce9c29c169a9a2b4d2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="Ncb7a6d2337cd41b2a972ef5e793fbcc3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#SerbianCroatianBosnian">
-    <rdf:type rdf:nodeID="N03b3dfcaac2f44fc89248e0eb05060b5"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndfb34db2e4304f72868f77336ef2f38d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N8feac0f89d3e4469af9fdf9a870a60af"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Japanese">
-    <rdf:type rdf:nodeID="Nd3b4b9caf5014f428c2f9bf350f44b17"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Persian">
-    <rdf:type rdf:nodeID="Nd550c33e3aff4876b6ad0c0214988bab"/>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Turkish">
-    <rdf:type rdf:nodeID="Nf0a54b684c8a4a2093e5b6e8117fd09f"/>
+    <rdf:type rdf:nodeID="N2fc6f3a8e7c743638b6f1584d200241b"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Amharic">
-    <rdf:type rdf:nodeID="N95375266857e4074979a70266f5f0865"/>
+  <rdf:Description rdf:nodeID="N70625b1ad3cd4d78aab1bbe391ee11b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nf540e733029b4a0d9f57fdb63f7e0254"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Swahili">
+    <rdf:type rdf:nodeID="N95aaf053992a43379216ddd8f1f8c38f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N497bb923ead9451a84a170dce3750d3e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nb7ecd78ead5b4b12a806a683059cd0c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0c8a1cd985324d69b24fd72159c13419">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N907f1aa1251d4ff686300967b5e20031"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1fc0bda94978405eb0862299222aee07">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nc599f0038aa542d7ab13cc08e2cb51d8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Hungarian">
+    <rdf:type rdf:nodeID="N12b57686245349d8a4cbd858f809cde2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf7827eba96544ad09260a221c854f6c9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nec529aa2f8ce4ec280839c7d3aad6aa1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#StandardArabic">
+    <rdf:type rdf:nodeID="N6697c228c5664271bee24391825aa6ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/group2/languages/languages#Finnish">
+    <rdf:type rdf:nodeID="Nba964d56dfea445ca861533b510d8ebe"/>
   </rdf:Description>
 </rdf:RDF>
